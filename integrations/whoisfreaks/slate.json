@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/whoisfreaks",
+  "description": "Look up live and historical WHOIS data for domains, IPs, and ASNs. Query live, historical, and reverse DNS, discover subdomains, check domain availability, and retrieve SSL certificates. Search WHOIS records by keyword, owner, email, or company. Retrieve IP geolocation, IP and domain reputation, and API subscription and credit usage. Supports bulk WHOIS, DNS, availability, and geolocation queries.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "lookup domain WHOIS data",
+    "query historical WHOIS records",
+    "reverse WHOIS search",
+    "perform DNS lookups",
+    "discover subdomains",
+    "check domain availability",
+    "retrieve SSL certificate details",
+    "geolocate IP addresses",
+    "detect security threats",
+    "assess domain reputation",
+    "check API usage"
+  ]
+}

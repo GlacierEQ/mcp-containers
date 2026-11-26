@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/twocaptcha",
+  "description": "Submit CAPTCHA and image recognition tasks, retrieve asynchronous solutions, report accuracy, and check the account balance using the 2Captcha API v2. Supports guided reCAPTCHA V2/V3, Arkose Labs, GeeTest, Turnstile, image and text tasks, plus complete documented task objects for additional types.",
+  "categories": ["apis-and-http-requests", "security", "task-and-project-management"],
+  "skills": [
+    "solve interactive captchas",
+    "recognize image text",
+    "solve reCAPTCHA challenges",
+    "report solution accuracy",
+    "check account balance",
+    "configure proxy settings",
+    "solve Cloudflare Turnstile",
+    "submit documented recognition tasks"
+  ]
+}

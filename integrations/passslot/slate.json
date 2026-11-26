@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/passslot",
+  "description": "Create and manage mobile wallet pass templates, generate personalized passes, download signed .pkpass files, and distribute passes by link or email. Read and update pass values and status, manage template actions and restrictions, configure scanners, and discover pass type identifiers. Template branding and payment settings are available where supported by the account plan.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "create pass templates",
+    "generate mobile wallet passes",
+    "distribute passes via email",
+    "update pass placeholder values",
+    "manage template verification actions",
+    "manage scanner configurations",
+    "configure template settings",
+    "download pkpass files",
+    "manage pass type identifiers"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/passslot.png"
+}

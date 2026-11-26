@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/dialmycalls",
+  "description": "Send voice and text broadcasts, with optional email notifications. Manage contacts, groups, recordings, caller IDs, and access accounts. Inspect broadcast delivery statuses, incoming texts, keywords, shortcodes, vanity numbers, and do-not-contact entries. Create recordings using text-to-speech, an MP3/WAV URL, or a phone call; ready recordings are available to download.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send voice call broadcasts",
+    "send SMS/MMS text broadcasts",
+    "manage contacts and groups",
+    "create text-to-speech recordings",
+    "schedule broadcast messages",
+    "manage caller IDs",
+    "retrieve delivery statuses",
+    "retrieve and delete incoming text messages",
+    "retrieve do-not-contact entries",
+    "retrieve vanity numbers and keywords",
+    "discover SMS shortcodes",
+    "manage access accounts",
+    "download ready recordings"
+  ]
+}

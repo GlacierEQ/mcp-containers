@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/launchdarkly",
+  "description": "Manage LaunchDarkly feature flags, targeting, projects, environments, and segments. Inspect connected credentials, contexts, members, metrics, experiments, and change history; invite account members; and receive signed change notifications.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "manage feature flags",
+    "inspect and update targeting rules",
+    "inspect experiments and metrics",
+    "manage context segments",
+    "manage projects and environments",
+    "query audit log",
+    "search contexts",
+    "invite and inspect account members"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/launch-darkly-logo.png"
+}

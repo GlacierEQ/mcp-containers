@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/evernote",
+  "description": "Create, read, update, copy, search, and trash notes in Evernote. Organize notes with notebooks and tags, attach resources when creating notes, download resource file contents through Slate attachments, list saved searches.",
+  "categories": [
+    "apis-and-http-requests",
+    "note-taking-and-knowledge-bases",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage notes",
+    "organize notebooks",
+    "manage tags",
+    "search notes",
+    "attach resources to new notes",
+    "download note resources",
+    "list saved searches",
+    "sync account metadata"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/evernote.png"
+}

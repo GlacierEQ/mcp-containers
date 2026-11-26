@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/sendloop",
+  "description": "Manage Sendloop subscriber lists, custom fields, audience segments, campaigns, and suppression entries. Add or update subscribers, import contacts in bulk, send or schedule campaigns, and inspect campaign and list performance reports.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage subscriber lists",
+    "add and update subscribers",
+    "import subscribers in bulk",
+    "manage custom fields",
+    "segment audiences",
+    "create email campaigns",
+    "send and schedule campaigns",
+    "track campaign performance",
+    "track list performance",
+    "manage suppression lists"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sendloop.png"
+}

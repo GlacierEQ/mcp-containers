@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/telnyx",
+  "description": "Telnyx v2 messaging, voice call control, fax status and PDF delivery, number search and management, Verify profiles, SIM status and actions, connection discovery, number lookup and account balance.",
+  "categories": ["email-and-messaging", "iot-and-device-control"],
+  "skills": [
+    "send SMS/MMS",
+    "control voice calls",
+    "search and manage phone numbers",
+    "manage Verify profiles and read verification status",
+    "look up number carrier information",
+    "send faxes and retrieve PDF status",
+    "manage SIM cards and asynchronous actions",
+    "discover connections",
+    "read account balance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/telnyx.png"
+}

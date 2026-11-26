@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/cursor",
+  "description": "Launch and manage Cursor cloud agents and individual runs, retrieve downloadable files, and track Enterprise team usage, spending, members, and repository blocklists.",
+  "categories": ["apis-and-http-requests", "code-execution"],
+  "skills": [
+    "launch AI coding agents",
+    "monitor agent status",
+    "send follow-up instructions",
+    "retrieve conversation history",
+    "list GitHub repositories",
+    "query available AI models",
+    "track team usage and spend",
+    "manage team members",
+    "configure repository blocklists",
+    "manage individual agent runs",
+    "download agent-produced files"
+  ]
+}

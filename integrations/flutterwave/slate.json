@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/flutterwave",
+  "description": "Use the supported Flutterwave API v3 to inspect transactions, fees, payouts, refunds and settlements; manage payment plans, subscriptions and beneficiaries; issue and retrieve virtual accounts; discover banks and bill products, and submit and inspect bill payments. API v3 Secret Keys determine test or live mode. Financial requests may be asynchronous and require status readback.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "inspect payment transactions",
+    "send and inspect payouts",
+    "manage payment plans and subscriptions",
+    "issue and retrieve virtual accounts",
+    "discover and pay bill products",
+    "initiate and inspect refunds",
+    "resolve bank accounts",
+    "manage payout beneficiaries",
+    "inspect settlements"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/flutterwave.png"
+}

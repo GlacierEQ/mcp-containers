@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/fivetran",
+  "description": "Manage Fivetran groups, connections, destinations, schema selection, users, teams, dbt Core and Quickstart transformations, and webhook subscriptions. Discover account identity, source configuration metadata and role names. Configure paused pipelines, inspect status, trigger incremental or historical syncs, and manage controlled data workflows.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "create and manage connections",
+    "inspect pipeline status",
+    "trigger data syncs",
+    "configure schema selection",
+    "manage destinations and groups",
+    "manage transformations",
+    "manage users and teams",
+    "discover role names",
+    "configure webhook subscriptions",
+    "retrieve connector metadata"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/fivetran.png"
+}

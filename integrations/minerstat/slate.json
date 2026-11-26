@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/minerstat",
+  "description": "Monitor cryptocurrency mining workers, inspect real-time and historical mining data, and read worker configuration. Create, update, and delete workers; manage group membership, pool and wallet tags, customer sub-accounts, and GPU overclocking profiles. Send remote worker commands and query coin profitability data, hardware benchmarks, and mining pools.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "iot-and-device-control"
+  ],
+  "skills": [
+    "monitor worker hashrate and hardware",
+    "read worker configuration",
+    "execute remote worker commands",
+    "manage worker configurations",
+    "query coin profitability data",
+    "lookup mining hardware specs",
+    "browse mining pools directory",
+    "track historical mining earnings",
+    "manage GPU overclocking profiles",
+    "manage customers and tags"
+  ]
+}

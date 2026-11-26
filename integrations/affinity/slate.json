@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/affinity",
+  "description": "Manage Affinity people, organizations, opportunities, notes, reminders, list entries and field values. Read lists, field definitions, interaction metadata and relationship strengths. Inspect the current API user and download existing entity files.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage contact records",
+    "track deal pipelines",
+    "manage organizations",
+    "query relationship strengths",
+    "track interactions and emails",
+    "manage custom field values",
+    "create and manage notes",
+    "list and download entity files",
+    "set reminders"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/affinity.jpeg"
+}

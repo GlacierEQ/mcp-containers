@@ -1,0 +1,168 @@
+import { z } from 'zod';
+import { ChatAdapter } from './adapter';
+import { authorSchema } from './schema/channels/author';
+import { channelSchema } from './schema/channels/channel';
+import { threadSchema } from './schema/channels/thread';
+import { messageSchema } from './schema/content/message';
+import { commandOptionValueSchema } from './schema/interactions/command';
+import { rawSchema } from './schema/shared/raw';
+import { reactionEventSchema } from './schema/shared/reaction';
+
+export let messageReceived = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$message.received',
+  name: 'Message Received',
+  description: 'Fires when a new message is posted.',
+  output: z.object({
+    type: z.literal('chat.message.received'),
+    id: z.string(),
+    message: messageSchema,
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let messageUpdated = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$message.updated',
+  name: 'Message Updated',
+  description: 'Fires when a message is edited.',
+  output: z.object({
+    type: z.literal('chat.message.updated'),
+    id: z.string(),
+    message: messageSchema,
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let messageDeleted = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$message.deleted',
+  name: 'Message Deleted',
+  description: 'Fires when a message is deleted.',
+  output: z.object({
+    type: z.literal('chat.message.deleted'),
+    id: z.string(),
+    channelId: z.string(),
+    messageId: z.string(),
+    threadId: z.string().optional(),
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let mentionReceived = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$mention.received',
+  name: 'Mention Received',
+  description: 'Fires when the bot is mentioned.',
+  output: z.object({
+    type: z.literal('chat.mention.received'),
+    id: z.string(),
+    message: messageSchema,
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let reactionAdded = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$reaction.added',
+  name: 'Reaction Added',
+  description: 'Fires when a user adds a reaction to a message.',
+  output: z.object({
+    type: z.literal('chat.reaction.added'),
+    id: z.string(),
+    messageId: z.string(),
+    channelId: z.string(),
+    emoji: reactionEventSchema.shape.emoji,
+    author: authorSchema,
+    message: messageSchema.optional(),
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let reactionRemoved = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$reaction.removed',
+  name: 'Reaction Removed',
+  description: 'Fires when a user removes a reaction from a message.',
+  output: z.object({
+    type: z.literal('chat.reaction.removed'),
+    id: z.string(),
+    messageId: z.string(),
+    channelId: z.string(),
+    emoji: reactionEventSchema.shape.emoji,
+    author: authorSchema,
+    message: messageSchema.optional(),
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let commandInvoked = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$command.invoked',
+  name: 'Command Invoked',
+  description: 'Fires when a user runs a slash command.',
+  output: z.object({
+    type: z.literal('chat.command.invoked'),
+    id: z.string(),
+    name: z.string(),
+    commandId: z.string().optional(),
+    text: z.string().optional(),
+    subcommand: z.string().optional(),
+    subcommandGroup: z.string().optional(),
+    options: z.array(commandOptionValueSchema).optional(),
+    author: authorSchema,
+    channelId: z.string(),
+    threadId: z.string().optional(),
+    triggerId: z.string().optional(),
+    responseToken: z.string().optional(),
+    message: messageSchema.optional(),
+    channel: channelSchema.optional(),
+    thread: threadSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let memberJoined = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$member.joined',
+  name: 'Member Joined',
+  description: 'Fires when a user joins a channel.',
+  output: z.object({
+    type: z.literal('chat.member.joined'),
+    id: z.string(),
+    channelId: z.string(),
+    author: authorSchema,
+    channel: channelSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let memberLeft = ChatAdapter.defineTrigger({
+  key: 'metorial_chat$member.left',
+  name: 'Member Left',
+  description: 'Fires when a user leaves a channel.',
+  output: z.object({
+    type: z.literal('chat.member.left'),
+    id: z.string(),
+    channelId: z.string(),
+    author: authorSchema,
+    channel: channelSchema.optional(),
+    raw: rawSchema
+  })
+});
+
+export let chatTriggers = {
+  messageReceived,
+  messageUpdated,
+  messageDeleted,
+  mentionReceived,
+  reactionAdded,
+  reactionRemoved,
+  commandInvoked,
+  memberJoined,
+  memberLeft
+} as const;

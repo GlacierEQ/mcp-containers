@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/box",
+  "description": "Upload, download, copy, move, rename, lock, and delete files and folders in Box. Manage file versions, shared links, and collaborations with configurable roles. Search content by full text, metadata, file type, and date ranges. Create and manage e-signature requests via Box Sign. Apply custom metadata templates to files. Add comments and task assignments to files. Create and manage web link bookmarks. List the current Box user or enterprise users when the authenticated account has access. Monitor file, folder, collaboration, comment, shared link, metadata, task, and sign request events via webhooks.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload and download files",
+    "manage folders and permissions",
+    "share files via links",
+    "search file content",
+    "manage collaborations",
+    "create e-signature requests",
+    "apply metadata to files",
+    "manage web link bookmarks",
+    "list Box users"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/box.svg"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/studio-by-ai21-labs",
+  "description": "Generate Jamba chat responses, create and monitor Maestro runs, query documents with conversational retrieval, and upload, list, update, download, or delete library files. Retired Jurassic-2 and specialized text APIs remain available as deprecated compatibility tools with migration guidance.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "generate chat completions",
+    "create and monitor Maestro runs",
+    "query uploaded documents",
+    "upload and manage document library",
+    "download library files"
+  ]
+}

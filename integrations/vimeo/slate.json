@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/vimeo",
+  "description": "Read and organize Vimeo videos, showcases, folders and channels. Edit authorized metadata, comments and likes, discover native account context and prepare eligible downloadable video renditions.",
+  "categories": ["document-processing", "scheduling-and-calendars"],
+  "skills": [
+    "read and search videos",
+    "edit video metadata",
+    "manage showcases and folders",
+    "manage channels",
+    "read account profiles",
+    "manage comments and likes",
+    "download eligible video renditions"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/vimeo.png"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/flyio",
+  "description": "Provision and manage applications, virtual machines (Machines), persistent storage volumes, app secrets, certificates, and networking on the Fly.io cloud platform. Create and deploy containerized workloads to specific geographic regions using fast-launching Firecracker microVMs. Control Machine lifecycle operations, inspect events, processes, versions, memory, and org-wide inventory, manage app IP assignments, configure SSL/TLS certificates for custom domains, and generate OIDC tokens for external service authentication.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "create and manage apps",
+    "provision and control VMs",
+    "manage persistent volumes",
+    "inspect and manage app IP assignments",
+    "manage SSL/TLS certificates",
+    "manage app secrets",
+    "inspect machine events and processes",
+    "list org-wide machine and volume inventory",
+    "list Fly.io regions",
+    "configure VM resources",
+    "generate OIDC tokens"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/fly-io.png"
+}

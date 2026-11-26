@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/later",
+  "description": "Read Later Influence reporting across authorized instances, campaign rosters, performance metrics and time series. Supports current Reporting API v2 with cursor pagination and explicit legacy v1 compatibility. Does not publish social content or administer campaigns.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "discover authorized reporting instances",
+    "list influencer campaigns",
+    "retrieve performance metrics",
+    "compare campaign analytics",
+    "read creator and post analytics",
+    "aggregate metrics over time",
+    "compare platform ROI"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/later.png"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/duo-security",
+  "description": "Read and manage Duo Admin API users, groups, phones and administrators; generate bypass codes, discover protected applications, and read account settings, utilization and authentication, administrator and telephony logs.",
+  "categories": ["security"],
+  "skills": [
+    "manage users and groups",
+    "manage phones",
+    "manage administrators and roles",
+    "generate bypass codes",
+    "discover protected applications",
+    "read authentication and audit logs",
+    "read account utilization and settings"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/duo-security.png"
+}

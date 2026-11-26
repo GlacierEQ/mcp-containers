@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/seqera",
+  "description": "Manage Nextflow pipelines and workflow runs in Seqera Platform. Create, update, and delete saved pipelines; launch, monitor, and cancel runs; inspect task pages and logs; manage datasets, pipeline secrets, and resource labels; discover organizations and workspaces; list credential metadata and inspect compute environments; manage existing pipeline actions; and list workspace participants.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "manage saved pipelines",
+    "launch workflow runs",
+    "monitor pipeline execution",
+    "inspect workflow tasks",
+    "inspect compute environments",
+    "manage datasets and samplesheets",
+    "configure pipeline secrets",
+    "manage existing pipeline actions",
+    "discover organizations and workspaces",
+    "assign resource labels"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/seqera.svg"
+}

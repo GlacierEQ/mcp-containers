@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/sitespeakai",
+  "description": "Query custom-trained AI chatbots and inspect their settings, conversations, and training data. Receive AI-generated answers with source citations. Review conversation history, leads, suggested messages, training sources, and date-range analytics. Manage custom question-answer pairs, discover chatbot IDs, and retrieve account details.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "query AI chatbot",
+    "retrieve conversation history",
+    "manage fine-tuned answers",
+    "retrieve captured leads",
+    "get chatbot configuration",
+    "list training sources",
+    "manage suggested messages",
+    "list chatbots",
+    "retrieve chatbot analytics"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sitespeakai.svg"
+}

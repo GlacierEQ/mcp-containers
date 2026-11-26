@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/census",
+  "description": "Census, now Fivetran Activations, moves warehouse data to business applications. Discover workspaces and connection objects, create and configure syncs, request runs or cancellation, monitor status, list SQL datasets and manage webhooks. Historical dataset record access remains workspace-dependent during the API transition.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover workspaces and connection metadata",
+    "create and configure syncs",
+    "request and monitor sync runs",
+    "cancel active sync runs",
+    "configure sync schedules",
+    "list SQL dataset metadata",
+    "manage webhooks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/census.png"
+}

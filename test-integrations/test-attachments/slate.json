@@ -1,0 +1,12 @@
+{
+  "name": "@__test__/attachments",
+  "description": "Internal test slate for exercising attachment handling through direct uploads and authenticated refreshable URL attachments.",
+  "categories": ["utilities"],
+  "skills": [
+    "test slate attachments",
+    "exercise direct attachment uploads",
+    "exercise large attachment uploads",
+    "exercise authenticated url attachment refreshes",
+    "exercise attachment persistence paths"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/borneo",
+  "description": "Manage Borneo sensitive-data scans, inspect scan findings, discover connected accounts and connectors, and maintain privacy operations records. Create and update breach records, processing activities, DPIAs, recipients, assets, and organisation records. Download inventory exports and dashboard reports.",
+  "categories": ["apis-and-http-requests", "legal-and-compliance", "security"],
+  "skills": [
+    "schedule sensitive-data scans",
+    "inspect scan results",
+    "discover accounts and connectors",
+    "manage breach evaluations",
+    "maintain processing activities",
+    "manage privacy assessments",
+    "manage data recipients",
+    "export inventory and reports",
+    "manage organisation records"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/borneo.jpeg"
+}

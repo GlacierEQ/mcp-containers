@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/endorsal",
+  "description": "Manage Endorsal contacts and customer testimonials, search by customer details and rating, discover testimonial tags, browse AutoRequest campaigns and widget configurations, and generate pre-filled SuperLinks.",
+  "categories": ["crm-and-sales-tools", "document-processing"],
+  "skills": [
+    "manage customer contacts",
+    "create and edit testimonials",
+    "search contacts and testimonials",
+    "generate pre-filled SuperLinks",
+    "list AutoRequest campaigns",
+    "inspect testimonial widgets",
+    "discover testimonial tags",
+    "filter testimonials by tag"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/endorsal.png"
+}

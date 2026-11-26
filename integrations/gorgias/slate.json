@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/gorgias",
+  "description": "Manage support tickets, customer profiles, ticket tags, reusable macros, and automation rules in Gorgias. Create customer and agent messages, add internal notes and file URLs, merge customer records, and list satisfaction surveys. Discover the current user, helpdesk teams, and saved ticket views for assignment and queue filtering.",
+  "categories": ["crm-and-sales-tools", "e-commerce-and-retail"],
+  "skills": [
+    "manage support tickets",
+    "send ticket messages",
+    "manage customer records",
+    "create automation rules",
+    "apply and manage tags",
+    "configure macro templates",
+    "list satisfaction surveys",
+    "search tickets and customers",
+    "discover helpdesk users and teams",
+    "discover saved ticket views"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/gorgias.png"
+}

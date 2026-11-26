@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/docsumo",
+  "description": "Upload, process, and extract structured data from documents using AI-powered models. Supports invoices, bank statements, tax forms, insurance documents, and more. Retrieve extracted key-value pairs and table data, manage document review status, generate review URLs, inspect account usage and document types, retrieve bank statement analytics, and manage cases and workflows.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload and process documents",
+    "extract structured document data",
+    "inspect account usage and document types",
+    "review and validate extractions",
+    "generate document review URLs",
+    "manage cases and workflows",
+    "retrieve bank statement analytics",
+    "track document status changes"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/docsumo.svg"
+}

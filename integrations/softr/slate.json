@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/softr",
+  "description": "Manage native Softr databases, tables, fields, records and table views. Request app-user creation, deletion, synchronization, activation or deactivation with truthful acceptance state; preserve sensitive magic-link and explicit JWT validation workflows. Read native pages and optionally prepare bounded JSON downloads.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "security"],
+  "skills": [
+    "discover databases, tables and views",
+    "manage database and table schema",
+    "create, read, update and delete records",
+    "search and filter native record pages",
+    "download bounded record JSON",
+    "request app-user lifecycle and synchronization",
+    "generate sensitive magic sign-in links",
+    "validate user JWTs on the published app"
+  ]
+}

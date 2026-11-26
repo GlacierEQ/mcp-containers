@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/fathom",
+  "description": "Retrieve meeting recordings, speaker-labeled transcripts, AI summaries, action items, highlights, and CRM matches from Fathom. Filter meetings by date, recorder, team, company domain, or meeting type. Discover teams, team members, and meeting types.",
+  "categories": [
+    "apis-and-http-requests",
+    "note-taking-and-knowledge-bases",
+    "scheduling-and-calendars"
+  ],
+  "skills": [
+    "retrieve meeting recordings",
+    "get meeting transcripts",
+    "get AI meeting summaries",
+    "extract action items",
+    "filter meetings by criteria",
+    "retrieve CRM match data",
+    "list team members",
+    "discover meeting types",
+    "retrieve meeting highlights"
+  ]
+}

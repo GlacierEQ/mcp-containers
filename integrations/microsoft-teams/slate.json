@@ -1,0 +1,17 @@
+{
+  "name": "@microsoft/microsoft-teams",
+  "description": "Send, read, edit, and delete messages in Microsoft Teams channels and chats, with @mentions. Create and manage teams, channels, members, and tags. Schedule and look up online meetings, read user presence, and manage Shifts schedules. Connect a Teams bot to receive and reply to messages in chats and channels.",
+  "categories": ["email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "send and manage messages",
+    "create and manage teams",
+    "manage channels and members",
+    "schedule online meetings",
+    "read user presence status",
+    "manage shifts and schedules",
+    "manage team tags",
+    "run a Teams chat bot"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/microsoft-teams.svg",
+  "version": "0.1.2"
+}

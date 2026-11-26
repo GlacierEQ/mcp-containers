@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/ifttt",
+  "description": "Read IFTTT Platform service and connection context, discover field options, query connected services, replace user configuration, and submit actions or realtime polling notifications. Maker Webhooks execution is currently unavailable.",
+  "categories": [
+    "apis-and-http-requests",
+    "iot-and-device-control",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "read connection configuration",
+    "discover connected field options",
+    "query connected services",
+    "replace user feature configuration",
+    "submit service actions",
+    "notify realtime changes"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ifttt.png"
+}

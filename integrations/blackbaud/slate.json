@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/blackbaud",
+  "description": "Manage Raiser's Edge NXT constituents, gifts, actions, fundraising opportunities, campaigns, funds, appeals, giving summaries, and saved lists through Blackbaud's SKY API.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "manage constituent records",
+    "track gifts and donations",
+    "track cultivation actions",
+    "inspect fundraising opportunities",
+    "retrieve giving summaries",
+    "retrieve saved fundraising lists"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/blackbaud.svg"
+}

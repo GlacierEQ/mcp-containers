@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/cats",
+  "description": "Manage candidates, job orders, companies, contacts, hiring pipelines, activities, tasks, and tags in CATS. Search recruiting records with keyword queries or structured filters, discover workflows and statuses, and inspect the connected site.",
+  "categories": ["crm-and-sales-tools", "hr-and-recruiting", "task-and-project-management"],
+  "skills": [
+    "manage candidate records",
+    "manage job orders",
+    "track hiring pipelines",
+    "manage companies and contacts",
+    "log recruiting activities",
+    "create and assign tasks",
+    "search and filter records",
+    "manage tags",
+    "discover workflows and statuses",
+    "inspect connected site"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/cats.png"
+}

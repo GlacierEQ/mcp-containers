@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/omnisend",
+  "description": "Manage Omnisend contacts, products and categories; discover campaigns, automations and current brand identity; submit customer events and replace complete catalog products. Explicit API-version selection preserves legacy behavior and documents current tag replacement and irreversible automation effects.",
+  "categories": ["crm-and-sales-tools", "e-commerce-and-retail", "email-and-messaging"],
+  "skills": [
+    "manage contacts and subscribers",
+    "track ecommerce events",
+    "manage product catalog",
+    "trigger automation workflows",
+    "list marketing campaigns",
+    "track order lifecycle events",
+    "send custom events",
+    "manage subscription statuses",
+    "retrieve brand information",
+    "replace complete catalog products"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/omnisend.svg"
+}

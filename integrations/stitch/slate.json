@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/stitch",
+  "description": "Manage Stitch Data sources, warehouse destinations, stream selection and replication schedules with the Connect API. Validate and ingest JSON records with a separate source-scoped Import token. Inspect extraction/load history, download extraction logs, check regional Import API health, and manage email and post-load notifications. Connect and notification features depend on your Stitch plan.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage data source integrations",
+    "configure destination warehouses",
+    "select streams and fields",
+    "schedule data replication",
+    "push data via Import API",
+    "monitor extraction and load jobs",
+    "manage post-load webhook notifications",
+    "manage email notifications",
+    "download extraction logs",
+    "check Import API health"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/stitch.png"
+}

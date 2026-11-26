@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/uniqode",
+  "description": "Manage Uniqode QR codes, digital business cards, campaign landing pages, feedback form responses, and scan analytics. Discover organizations and manage QR code and card lifecycle. Existing beacon, NFC tag, geofence, and earlier reporting interfaces remain available for compatible accounts.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "iot-and-device-control"],
+  "skills": [
+    "create and manage QR codes",
+    "manage digital business cards",
+    "discover organizations",
+    "track QR scan analytics",
+    "activate and deactivate QR codes and cards",
+    "manage campaign landing pages",
+    "capture form responses",
+    "manage legacy proximity resources"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/beaconstac.png"
+}

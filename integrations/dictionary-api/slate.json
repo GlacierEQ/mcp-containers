@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/dictionary-api",
+  "description": "Look up definitions, parts of speech, phonetic transcriptions, pronunciation recordings, synonyms, antonyms, example sentences, and available word origins through the Free Dictionary API. No account or API key is required. English uses language code en; other language codes depend on provider availability.",
+  "categories": ["education-and-learning", "language-translation"],
+  "skills": [
+    "look up word definitions",
+    "retrieve phonetic transcriptions",
+    "get audio pronunciations",
+    "find synonyms and antonyms",
+    "retrieve example sentences",
+    "retrieve word origins",
+    "get parts of speech"
+  ]
+}

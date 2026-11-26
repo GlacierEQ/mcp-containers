@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/terraform-cloud",
+  "description": "Manage HCP Terraform workspaces, runs, variables, projects, teams, workspace grants, policy sets, variable sets, state metadata and public outputs. Discover the connected account and organizations, configure disabled or enabled workspace notifications, and manage workspace dependency run triggers. Sensitive values and destination credentials are hidden.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "discover account and organizations",
+    "manage workspaces and projects",
+    "queue and manage Terraform runs",
+    "manage workspace variables",
+    "manage teams and workspace access",
+    "manage policy sets and variable sets",
+    "inspect state metadata and public outputs",
+    "configure workspace notifications and dependencies"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/terraform-cloud.png"
+}

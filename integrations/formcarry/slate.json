@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/formcarry",
+  "description": "Create and delete Formcarry forms, configure notification emails and redirects during creation, and retrieve submissions with filtering, sorting, and pagination. Submit named text fields to a form endpoint; submissions follow the form's validation and spam protection rules and can trigger its configured notifications and integrations.",
+  "categories": [
+    "apis-and-http-requests",
+    "crm-and-sales-tools",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and delete forms",
+    "submit named text fields to forms",
+    "retrieve submissions with filtering, sorting, and pagination",
+    "configure notification emails during form creation",
+    "configure redirects and thank-you pages during form creation",
+    "configure reCAPTCHA, webhook URLs, and retention during form creation"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/formcarry.png"
+}

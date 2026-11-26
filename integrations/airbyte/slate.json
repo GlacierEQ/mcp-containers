@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/airbyte",
+  "description": "Manage Airbyte data replication through the public Cloud or self-managed API. Discover workspaces, organizations and connector definitions; manage sources, destinations, connections, tags and permissions; inspect schemas; start and cancel sync/reset jobs. All connector configuration values are redacted in results.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover workspaces and organizations",
+    "discover connector definitions",
+    "manage source and destination connectors",
+    "configure replication connections",
+    "select streams and fields",
+    "start and inspect sync jobs",
+    "cancel owned jobs",
+    "manage workspace permissions",
+    "manage tags"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/airbyte.png"
+}

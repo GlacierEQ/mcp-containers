@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/altoviz",
+  "description": "Manage customers, contacts, products, suppliers, customer receipts, sales invoices, quotes, and credits. Finalize invoices, record payments, send invoices or quotes by email, retrieve complete records, and download sales documents as PDFs. Search customers by email and products by number. Retrieve the connected user, account settings, VAT rates, classifications, and units.",
+  "categories": ["crm-and-sales-tools", "financial-data-and-stock-market"],
+  "skills": [
+    "manage sales invoices",
+    "create and send quotes",
+    "manage customers and contacts",
+    "manage products",
+    "record invoice payments",
+    "manage suppliers and customer receipts",
+    "send documents by email",
+    "download sales documents",
+    "retrieve current user",
+    "retrieve VAT rates and settings"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/altoviz.jpeg"
+}

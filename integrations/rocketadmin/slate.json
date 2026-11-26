@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/rocketadmin",
+  "description": "Manage Rocketadmin database connections, discover tables and schemas, read and modify rows, download CSV exports, manage groups and company users, configure dashboards and saved queries, maintain action rules and table settings, and inspect audit logs.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "discover connections and table schemas",
+    "read and modify table rows",
+    "download CSV exports",
+    "manage database connections",
+    "manage groups and company users",
+    "manage dashboards and saved queries",
+    "configure table settings and action rules",
+    "inspect connection and sign-in audit logs"
+  ]
+}

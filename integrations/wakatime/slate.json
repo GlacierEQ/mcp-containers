@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/wakatime",
+  "description": "Read WakaTime coding summaries, statistics, durations, heartbeats, projects, and commit details. Record heartbeats and external activities such as meetings or code reviews, and read the resulting external durations. View goals, organizations, dashboards, machines, insights, and public or private leaderboards. Request coding data exports and download completed results. Use OAuth for activity reads and external durations; API keys only send heartbeats.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "retrieve coding activity summaries",
+    "track time by project",
+    "record and delete heartbeats",
+    "view coding statistics",
+    "view coding goals",
+    "list projects and read commits",
+    "read organization dashboards",
+    "access leaderboard rankings",
+    "export coding data",
+    "create and read external durations"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/wakatime.svg"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/servicem8",
+  "description": "Manage ServiceM8 jobs, clients, contacts, staff scheduling, job materials, notes and payments. Discover the connected account, client contacts and catalog materials.",
+  "categories": [
+    "crm-and-sales-tools",
+    "scheduling-and-calendars",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage jobs",
+    "schedule and assign staff",
+    "manage clients and contacts",
+    "discover catalog materials",
+    "manage job materials",
+    "record job payments",
+    "add job notes",
+    "identify the connected account"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/servicem8.svg"
+}

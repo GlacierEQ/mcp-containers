@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/tpscheck",
+  "description": "Verify UK phone numbers against the Telephone Preference Service (TPS) and Corporate Telephone Preference Service (CTPS) registers. Check single numbers or batches of up to 100 numbers, retrieve phone intelligence and available compliance risk scores, monitor API credit usage, and check API health.",
+  "categories": ["crm-and-sales-tools", "legal-and-compliance"],
+  "skills": [
+    "verify TPS registration status",
+    "bulk phone number checking",
+    "retrieve phone intelligence data",
+    "calculate compliance risk scores",
+    "check API credit usage",
+    "check API health",
+    "detect line type and carrier"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/tpscheck.png"
+}

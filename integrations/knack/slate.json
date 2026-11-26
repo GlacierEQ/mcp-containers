@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/knack",
+  "description": "Create, read, update, and delete records in Knack objects and views. Query records with filtering, sorting, and pagination, discover application structure, upload files and images, and download files stored in records.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "create database records",
+    "read and filter records",
+    "update existing records",
+    "delete records",
+    "upload files and images",
+    "download record files",
+    "retrieve application metadata",
+    "sort and filter data",
+    "query connected records"
+  ]
+}

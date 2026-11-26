@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/twelve-data",
+  "description": "Retrieve available market prices, OHLCV history, end-of-day closes, currency rates and conversions, company fundamentals, corporate actions, earnings, analyst estimates, and global fund datasets. Discover symbols, exchanges, technical indicators, market session state, and API credit usage. Coverage, data freshness, and access depend on the instrument, exchange, and subscription.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "retrieve historical price data",
+    "get available market quotes",
+    "convert currency amounts",
+    "access company fundamentals",
+    "compute technical indicators",
+    "search financial symbols",
+    "retrieve ETF fund holdings",
+    "look up exchange rates",
+    "get analyst price targets"
+  ]
+}

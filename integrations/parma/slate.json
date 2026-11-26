@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/parma",
+  "description": "Manage contacts and companies in Parma CRM. Discover groups, create relationships, search and retrieve contacts, add interaction notes, read relationship note history, and retrieve the authenticated user profile.",
+  "categories": ["crm-and-sales-tools", "note-taking-and-knowledge-bases"],
+  "skills": [
+    "list relationship groups",
+    "create relationships",
+    "search relationships",
+    "retrieve relationships",
+    "add interaction notes",
+    "read interaction notes",
+    "retrieve user profile"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/parma.svg"
+}

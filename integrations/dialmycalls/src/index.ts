@@ -1,0 +1,58 @@
+import { Slate } from 'slates';
+import { spec } from './spec';
+import {
+  cancelTextBroadcast,
+  cancelVoiceBroadcast,
+  createTextBroadcast,
+  createVoiceBroadcast,
+  deleteIncomingText,
+  getAccount,
+  getContact,
+  listAccessAccounts,
+  listCallerIds,
+  listContacts,
+  listDoNotContacts,
+  listGroups,
+  listIncomingTexts,
+  listKeywords,
+  listRecordings,
+  listShortcodes,
+  listTextBroadcasts,
+  listVanityNumbers,
+  listVoiceBroadcasts,
+  manageAccessAccount,
+  manageCallerId,
+  manageContact,
+  manageGroup,
+  manageRecording
+} from './tools';
+export let provider = Slate.create({
+  spec,
+  tools: [
+    listContacts,
+    getContact,
+    manageContact,
+    listGroups,
+    manageGroup,
+    createVoiceBroadcast,
+    listVoiceBroadcasts,
+    cancelVoiceBroadcast,
+    createTextBroadcast,
+    listTextBroadcasts,
+    cancelTextBroadcast,
+    manageRecording,
+    listRecordings,
+    manageCallerId,
+    listCallerIds,
+    listIncomingTexts,
+    deleteIncomingText,
+    listKeywords,
+    listShortcodes,
+    listVanityNumbers,
+    listDoNotContacts,
+    manageAccessAccount,
+    listAccessAccounts,
+    getAccount
+  ],
+  triggers: []
+});

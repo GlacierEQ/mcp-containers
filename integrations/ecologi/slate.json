@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/ecologi",
+  "description": "Fund tree planting, carbon avoidance, carbon removal, and habitat restoration through Ecologi. Read public impact totals and pending amounts by username. Purchasing supports test mode, recipient notifications, and safe retries.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "purchase trees",
+    "purchase local trees",
+    "purchase carbon avoidance credits",
+    "purchase carbon removal",
+    "purchase habitat restoration",
+    "retrieve public impact totals",
+    "simulate test transactions"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/serveravatar",
+  "description": "Deploy and manage cloud servers and web applications in ServerAvatar. Discover organizations, connected cloud provider accounts, server sizes, and supported timezones. Provision servers, create applications, inspect resource usage and logs, control services, and manage domains, SSL certificates, databases, firewall rules, cron jobs, system users, and backup listings.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "provision cloud servers",
+    "deploy web applications",
+    "manage SSL certificates",
+    "configure firewall rules",
+    "manage databases",
+    "inspect backup listings",
+    "manage server services",
+    "manage cron jobs",
+    "discover organizations and timezones"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/doodle",
+  "description": "Manage legacy Doodle group scheduling polls through an existing Enterprise API connection. Create, retrieve, list, and delete polls, submit or remove participant votes, read and add comments, and retrieve the connected user's identity. Doodle no longer supports new API access; existing Enterprise API customers should contact Doodle support about availability.",
+  "categories": ["scheduling-and-calendars"],
+  "skills": [
+    "create scheduling polls",
+    "manage group voting",
+    "configure poll options",
+    "manage participant responses",
+    "manage poll comments",
+    "identify the connected user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/doodle.png"
+}

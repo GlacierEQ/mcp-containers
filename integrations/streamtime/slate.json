@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/streamtime",
+  "description": "Manage Streamtime jobs, job plans, time entries, expenses, companies, and contacts. Retrieve quotes and invoices, record invoice payments, and manage labels. Search jobs and invoices with documented filters and pagination, inspect job-item assignments, and discover organisation, branch, rate-card, role, and user information.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage jobs",
+    "manage job phases and milestones",
+    "inspect job item assignments",
+    "log and update time entries",
+    "manage companies and contacts",
+    "retrieve quotes and invoices",
+    "record invoice payments",
+    "search jobs and invoices",
+    "discover search filter selectors",
+    "manage expenses and labels"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/streamtime.svg"
+}

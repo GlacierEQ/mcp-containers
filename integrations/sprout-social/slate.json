@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/sprout-social",
+  "description": "Discover authorized customers and connected profiles. Retrieve profile and post analytics, social messages, Listening data and customer care cases, subject to provider permissions and network availability. Prepare draft calendar entries with optional schedules, media and tags; upload media for draft use. Draft creation does not publish or confirm delivery.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "retrieve profile analytics",
+    "access post performance metrics",
+    "retrieve social messages",
+    "create draft posts",
+    "upload media files",
+    "query social listening data",
+    "retrieve customer care cases",
+    "retrieve account metadata",
+    "prepare scheduled drafts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sprout-social.png"
+}

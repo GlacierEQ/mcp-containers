@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/corrently",
+  "description": "Query German renewable energy and CO2 forecasts, electricity market prices, solar generation, renewable dispatch, and generation mix. Create and monitor optimized energy schedules, report consumption, compare PHEV charging and fueling, and create or update CO2 meters. Access existing energy-account balance, tariff, metering, and offset tools.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "iot-and-device-control"
+  ],
+  "skills": [
+    "query renewable energy index",
+    "forecast CO2 emissions",
+    "retrieve electricity pricing",
+    "create and monitor energy schedules",
+    "track meter CO2 readings",
+    "forecast solar generation",
+    "analyze electricity mix",
+    "compare PHEV charge vs fuel",
+    "view energy account balances",
+    "retrieve merit order analysis"
+  ]
+}

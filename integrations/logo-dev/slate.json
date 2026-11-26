@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/logodev",
+  "description": "Look up company brand profiles, colors, social links, and logo metadata by domain, stock ticker, cryptocurrency symbol, ISIN, or company name. Search for company domains, create logo display URLs, and download logo or brandmark files with configurable format, size, and theme.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "retrieve company logos",
+    "search brands by name",
+    "look up logos by domain",
+    "look up logos by ticker symbol",
+    "enrich brand data",
+    "extract brand colors",
+    "retrieve social media links",
+    "generate logo placeholders",
+    "download logo files",
+    "download brandmark files",
+    "look up stable brand IDs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/logo-dev.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/typless",
+  "description": "Extract structured fields, line items, and VAT rates from business documents with Typless. Submit asynchronous extractions, retrieve completed jobs, and add verified examples to training datasets. Includes legacy extraction, feedback, training, document discovery, and account profile tools.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "extract data from documents",
+    "submit asynchronous document extraction",
+    "retrieve completed extraction results",
+    "discover document types",
+    "add verified training documents",
+    "provide extraction feedback",
+    "retrieve user profile",
+    "train extraction models"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/typless.svg"
+}

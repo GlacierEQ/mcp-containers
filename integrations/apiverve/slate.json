@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/apiverve",
+  "description": "Connect to APIVerve utility APIs with one API key. Validate email addresses and phone numbers, analyze sentiment, check spelling, translate text, convert currencies, retrieve weather and IP geolocation, inspect DNS and SSL certificates, generate downloadable QR codes, and read account usage. A generic JSON endpoint tool supports other documented GET and POST APIs.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "validate emails and phone numbers",
+    "analyze text sentiment and spelling",
+    "translate text",
+    "generate downloadable QR codes",
+    "convert currencies",
+    "retrieve weather",
+    "inspect DNS records and SSL certificates",
+    "geolocate IP addresses",
+    "read account credit usage",
+    "call documented JSON utility endpoints"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/apiverve.png"
+}

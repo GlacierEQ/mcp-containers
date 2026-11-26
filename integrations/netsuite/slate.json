@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/netsuite",
+  "description": "Discover NetSuite record types and metadata available to your account and role. Read and filter native record collections, query data with SuiteQL, and create, update, upsert, delete or transform records where the native API permits those operations. Connect with OAuth 2.0 or an existing token-based authentication integration. Record changes can invoke configured scripts, workflows and financial effects.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "discover supported record types",
+    "inspect native record metadata",
+    "read and filter records",
+    "query data with SuiteQL",
+    "create and update supported records",
+    "upsert records by external ID",
+    "transform record types",
+    "delete supported records"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/netsuite.svg"
+}

@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/cloudcart",
+  "description": "Manage CloudCart products, orders, customers, product categories, and variant inventory. Discover vendor and customer-group IDs, retrieve product variants, update order statuses, and organize category hierarchies.",
+  "categories": ["e-commerce-and-retail"],
+  "skills": [
+    "manage products",
+    "manage orders and statuses",
+    "manage customer records",
+    "organize product categories",
+    "sync variant inventory",
+    "discover vendor and customer group IDs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/cloudcart.svg"
+}

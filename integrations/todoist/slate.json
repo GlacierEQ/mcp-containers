@@ -1,0 +1,23 @@
+{
+  "name": "@metorial/todoist",
+  "description": "Create, find, update, move, complete, and reopen Todoist tasks with due dates, priorities, labels, and natural language parsing. Organize projects and sections, manage saved filters and comments, discover collaborators, retrieve completed-task history, and inspect account identity and productivity statistics.",
+  "categories": [
+    "email-and-messaging",
+    "scheduling-and-calendars",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage tasks",
+    "organize projects and sections",
+    "set due dates and deadlines",
+    "add and manage comments",
+    "discover project collaborators",
+    "filter and search tasks",
+    "retrieve completed task history",
+    "track productivity statistics",
+    "manage labels and priorities",
+    "complete and reopen tasks",
+    "inspect connected account"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/todoist.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/copper",
+  "description": "Manage people, companies, leads, opportunities, projects, tasks and activities in Copper CRM. Search and update records, convert leads, discover pipelines and metadata, link related records, and identify the connected account and user.",
+  "categories": ["crm-and-sales-tools", "task-and-project-management"],
+  "skills": [
+    "manage contacts and companies",
+    "track sales opportunities",
+    "manage leads and conversions",
+    "log activities and interactions",
+    "manage tasks and projects",
+    "discover custom field definitions",
+    "link related entities",
+    "identify the connected account and user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/copper.png"
+}

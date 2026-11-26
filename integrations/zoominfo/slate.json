@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/zoominfo",
+  "description": "Search and enrich ZoomInfo contacts, companies, intent, scoops and news. Discover accepted fields and filters, inspect company hierarchy and technologies, and track API usage. Separate Enterprise-only WebSights and compliance capabilities require confirmed availability and entitlement.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "search contacts and companies",
+    "enrich controlled contact and company records",
+    "retrieve subscribed intent signals",
+    "access scoops and news",
+    "discover accepted filters and fields",
+    "inspect hierarchy and technologies",
+    "track request limits and credits"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/zoominfo.png"
+}

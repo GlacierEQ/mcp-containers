@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/zulip",
+  "description": "Send, search, retrieve, edit, and delete Zulip messages. Manage channel subscriptions, channel properties and topics, reactions, personal message flags, user groups, status, presence, and invitations. Read the connected account profile, server settings, and personal subscription preferences. Upload files for sharing in messages and list uploaded file metadata.",
+  "categories": ["email-and-messaging"],
+  "skills": [
+    "send and edit messages",
+    "manage channels and topics",
+    "search and paginate messages",
+    "add emoji reactions",
+    "upload and list files",
+    "manage user subscriptions",
+    "read account and server information",
+    "manage user groups",
+    "send user invitations",
+    "track user presence status"
+  ]
+}

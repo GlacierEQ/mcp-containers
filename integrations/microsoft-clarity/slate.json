@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/microsoft-clarity",
+  "description": "Retrieve Microsoft Clarity dashboard metrics, query traffic and behavioral analytics in natural language, and sample session recordings by date range, URL, device, browser, operating system, and location.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "export dashboard metrics",
+    "retrieve behavioral insights",
+    "query traffic and engagement analytics",
+    "sample session recordings",
+    "filter recordings by visitor segments"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/microsoft-clarity.jpeg"
+}

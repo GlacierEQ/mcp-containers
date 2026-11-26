@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/cody",
+  "description": "Use Cody business AI assistants with your knowledge base. Discover configured bots, organize documents in folders, import text, files, and webpages, and download documents as HTML. Create conversations with optional document focus, inspect response sources and usage, and receive AI answers directly or through streaming.",
+  "categories": [
+    "apis-and-http-requests",
+    "crm-and-sales-tools",
+    "note-taking-and-knowledge-bases"
+  ],
+  "skills": [
+    "list AI bots",
+    "upload knowledge base documents",
+    "manage document folders",
+    "create conversations",
+    "send messages to bots",
+    "stream AI responses",
+    "ingest webpage content",
+    "focus on specific documents",
+    "retrieve message history",
+    "download documents as HTML"
+  ]
+}

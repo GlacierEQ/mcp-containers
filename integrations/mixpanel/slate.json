@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/mixpanel",
+  "description": "Track, import, and query product analytics data. Send events, manage user and group profiles, query analytics reports including funnels, retention, segmentation, cohorts, event counts, and event property breakdowns, export raw event data as attachments, manage annotations, manage identities, and sync cohort membership changes via webhooks.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "track and import events",
+    "manage user profiles",
+    "manage group profiles",
+    "query funnel reports",
+    "query retention segmentation and event breakdowns",
+    "export raw event data",
+    "manage annotations",
+    "manage identities",
+    "sync cohort webhooks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/mixpanel.svg"
+}

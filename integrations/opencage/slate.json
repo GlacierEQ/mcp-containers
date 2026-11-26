@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/opencage",
+  "description": "Convert addresses and place names to coordinates, or coordinates to addresses, using OpenCage's worldwide geocoding API. Narrow forward results by country, bounding box, or proximity, and retrieve location annotations such as timezone, currency, road information, and alternative coordinate formats. Batch geocode up to ten location queries with one API request per query. Structured results include subdivision codes and, for reverse queries, distance from the requested coordinates when available.",
+  "categories": ["apis-and-http-requests", "web-search"],
+  "skills": [
+    "forward geocode addresses",
+    "reverse geocode coordinates",
+    "retrieve timezone and currency annotations",
+    "batch geocode location queries",
+    "filter results by country",
+    "get sunrise and sunset times",
+    "retrieve road and driving info",
+    "retrieve alternative coordinate representations",
+    "control result language"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/opencage.png"
+}

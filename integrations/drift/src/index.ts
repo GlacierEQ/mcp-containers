@@ -1,0 +1,48 @@
+import { Slate } from 'slates';
+import { spec } from './spec';
+import {
+  createContact,
+  createConversation,
+  deleteContact,
+  getBookedMeetings,
+  getContact,
+  getConversation,
+  getConversationStats,
+  getConversationTranscript,
+  getTokenInfo,
+  listConversations,
+  listCustomAttributes,
+  listPlaybooks,
+  listTeams,
+  listUsers,
+  manageAccount,
+  postTimelineEvent,
+  sendMessage,
+  updateContact,
+  updateUserAvailability
+} from './tools';
+export let provider = Slate.create({
+  spec,
+  tools: [
+    getContact,
+    createContact,
+    updateContact,
+    deleteContact,
+    listConversations,
+    getConversation,
+    getConversationTranscript,
+    getConversationStats,
+    createConversation,
+    sendMessage,
+    listUsers,
+    updateUserAvailability,
+    manageAccount,
+    postTimelineEvent,
+    listCustomAttributes,
+    getBookedMeetings,
+    listPlaybooks,
+    listTeams,
+    getTokenInfo
+  ],
+  triggers: []
+});

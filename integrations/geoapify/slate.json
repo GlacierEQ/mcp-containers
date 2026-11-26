@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/geoapify",
+  "description": "Geocode addresses, reverse geocode coordinates, and autocomplete addresses. Calculate routes and route matrices across multiple travel modes. Generate and retrieve isolines for reachability analysis. Search places, inspect place details, look up postcodes and boundaries, detect IP geolocation, and match GPS traces to roads. Batch geocode up to 1000 addresses or coordinates, with completed results available as downloadable JSON.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "geocode addresses",
+    "reverse geocode coordinates",
+    "calculate routes",
+    "search places and POIs",
+    "generate isochrones",
+    "compute route matrices",
+    "look up administrative boundaries",
+    "batch geocode addresses",
+    "batch reverse geocode coordinates",
+    "retrieve isoline results"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/geoapify.png"
+}

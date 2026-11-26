@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/zerobounce",
+  "description": "Validate single email addresses or batches for deliverability and domain details. Score email quality with AI, find business emails by name, and discover company email patterns. Check recent inbox activity, account credits, and API usage statistics.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "validate email addresses",
+    "score email quality with AI",
+    "find business email addresses",
+    "search domain email patterns",
+    "check email activity data",
+    "check account credit balance",
+    "retrieve API usage statistics"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/zerobounce.jpeg"
+}

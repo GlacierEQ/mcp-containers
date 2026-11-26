@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/listclean",
+  "description": "Verify individual email addresses, submit email batches, inspect verification lists, download CSV results, and retrieve account profile and verification credit balance.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "verify single email address",
+    "batch email verification",
+    "discover verification lists",
+    "download cleaned CSV results",
+    "check account credit balance",
+    "monitor verification status"
+  ]
+}

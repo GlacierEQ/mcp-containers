@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/krakenio",
+  "description": "Optimize images and PDFs from public URLs. Resize, crop, convert formats, preserve metadata, correct orientation, and generate responsive image sets. Store results in Amazon S3 and retrieve downloadable files. Query account plan and quota details.",
+  "categories": ["document-processing"],
+  "skills": [
+    "optimize and compress images",
+    "resize images",
+    "convert image formats",
+    "generate responsive image sets",
+    "compress PDF files",
+    "preserve image metadata",
+    "store to cloud storage",
+    "check account status"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/kraken-io.png"
+}

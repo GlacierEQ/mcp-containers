@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/proofly",
+  "description": "Manage social proof campaigns and retrieve notification settings, performance statistics, and captured leads. Discover and toggle campaigns, inspect notifications and visitor details, and view account activity, impression usage, and pixel settings.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "e-commerce-and-retail"],
+  "skills": [
+    "list campaigns",
+    "toggle campaign status",
+    "retrieve notification data",
+    "collect lead data",
+    "add external conversions",
+    "view activity logs",
+    "get user account info",
+    "track notification performance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/proofly.svg"
+}

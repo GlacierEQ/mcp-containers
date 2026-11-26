@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/formbricks",
+  "description": "Manage draft or published surveys and responses through the Formbricks Management API v1. Read the connected single workspace, contacts, action classes, and native contact attribute keys. Response processing can trigger configured integrations and follow-up messages.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "create and manage surveys",
+    "read and manage survey responses",
+    "read contacts",
+    "define action classes",
+    "discover contact attribute keys",
+    "retrieve workspace context"
+  ]
+}

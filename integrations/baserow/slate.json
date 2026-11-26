@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/baserow",
+  "description": "Read, filter, create, update, delete, and reorder rows in Baserow. Discover accessible tables and database structure, manage tables, fields, and views with JWT authentication, verify the current user, and upload files from public URLs.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "manage database tables",
+    "create and update rows",
+    "configure table fields",
+    "filter and search data",
+    "manage views",
+    "upload files",
+    "discover workspaces and databases",
+    "reorder rows"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/baserow.jpeg"
+}

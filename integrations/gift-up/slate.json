@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/gift-up",
+  "description": "Create, manage, redeem, and track Gift Up! gift cards and orders. Manage checkout items and item groups, transfer and top up balances, inspect financial transactions and promotions, and discover company, location, and shipping details.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "manage gift cards",
+    "redeem gift cards",
+    "create gift card orders",
+    "find gift card orders",
+    "transfer gift card balances",
+    "manage product items",
+    "retrieve transaction reports",
+    "inspect promotions",
+    "discover shipping options"
+  ]
+}

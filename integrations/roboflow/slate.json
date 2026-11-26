@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/roboflow",
+  "description": "Manage Roboflow computer vision projects and image datasets. Discover projects and image batches, upload and annotate images, search and tag datasets, generate and export dataset versions, start model training, run hosted object detection inference, and manage annotation jobs.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover projects and image batches",
+    "upload and manage images",
+    "annotate image datasets",
+    "train computer vision models",
+    "run object detection inference",
+    "create and export dataset versions",
+    "manage annotation jobs",
+    "search images visually"
+  ]
+}

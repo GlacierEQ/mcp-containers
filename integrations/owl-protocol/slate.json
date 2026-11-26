@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/owl-protocol",
+  "description": "Deploy ERC721 collections and mint NFTs on supported EVM-compatible blockchains. Manage project users, reusable token templates, token metadata, and contract metadata. Identify the connected project, discover deployed contract addresses and chain IDs, and list tokens belonging to project users. Authenticate with a project API key.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "deploy ERC721 collections",
+    "mint ERC721 tokens",
+    "manage token metadata",
+    "manage reusable token templates",
+    "manage project users",
+    "retrieve user wallet addresses",
+    "discover project contracts",
+    "list user tokens",
+    "manage contract metadata",
+    "identify current project"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/owl-protocol.png"
+}

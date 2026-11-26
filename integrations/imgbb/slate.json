@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/imgbb",
+  "description": "Upload images to ImgBB from base64-encoded data or an image URL and receive a downloadable image with publicly accessible hosted URLs. Set optional auto-expiration times for temporary hosting. Returns original and thumbnail URLs, a medium-sized URL when available, and viewer, display, and delete URLs.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload images",
+    "host images publicly",
+    "generate image URLs",
+    "set image auto-expiration",
+    "generate image thumbnails",
+    "upload base64 images",
+    "upload images from URL"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/plaid",
+  "description": "Access consented bank account data through Plaid: cached and current balances, transaction changes, routing numbers, account holder details, investments, liabilities and institution metadata. Manage Link tokens and Item access, evaluate Signal, enrich transactions, download Asset Reports, and authorize, create or cancel supported transfers. Product permissions, account consent and provider charges apply.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "retrieve account balances",
+    "fetch transaction history",
+    "get account routing numbers",
+    "retrieve account holder details",
+    "view investment holdings",
+    "authorize and manage transfers",
+    "evaluate ACH risk",
+    "create and download asset reports",
+    "enrich transaction data",
+    "discover financial institutions"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/plaid.png"
+}

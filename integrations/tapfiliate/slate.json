@@ -1,0 +1,23 @@
+{
+  "name": "@metorial/tapfiliate",
+  "description": "Manage affiliate marketing programs, affiliates, customers, conversions, and commissions. Discover payout methods, inspect balances, and record completed affiliate payments with their amount and currency. Track recurring customer attribution, organize affiliate groups and prospects, and configure multi-level marketing relationships.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "manage affiliates and groups",
+    "track conversions and sales",
+    "approve or disapprove commissions",
+    "record completed affiliate payments",
+    "track referred customers",
+    "manage affiliate programs",
+    "create and track clicks",
+    "configure MLM relationships",
+    "manage affiliate prospects",
+    "attach custom meta data",
+    "discover affiliate payout methods"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/tapfiliate.jpeg"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/pushover",
+  "description": "Send push notifications with configurable priorities, HTML or monospace formatting, images, custom sounds, and links. Track emergency acknowledgements and cancel retries. Discover and manage delivery groups and members, validate recipient keys, update smartwatch widgets, inspect account message limits, and migrate existing user keys to subscriptions.",
+  "categories": ["apis-and-http-requests", "email-and-messaging"],
+  "skills": [
+    "send push notifications",
+    "manage message priority levels",
+    "track emergency message receipts",
+    "manage delivery groups",
+    "push smartwatch widget data",
+    "validate user keys",
+    "attach images to messages",
+    "cancel emergency notifications",
+    "discover delivery groups",
+    "migrate user subscription keys",
+    "check account message limits"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pushover.png"
+}

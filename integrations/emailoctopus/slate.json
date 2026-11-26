@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/emailoctopus",
+  "description": "Manage email marketing lists, contacts, campaigns, and automations. Create, update, and delete contact lists and contacts with custom fields and tags. Bulk update contacts and upsert contacts by email. Retrieve campaign details and access campaign performance reports including opens, clicks, bounces, complaints, and unsubscribes. View contact-level and link-level campaign analytics. Trigger API-based automations for specific contacts.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage contact lists",
+    "create and update contacts",
+    "bulk update contacts",
+    "manage custom fields",
+    "manage contact tags",
+    "retrieve campaign details",
+    "view campaign reports",
+    "track opens and clicks",
+    "trigger email automations"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/emailoctopus.png"
+}

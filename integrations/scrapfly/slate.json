@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/scrapfly",
+  "description": "Scrape web pages with anti-bot bypass, proxy rotation, and JavaScript rendering. Capture full-page or targeted screenshots, extract structured document data, and crawl websites with configurable depth and URL filtering. Monitor or cancel crawls, retrieve paginated content, download WARC or HAR archives, and inspect account usage and subscription details.",
+  "categories": ["apis-and-http-requests", "web-search"],
+  "skills": [
+    "scrape web pages",
+    "capture website screenshots",
+    "extract structured data",
+    "crawl websites recursively",
+    "bypass anti-bot protection",
+    "render JavaScript pages",
+    "automate browser interactions",
+    "rotate proxies globally",
+    "AI-powered data extraction",
+    "inspect scraping account usage",
+    "cancel website crawls",
+    "download crawl archives"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@metorial/ko-fi",
+  "description": "Receive verified Ko-fi payment notifications with supporter details, decimal payment amounts, currencies, and original payment metadata. Includes Donation Received and an all-payments companion trigger. Configure the webhook URL manually in your Ko-fi account.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "receive payment notifications",
+    "receive donation details",
+    "track payment amounts and currencies",
+    "preserve supporter and payment metadata"
+  ]
+}

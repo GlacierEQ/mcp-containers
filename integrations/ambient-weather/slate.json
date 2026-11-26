@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/ambient-weather",
+  "description": "Retrieve the latest reported and historical readings from Ambient Weather personal weather stations. Discover devices, inspect sensor readings, and query historical data in 5 or 30 minute increments.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "list weather station devices",
+    "fetch historical weather data",
+    "read latest reported sensor data",
+    "read temperature and humidity",
+    "read wind speed and direction",
+    "read barometric pressure",
+    "read rain and UV levels"
+  ]
+}

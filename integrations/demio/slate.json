@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/demio",
+  "description": "Discover Demio webinar events and sessions, register participants, and retrieve attendance reports. Find session schedules, generate unique join links, retrieve registration fields, and filter participants by attendance status.",
+  "categories": ["crm-and-sales-tools", "scheduling-and-calendars"],
+  "skills": [
+    "list webinar events",
+    "retrieve event details",
+    "retrieve event session details",
+    "verify API connection",
+    "register participants",
+    "generate join links",
+    "retrieve attendee data",
+    "track attendance status",
+    "detect no-show registrants",
+    "monitor webinar completions"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/demio.png"
+}

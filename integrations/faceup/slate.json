@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/faceup",
+  "description": "Query FaceUp reporting statistics with date and classification filters, retrieve report metadata, and create or update employee directory entries by email.",
+  "categories": ["hr-and-recruiting", "legal-and-compliance", "task-and-project-management"],
+  "skills": [
+    "query report statistics",
+    "filter compliance analytics",
+    "retrieve report metadata",
+    "paginate reports",
+    "synchronize employee directory",
+    "update employee status"
+  ]
+}

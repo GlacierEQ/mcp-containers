@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/quaderno",
+  "description": "Work with Quaderno tax calculations, tax-ID validation, contacts, products, invoices, credit notes, expenses, estimates, recurring invoice templates, recorded transactions and payments, checkout sessions, jurisdiction catalog entries, and downloadable CSV reports.",
+  "categories": ["financial-data-and-stock-market", "legal-and-compliance"],
+  "skills": [
+    "calculate tax rates",
+    "create and manage invoices",
+    "record sales transactions",
+    "validate tax IDs",
+    "generate tax reports",
+    "manage contacts and products",
+    "track expenses",
+    "create checkout sessions",
+    "manage recurring billing",
+    "inspect tax jurisdiction catalog"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/quaderno.png"
+}

@@ -1,0 +1,18 @@
+# Formbricks API coverage
+
+20 public tools: 17 retained keys plus `get_response`, `get_contact`, and `list_contact_attribute_keys`. All input schemas remain top-level objects. All historical fields/types/enums remain; unsupported historical behavior returns actionable validation. Three attribute-class tools are deprecated; no triggers are registered.
+
+| Area | Native contract |
+| --- | --- |
+| Auth/context | `x-api-key`, auth-owned instance origin, bare single-workspace `GET /api/v1/management/me`; identity is workspace context, not a verified person. Saved auth origin takes precedence. Legacy token-only records use a validated stored configuration origin. |
+| Surveys | v1 list/get/POST/PUT/DELETE; native survey paging uses limit/offset; environmentId remains an accepted workspace alias. Questions remain supported and derived from blocks in reads. Required question flags/IDs and ending IDs are respected. Partial survey changes preserve omitted fields; empty updates are refused. |
+| Responses | v1 list/get/POST/PUT/DELETE; native paging uses limit/skip. Creation derives required workspace from an exact survey read. Answer values follow native string/number/string-array/string-object shapes. Native updates merge answer keys. |
+| Contacts | v1 list/get; omitted attributes remain omitted. Existing pagination selects a local slice because the v1 reference does not document native contact paging. |
+| Action classes | v1 list/POST/DELETE; code key and branch-specific noCodeConfig required. Automatic creation is unsupported. Exact mutation receipts are checked. |
+| Attribute keys | v1 list of native keys including nullable names; no attribute-definition writes invented. Historical attribute-classes routes are absent from the official router inventory. |
+
+Upstream requests are bounded, prohibit redirects, and use a static ServiceError adapter with numeric upstream status and suppressed transport ancestry. Complete write inputs and successful payloads are validated before mapping; configured raw, URL-encoded, Base64, Base64url and wrapped credential reflections are refused. Explicit native null response attributes take precedence over historical aliases. These local guards do not establish universal secrecy for shared pre-adapter HTTP traces.
+
+Write failures or incomplete receipts may follow an already committed provider operation. Inspect the provider's exact record and audit history before retrying; do not assume rollback. Deleting responses can delete associated response files/displays on the provider, while pipelines, follow-up messages, and audit history remain. Private tests use only synthetic open-text data and refuse cleanup if ownership, empty response inventory, or unattached action associations cannot be established.
+
+Official sources: [v1 API](https://formbricks.com/docs/api-reference/rest-api), [single-workspace me source](https://github.com/formbricks/formbricks/blob/main/apps/web/app/api/v1/management/me/route.ts), [survey alias and paging source](https://github.com/formbricks/formbricks/blob/main/apps/web/app/api/v1/management/surveys/route.ts), [response route and pipeline](https://github.com/formbricks/formbricks/blob/main/apps/web/app/api/v1/management/responses/route.ts), [response merge/deletion source](https://github.com/formbricks/formbricks/blob/main/apps/web/lib/response/service.ts), [action requirements](https://formbricks.com/docs/api-reference/management-api--action-class/create-action-class), [contact key discovery](https://formbricks.com/docs/api-reference/management-api--contact-attribute-keys/get-all-contact-attribute-keys), [current router inventory](https://github.com/formbricks/formbricks/tree/main/apps/web/app/api/v1/management).

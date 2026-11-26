@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/convertapi",
+  "description": "Convert files between supported formats, merge or split PDFs, compress documents, apply AES-256 protection, remove password protection, extract downloadable text with PDF OCR options, add text watermarks, and convert PDFs to the provider-default PDF/A setting. Discover current converters and parameters, upload or download temporary files, retrieve asynchronous job results, delete files or job retention records, and read account usage with a Master Token.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "convert file formats",
+    "merge PDF documents",
+    "split PDF documents",
+    "extract text with OCR",
+    "encrypt and decrypt documents",
+    "compress PDF files",
+    "watermark documents",
+    "chain conversion workflows",
+    "download temporary files",
+    "retrieve asynchronous results",
+    "read account usage"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/convertapi.png"
+}

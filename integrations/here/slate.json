@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/here",
+  "description": "Geocode addresses, reverse geocode coordinates, find places, and calculate road and public transit routes with HERE Technologies. Retrieve traffic and weather data, calculate route matrices and reachable areas, optimize vehicle tours, and estimate device positions from Wi-Fi and cellular measurements.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "geocode addresses to coordinates",
+    "reverse geocode coordinates",
+    "search places and POIs",
+    "calculate multi-modal routes",
+    "retrieve real-time traffic data",
+    "optimize fleet tour planning",
+    "estimate device positioning",
+    "retrieve weather forecasts",
+    "plan public transit journeys"
+  ]
+}

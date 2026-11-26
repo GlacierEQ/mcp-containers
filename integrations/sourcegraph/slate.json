@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/sourcegraph",
+  "description": "Search code with native query syntax, read repository files and metadata, and discover the authenticated user. On compatible Enterprise deployments, inspect and close batch changes, manage line-chart code insights, and configure code-monitor notifications. GraphQL compatibility depends on the deployment schema and permissions.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "search code",
+    "read files and directories",
+    "list and inspect repositories",
+    "inspect and close batch changes",
+    "manage code insights",
+    "manage code monitors",
+    "discover current user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sourcegraph.jpeg"
+}

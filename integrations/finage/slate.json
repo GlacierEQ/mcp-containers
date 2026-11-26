@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/finage",
+  "description": "Retrieve stock, forex, and cryptocurrency prices and historical bars; discover symbols; inspect company profiles and financial statements; convert currencies; and access market news, calendars, status, movers, sector performance, and stock technical analysis.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "news-and-media"
+  ],
+  "skills": [
+    "retrieve real-time stock prices",
+    "fetch historical OHLC data",
+    "convert foreign currencies",
+    "access cryptocurrency market data",
+    "retrieve financial fundamentals",
+    "search market news",
+    "look up technical indicators",
+    "retrieve financial calendars",
+    "get market movers",
+    "discover supported market symbols"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/finage.png"
+}

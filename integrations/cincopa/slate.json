@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/cincopa",
+  "description": "Manage Cincopa media assets, galleries, portal settings, and live streams. Search media, set metadata and tags, import files from URLs, track or abort imports, and prepare gallery ZIP downloads.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "manage media galleries",
+    "import and organize assets",
+    "search and filter media",
+    "manage live streams",
+    "configure portal settings",
+    "download galleries",
+    "set asset metadata and tags"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/cincopa.svg"
+}

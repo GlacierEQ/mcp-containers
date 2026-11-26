@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/prisma",
+  "description": "Manage Prisma Postgres projects, databases, connections, backups, and usage with the public REST API. Discover authorized workspaces and available regions, provision databases, transfer projects through controlled partner flows, and identify the authenticated principal.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "provision PostgreSQL databases",
+    "manage database connections",
+    "list and retrieve workspaces",
+    "create and manage projects",
+    "retrieve database backups",
+    "monitor database usage",
+    "transfer database ownership",
+    "discover available database regions",
+    "identify the authenticated principal"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/prisma.png"
+}

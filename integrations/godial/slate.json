@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/godial",
+  "description": "Manage calling lists, contacts, teams, and members in GoDial Enterprise. Discover list and team IDs, add contacts and members, and remove member accounts.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "create and manage contacts",
+    "manage calling lists",
+    "manage teams and agents",
+    "retrieve account information",
+    "assign contacts to agents"
+  ]
+}

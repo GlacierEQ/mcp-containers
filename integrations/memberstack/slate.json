@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/memberstack",
+  "description": "Manage Memberstack members, authentication tokens, free membership plans, and data table records. Create, retrieve, update, and delete members; manage profile fields and metadata; assign or remove free plans; and verify member JWTs. Discover data tables and their field definitions, query or count records, and create, update, or delete records.",
+  "categories": ["financial-data-and-stock-market", "security"],
+  "skills": [
+    "create and manage members",
+    "assign free membership plans",
+    "verify authentication tokens",
+    "manage custom fields and metadata",
+    "retrieve members by email",
+    "inspect member team memberships",
+    "discover data tables and field definitions",
+    "query and manage data records"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/memberstack.jpeg"
+}

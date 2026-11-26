@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/uploadcare",
+  "description": "Upload, store, find, organize, and download files from Uploadcare. Build image-processing CDN URLs, convert documents, encode videos, run file add-ons, manage metadata and tags, organize file groups, manage webhooks, and inspect the current project. Poll URL uploads and conversion jobs to track their progress.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload and store files",
+    "on-the-fly image processing",
+    "convert document formats",
+    "encode and process videos",
+    "manage file metadata",
+    "organize files into groups",
+    "scan files for viruses",
+    "detect objects in images",
+    "remove image backgrounds",
+    "manage webhooks"
+  ]
+}

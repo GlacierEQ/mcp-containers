@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/logdna",
+  "description": "Search and download paginated JSONL log exports, ingest logs with separate credentials, and manage saved views, preset alert templates, boards, categories, exclusion rules, archive configuration, ingestion controls, and byte usage reports.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "ingest log lines",
+    "search and export logs",
+    "manage saved views",
+    "configure alert notifications",
+    "create monitoring dashboards",
+    "manage exclusion rules",
+    "configure log archiving",
+    "control ingestion status",
+    "retrieve usage reports",
+    "manage view categories"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/logdna.png"
+}

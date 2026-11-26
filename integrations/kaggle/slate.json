@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/kaggle",
+  "description": "Search Kaggle competitions, datasets, notebooks, and models. Inspect files, leaderboards, submissions, metadata, and execution status; create dataset versions, push notebooks, and manage models and variations. Download dataset and competition data and specific model versions.",
+  "categories": ["apis-and-http-requests", "code-execution"],
+  "skills": [
+    "search competitions and inspect leaderboards",
+    "search datasets and inspect metadata",
+    "download dataset and competition files",
+    "create datasets and publish versions from upload tokens",
+    "push and run notebooks",
+    "inspect notebook output and run status",
+    "search and manage ML models and variations",
+    "download model variation versions"
+  ]
+}

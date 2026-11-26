@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/contentful-graphql",
+  "description": "Read Contentful published or preview content through native GraphQL queries, inspect generated schemas, and optionally discover account spaces with a separate management token.",
+  "categories": ["document-processing"],
+  "skills": [
+    "query entries by content type",
+    "filter and sort collections",
+    "traverse linked entries",
+    "preview draft content",
+    "retrieve localized content",
+    "query assets and media",
+    "resolve rich text references",
+    "introspect GraphQL schema",
+    "discover authorized management account spaces"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/contentful-graphql.svg"
+}

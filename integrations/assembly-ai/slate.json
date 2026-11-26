@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/assemblyai",
+  "description": "Transcribe pre-recorded and live audio/video to text with support for 99+ languages, code switching, speaker diarization, and multichannel audio. Apply audio intelligence models to extract sentiment analysis, entity detection, topic detection, key phrases, and content moderation from transcripts. Redact personally identifiable information from text and audio. Generate SRT/VTT subtitles and segment transcripts into paragraphs or sentences. Upload audio/video files for processing. Manage and delete transcripts. Use AssemblyAI's LLM Gateway for transcript-aware summarization, Q&A, and custom analysis, and Speech Understanding for transcript translation, speaker identification, and custom formatting. Stream real-time speech-to-text via WebSocket connections with temporary tokens.",
+  "categories": [
+    "apis-and-http-requests",
+    "language-translation",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "transcribe audio to text",
+    "real-time speech streaming",
+    "detect speaker identity",
+    "analyze transcript sentiment",
+    "extract named entities",
+    "redact personal information",
+    "generate subtitles and captions",
+    "summarize audio content",
+    "translate transcripts",
+    "apply LLMs to speech data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/assembly-ai.png"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/nextdns",
+  "description": "Manage NextDNS filtering profiles, including creating, renaming, inspecting, and deleting profiles. Configure security, privacy, parental controls, allow and deny lists, DNS rewrites, logging, and performance. Retrieve paginated DNS query logs and analytics, including time series, and clear log history.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "manage DNS filtering profiles",
+    "configure threat protection",
+    "manage ad and tracker blocklists",
+    "set parental controls",
+    "manage allow and deny lists",
+    "view DNS query analytics",
+    "configure logging settings",
+    "block specific services or categories",
+    "analyze query traffic distribution",
+    "rename DNS filtering profiles"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/nextdns.jpeg"
+}

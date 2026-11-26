@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/e2b",
+  "description": "Create, inspect, pause, resume, and terminate secure Linux cloud sandboxes. Configure timeouts, environment variables, metadata, and persistent volume mounts; save reusable snapshots, discover templates, read lifecycle events, and manage webhook subscriptions.",
+  "categories": ["apis-and-http-requests", "code-execution"],
+  "skills": [
+    "manage sandbox lifecycle",
+    "pause and resume sandboxes",
+    "create sandbox snapshots",
+    "discover sandbox templates",
+    "manage persistent volumes",
+    "manage lifecycle webhooks"
+  ]
+}

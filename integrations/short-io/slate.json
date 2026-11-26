@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/short-io",
+  "description": "Create, update, archive, delete, and search branded short links. Shorten URLs individually or in bulk, organize links in folders, customize social previews, retrieve click analytics and domain settings, and generate downloadable PNG or SVG QR codes. Configure expiration, passwords, mobile redirects, and split testing.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "create short links",
+    "bulk shorten URLs",
+    "discover domain settings",
+    "organize links in folders",
+    "track click analytics",
+    "generate QR codes",
+    "configure mobile redirects",
+    "set link expiration",
+    "manage Open Graph metadata",
+    "password protect links",
+    "retrieve domain statistics"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/short-io.jpeg"
+}

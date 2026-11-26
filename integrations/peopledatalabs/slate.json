@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/people-data-labs",
+  "description": "Enrich, search and identify person and company records, retrieve person profiles, enrich IP addresses, clean company/location/school inputs, enrich job titles and discover search values. Enrich known people and companies in bulk with ordered per-record statuses and credit information.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "enrich person profiles",
+    "enrich company profiles",
+    "search person dataset",
+    "search company dataset",
+    "identify matching persons",
+    "enrich IP addresses",
+    "clean and standardize data",
+    "enrich job titles",
+    "autocomplete search queries",
+    "bulk person enrichment",
+    "bulk company enrichment"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/coinmarketcal",
+  "description": "Search the CoinMarketCal V2 cryptocurrency event catalog by coin, date range, category, keyword, or impact. Retrieve event details, discover coins and categories, reconcile cancelled events, and read the authenticated API plan and monthly usage. Requires a V2 API key; data access depends on the plan.",
+  "categories": ["financial-data-and-stock-market", "news-and-media"],
+  "skills": [
+    "search cryptocurrency events",
+    "filter events by date range",
+    "filter events by coin",
+    "filter events by category",
+    "list available cryptocurrencies",
+    "list event categories",
+    "retrieve cryptocurrency event details",
+    "search cryptocurrency names and symbols",
+    "track cancelled cryptocurrency events",
+    "read API plan and quota usage"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/coinmarketcal.png"
+}

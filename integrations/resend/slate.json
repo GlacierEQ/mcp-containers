@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/resend",
+  "description": "Send, receive, and manage emails programmatically. Send transactional and marketing emails with HTML, plain text, templates, attachments, scheduling, and batch sending. Manage sent and received email metadata, sending domains, contacts, contact properties, segments, topics, broadcast campaigns, automations, events, reusable templates, API keys, logs, and webhook endpoints.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send transactional emails",
+    "send batch emails",
+    "receive inbound emails",
+    "manage sending domains",
+    "manage contacts, segments, and topics",
+    "manage contact properties",
+    "send broadcast campaigns",
+    "manage email templates",
+    "manage automations and events",
+    "download email attachments",
+    "schedule email delivery",
+    "inspect account logs",
+    "configure webhooks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/resend.png"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/aircall",
+  "description": "Manage calls, shared contacts, users and teams; discover numbers, tags and company context; send text messages and download existing call audio. Native acceptance and queued lifecycle outcomes remain explicit.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage calls and recordings",
+    "send SMS and MMS messages",
+    "create and manage contacts",
+    "transfer and route calls",
+    "manage users and availability",
+    "manage teams and numbers",
+    "tag and comment on calls",
+    "display insight cards",
+    "discover company context",
+    "download existing call audio"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/aircall.png"
+}

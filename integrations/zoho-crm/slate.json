@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/zoho-crm",
+  "description": "Manage Zoho CRM records across standard and custom modules with the current V8 APIs. Create, read, update, delete, search, and query records; discover module fields, layouts, custom views, and related lists; manage notes, tags, and record attachments; send CRM emails; inspect users and organization metadata; and subscribe to record change notifications.",
+  "categories": ["crm-and-sales-tools", "task-and-project-management"],
+  "skills": [
+    "manage leads and contacts",
+    "create and update deals",
+    "search and query records",
+    "send CRM emails",
+    "manage file attachments",
+    "discover module metadata",
+    "manage users",
+    "organize records with tags"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/zoho-crm.svg",
+  "version": "0.1.2"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/heygen",
+  "description": "Create AI avatar videos from text or audio, generate videos from prompts and Studio templates, translate videos with lip-sync, and synthesize speech. Discover avatars, voices, templates, supported translation languages, and account billing. Browse, upload, and delete assets and generated media. Poll asynchronous jobs and download completed media and subtitles.",
+  "categories": [
+    "apis-and-http-requests",
+    "document-processing",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "generate AI avatar videos",
+    "translate videos with lip-sync",
+    "create legacy streaming tokens",
+    "generate text-to-speech audio",
+    "create personalized video campaigns",
+    "manage video templates",
+    "upload and manage assets",
+    "create photo avatar videos",
+    "check account credit balance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/heygen.jpg"
+}

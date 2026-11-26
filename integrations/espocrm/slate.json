@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/espocrm",
+  "description": "Manage contacts, accounts, leads, opportunities, support cases, meetings, calls, and tasks in your EspoCRM instance. Read and manage built-in or custom entity records, convert leads, send emails, link related records, upload and download files, generate PDFs from templates, and read or post to activity streams.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage contacts and accounts",
+    "track leads and opportunities",
+    "manage support cases",
+    "schedule meetings and calls",
+    "send emails",
+    "generate PDF documents",
+    "manage custom records",
+    "upload and download files",
+    "link related records",
+    "read and post activity streams",
+    "identify the connected user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/espocrm.svg"
+}

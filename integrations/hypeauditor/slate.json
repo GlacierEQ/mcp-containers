@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/hypeauditor",
+  "description": "Search and discover influencers across Instagram, YouTube, TikTok, Twitter/X, Twitch, and Snapchat. Retrieve analytics reports, media, metrics history, brand mentions, and connected accounts. Look up discovery categories and posts matching content searches. Export reports as downloadable PDFs, organize reports in existing lists, analyze Instagram competitors, retrieve My Network profiles, and audit unlocked reports.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "discover influencers by filters",
+    "generate influencer analytics reports",
+    "detect fake followers",
+    "search posts by keywords",
+    "analyze competitor share of voice",
+    "organize influencer lists",
+    "export reports as PDF",
+    "find similar influencers"
+  ]
+}

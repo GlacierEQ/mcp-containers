@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/templated",
+  "description": "Generate images, videos, and PDFs from reusable templates. Create, inspect, update, duplicate, clone, and organize templates with tags and folders. Discover page and layer IDs, retrieve or duplicate existing renders, recreate editable templates from render payloads, and merge outputs into PDFs. List and delete uploaded images and fonts. Retrieve account identity, API usage, and quota information.",
+  "categories": ["document-processing"],
+  "skills": [
+    "render images from templates",
+    "generate PDF documents",
+    "render MP4 videos",
+    "manage templates and layers",
+    "discover multi-page template structure",
+    "inspect and duplicate renders",
+    "create templates from existing renders",
+    "list and delete uploaded fonts and images",
+    "organize with folders and tags",
+    "merge PDFs",
+    "retrieve account identity and usage"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/nozbe-teams",
+  "description": "Manage Nozbe projects, tasks, comments, and tags. Discover authorized spaces and members, organize project sections, assign tasks, set due dates and priority, and track time. List tag assignments to remove existing task labels. List results support filtering, sorting, and pagination.",
+  "categories": ["email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "create and manage projects",
+    "create and manage tasks",
+    "assign tasks to members",
+    "add and edit Markdown comments",
+    "manage tags and task assignments",
+    "set due dates and priority",
+    "track time on tasks",
+    "organize project sections",
+    "discover authorized spaces and members",
+    "filter and sort results"
+  ]
+}

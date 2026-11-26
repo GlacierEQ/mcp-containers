@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/lever",
+  "description": "Manage opportunities, shared candidate contacts, job postings and hiring pipelines in Lever. Discover users, requisitions, interview panels and feedback templates. Read opportunity activity, prepare file or resume downloads, and use existing interview, requisition and user workflows.",
+  "categories": ["hr-and-recruiting"],
+  "skills": [
+    "manage candidate opportunities",
+    "create and update job postings",
+    "track pipeline stages",
+    "read opportunity activity",
+    "manage hiring requisitions",
+    "download resumes and files",
+    "discover users and resource IDs",
+    "manage externally managed interviews"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/lever.png",
+  "version": "0.1.2"
+}

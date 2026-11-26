@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/cisco-webex",
+  "description": "Send and manage messages, spaces, space memberships and teams. Schedule and manage meetings, discover people and the authenticated person or bot, and read meeting recordings. Prepare exact message files and authorized recording files for download. Webex scopes, roles, licenses, retention and file-scanning policies apply.",
+  "categories": ["email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "send and manage messages",
+    "create and manage spaces",
+    "manage space memberships",
+    "discover and manage teams",
+    "schedule and manage meetings",
+    "discover people and current identity",
+    "read meeting recordings",
+    "download message and recording files"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/webex.png"
+}

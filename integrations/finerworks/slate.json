@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/finerworks",
+  "description": "Submit, discover, manage and track print-on-demand orders. Identify the connected account, browse virtual inventory SKUs and product catalogs, price products and shipping, validate addresses, manage image files, and generate downloadable frame previews.",
+  "categories": ["document-processing", "e-commerce-and-retail"],
+  "skills": [
+    "submit print-on-demand orders",
+    "track order production status",
+    "upload and manage images",
+    "browse product catalog pricing",
+    "configure framing options",
+    "discover virtual inventory SKUs",
+    "retrieve shipping options",
+    "validate recipient addresses",
+    "update customer information"
+  ]
+}

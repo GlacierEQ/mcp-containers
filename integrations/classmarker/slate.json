@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/classmarker",
+  "description": "Discover exam assignments, retrieve recent scores, manage question-bank content and categories, and control exam access codes. Validate question and category changes before saving, and download certificate PDFs returned with exam results.",
+  "categories": ["education-and-learning"],
+  "skills": [
+    "retrieve exam results",
+    "manage quiz questions",
+    "organize question categories",
+    "manage exam access lists",
+    "discover available tests",
+    "validate question changes",
+    "download exam certificates"
+  ]
+}

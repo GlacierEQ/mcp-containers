@@ -1,0 +1,17 @@
+{
+  "name": "@github/github-actions",
+  "description": "Manage GitHub Actions workflows, runs, jobs, artifact and log downloads, encrypted secrets, visible variables, caches, self-hosted runners, and repository Actions policies. Dispatch and rerun workflows, inspect pending environment reviews, and identify the connected GitHub user.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "trigger workflow runs",
+    "manage workflow secrets",
+    "manage workflow variables",
+    "download workflow artifacts",
+    "manage self-hosted runners",
+    "configure actions permissions",
+    "re-run failed jobs",
+    "manage workflow caches",
+    "download job logs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/github.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/parsioio",
+  "description": "Manage Parsio mailboxes, submit HTML or text for asynchronous or synchronous parsing, retrieve extracted JSON, and inspect documents. List and manage existing parsing templates, clone templates between mailboxes, configure and inspect webhooks, retrieve collected email addresses, and reprocess or skip documents.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "manage parsing mailboxes",
+    "parse HTML and text",
+    "retrieve parsed JSON",
+    "inspect document processing",
+    "manage parsing templates",
+    "clone templates between mailboxes",
+    "configure and inspect webhooks",
+    "collect email addresses",
+    "reprocess and skip documents"
+  ]
+}

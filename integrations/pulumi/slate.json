@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/pulumi",
+  "description": "Manage Pulumi Cloud stacks, deployment operations, ESC environments, personal access tokens and webhooks. Discover account identity and organizations, inspect update history and deployment logs, search cloud resources, and read policy packs, organization members and audit logs.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "discover account and organizations",
+    "manage stacks and tags",
+    "trigger and monitor deployments",
+    "download ESC definitions",
+    "open ESC environments",
+    "search cloud resources",
+    "read organization members and policies",
+    "read audit logs",
+    "manage webhooks",
+    "manage personal access tokens"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pulumi.png"
+}

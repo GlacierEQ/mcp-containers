@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/pilvio",
+  "description": "Manage Pilvio virtual machines, block storage, snapshots, object storage, private networks, floating IPs, firewalls, load balancers, SSH keys, and S3 credentials. Discover the current user, authorized billing accounts, datacenter locations, resource pools, OS images, bootable media, and VM parameter constraints.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage virtual machines",
+    "manage block storage disks",
+    "create and restore snapshots",
+    "manage object storage buckets",
+    "configure private networks",
+    "manage floating IPs",
+    "configure firewall rules",
+    "manage network load balancers",
+    "manage SSH keys",
+    "discover billing accounts",
+    "inspect current user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pilvio.png"
+}

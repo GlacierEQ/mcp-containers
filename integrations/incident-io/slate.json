@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/incidentio",
+  "description": "Declare, read and edit incidents; ingest HTTP alert events; inspect on-call coverage and manage temporary overrides; maintain catalog entries; discover status pages and publish incident updates. Read incident configuration, users, follow-ups and automation workflows.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "declare and edit incidents",
+    "read alerts and ingest HTTP events",
+    "inspect on-call coverage",
+    "create and remove schedule overrides",
+    "maintain catalog entries",
+    "publish status page incident updates",
+    "read post-incident follow-ups",
+    "discover users and incident configuration",
+    "inspect automation workflows"
+  ]
+}

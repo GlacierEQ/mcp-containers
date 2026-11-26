@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/outline",
+  "description": "Create, read, edit, search and organize Outline documents and collections. Manage collection access, comments and groups, inspect the authenticated user and workspace, and download Markdown exports.",
+  "categories": [
+    "document-processing",
+    "email-and-messaging",
+    "note-taking-and-knowledge-bases"
+  ],
+  "skills": [
+    "create and edit documents",
+    "search knowledge base",
+    "manage collections",
+    "manage collection access",
+    "manage groups",
+    "manage comments",
+    "archive and delete documents",
+    "export Markdown documents",
+    "inspect workspace identity"
+  ]
+}

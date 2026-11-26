@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/lexoffice",
+  "description": "Manage Lexware Office contacts, articles, invoices, quotations, credit notes, order confirmations and bookkeeping vouchers. Discover exact resource IDs and reference data, read payment and organization status, and download finalized PDFs or supported XRechnung XML documents.",
+  "categories": ["crm-and-sales-tools", "financial-data-and-stock-market"],
+  "skills": [
+    "create invoices and quotations",
+    "manage contacts and vendors",
+    "manage bookkeeping vouchers",
+    "track payment status",
+    "manage articles and products",
+    "create credit notes and order confirmations",
+    "query voucher lists",
+    "discover reference data",
+    "download finalized documents"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/lexoffice.png"
+}

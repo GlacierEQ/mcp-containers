@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/imagekit",
+  "description": "Upload files from public URLs or Base64 data; search, inspect, update, copy, move, rename, delete, and manage file versions in the ImageKit Media Library. Manage tags, custom metadata definitions, folders, asynchronous folder jobs, technical file metadata, and CDN purge status. Download original published files or versions through short-lived signed links.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload media files",
+    "manage digital assets",
+    "search and filter files",
+    "download original files",
+    "retrieve technical metadata",
+    "manage custom metadata fields",
+    "manage folders and bulk jobs",
+    "purge CDN cache",
+    "bulk tag operations",
+    "manage file versions"
+  ]
+}

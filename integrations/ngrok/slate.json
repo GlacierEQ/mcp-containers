@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/ngrok",
+  "description": "Manage ngrok cloud endpoints and traffic policies, reserved domains and TCP addresses, connected tunnels and agent sessions, IP policies, TLS certificates, SSH credentials and certificate authorities, API keys, authtokens, bot service accounts, vaults, secrets, and audit or traffic event delivery to supported cloud destinations.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "manage endpoints and tunnels",
+    "reserve domains and TCP addresses",
+    "manage TLS certificates",
+    "configure IP access policies",
+    "manage API keys and authtokens",
+    "manage SSH credentials and certificate authorities",
+    "configure event log subscriptions",
+    "export logs to cloud destinations",
+    "manage bot service accounts",
+    "manage secrets and vaults"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ngrok.jpeg"
+}

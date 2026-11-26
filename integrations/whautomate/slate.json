@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/whautomate",
+  "description": "Send omnichannel messages across WhatsApp, Instagram, Telegram, and Messenger. Manage clients and contacts with tagging and segmentation. Schedule appointments, group classes, and participant bookings. Create WhatsApp broadcasts and inspect delivery logs. Manage services, service categories, staff availability, and business locations.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "send omnichannel messages",
+    "manage clients and contacts",
+    "schedule appointments",
+    "manage group classes",
+    "broadcast WhatsApp templates",
+    "segment audiences",
+    "manage tags",
+    "manage staff availability"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/whautomate.png"
+}

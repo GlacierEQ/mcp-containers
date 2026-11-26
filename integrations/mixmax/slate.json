@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/mixmax",
+  "description": "Read email activity, sequences, tasks, templates, polls, scheduling and analytics. Manage unsent drafts, contacts, meeting types, teams, unsubscribe lists and paused rules, with explicit controls for sending and connected Salesforce operations.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "read email activity",
+    "manage sequence recipients",
+    "read tasks",
+    "manage email templates",
+    "manage unsent drafts",
+    "manage meeting types",
+    "manage contacts",
+    "manage paused rules",
+    "query analytics",
+    "manage unsubscribe lists"
+  ]
+}

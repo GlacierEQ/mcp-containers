@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/perigon",
+  "description": "Search news articles and story clusters with keyword, entity, source, location, date, and sentiment filters. Discover people, companies, journalists, media sources, and topics; search Wikipedia pages; and identify the connected organization and account usage limits.",
+  "categories": ["apis-and-http-requests", "news-and-media"],
+  "skills": [
+    "search news articles",
+    "retrieve story clusters",
+    "search people profiles",
+    "search company profiles",
+    "search journalist profiles",
+    "discover media sources",
+    "analyze article sentiment",
+    "search Wikipedia pages",
+    "filter by topic category",
+    "check account usage limits"
+  ]
+}

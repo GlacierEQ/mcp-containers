@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/moosend",
+  "description": "Create and manage draft campaigns, discover verified senders, inspect campaign analytics, and manage email lists, subscribers, custom fields and segments. Send campaign or transactional messages to authorized audiences, with partial acceptance receipts and explicit subscription effects.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "create email campaigns",
+    "send transactional emails",
+    "manage mailing lists",
+    "manage subscribers",
+    "create audience segments",
+    "retrieve campaign analytics",
+    "manage custom fields",
+    "schedule campaign delivery",
+    "run A/B tests",
+    "bulk remove subscribers",
+    "discover verified senders"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/moosend.png"
+}

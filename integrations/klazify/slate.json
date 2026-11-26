@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/klazify",
+  "description": "Classify websites, domains, IP addresses, and emails into structured business data. Retrieve company profiles, revenue estimates, headquarters, technologies, social profiles, competitors, and domain registration data. Download brand logos, inspect IAB labels and category taxonomies, and discover domains by category, technology, headquarters country, company size, or traffic rank.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "categorize websites and domains",
+    "enrich company profiles",
+    "retrieve brand logos",
+    "detect technology stacks",
+    "find social media links",
+    "identify competitor domains",
+    "detect parked domains",
+    "lookup domain registration data",
+    "classify mobile apps",
+    "inspect IAB labels and category taxonomies",
+    "discover domains by company and technology filters"
+  ]
+}

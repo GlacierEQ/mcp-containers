@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/curated",
+  "description": "Manage Curated newsletters, including publication discovery, issue content and statistics, draft creation and deletion, collected links, email subscribers, and category discovery. Publishing issues requires the Curated web interface.",
+  "categories": ["crm-and-sales-tools", "document-processing", "email-and-messaging"],
+  "skills": [
+    "discover publication IDs",
+    "read newsletter issues and statistics",
+    "create and delete draft issues",
+    "collect and manage links",
+    "retrieve individual link details",
+    "subscribe and unsubscribe emails",
+    "read subscriber details",
+    "discover publication categories",
+    "organize links into draft issues"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/curated.png"
+}

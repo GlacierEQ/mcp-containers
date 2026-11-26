@@ -1,0 +1,23 @@
+{
+  "name": "@metorial/eodhd-apis",
+  "description": "Retrieve historical and intraday prices, delayed quotes, company fundamentals, news and sentiment, dividends and splits, insider transactions, financial calendars, stock screening, technical indicators, macroeconomic indicators, economic events, exchange details, and account API usage.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "news-and-media"
+  ],
+  "skills": [
+    "retrieve historical price data",
+    "access fundamental financial data",
+    "screen stocks by criteria",
+    "compute technical indicators",
+    "fetch financial news sentiment",
+    "retrieve options chain data",
+    "look up corporate actions",
+    "access macroeconomic indicators",
+    "look up economic events",
+    "inspect exchange hours and holidays",
+    "check account API usage"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/eodhd-apis.svg"
+}

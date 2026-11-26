@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/dub",
+  "description": "Create and manage short links with custom domains, UTM parameters, targeting, expiration, and conversion tracking. Retrieve click and conversion analytics, inspect events, track leads and sales, manage customers, organize links with tags and folders, download QR codes, and retrieve URL metatags.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "create and manage short links",
+    "retrieve click and conversion analytics",
+    "track lead and sale events",
+    "manage customers",
+    "manage custom domains",
+    "organize links with tags and folders",
+    "download QR codes",
+    "retrieve URL metatags"
+  ]
+}

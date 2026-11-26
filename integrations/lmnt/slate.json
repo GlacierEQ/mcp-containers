@@ -1,0 +1,7 @@
+{
+  "name": "@metorial/lmnt",
+  "description": "Retired integration: LMNT has shut down its speech generation service. The existing speech, voice-management, and account tool contracts are retained for compatibility, but provider operations and new connections are unavailable.",
+  "categories": ["apis-and-http-requests", "speech-recognition-and-synthesis"],
+  "skills": [],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/lmnt.jpeg"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/zoho",
+  "description": "Manage Zoho CRM, Bigin, Books, Inventory, Invoice, Desk, Mail, People, and Projects from one connection. Discover organizations and accounts, manage records and financial documents, work with support tickets and email, and organize employee and project data.",
+  "categories": ["crm-and-sales-tools", "financial-data-and-stock-market"],
+  "skills": [
+    "manage CRM records",
+    "create and track invoices",
+    "manage support tickets",
+    "manage employee HR records",
+    "organize projects and tasks",
+    "discover Zoho organization and portal IDs",
+    "query CRM data using COQL",
+    "manage Bigin pipelines and records",
+    "manage inventory and orders",
+    "manage Zoho Invoice billing",
+    "manage email, folders, tasks, notes, and bookmarks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/zoho.png",
+  "version": "0.1.2"
+}

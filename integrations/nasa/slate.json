@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/nasa",
+  "description": "Read NASA astronomy, asteroid, EPIC Earth imagery, natural event, space weather, media, technology project, exoplanet, and solar-system data. Search satellite TLE records through NASA's catalog-linked community service. Retrieve downloadable images, media, metadata, and video captions. Legacy Earth and Mars Rover APIs are archived; historical availability is not guaranteed. All tools are read-only.",
+  "categories": ["apis-and-http-requests", "education-and-learning"],
+  "skills": [
+    "retrieve astronomy picture of day",
+    "search near-Earth asteroids",
+    "browse Mars rover photos",
+    "view Earth satellite imagery",
+    "track natural events",
+    "query space weather data",
+    "search NASA image library",
+    "lookup satellite orbital elements",
+    "query exoplanet archive",
+    "retrieve technology project data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/nasa.png"
+}

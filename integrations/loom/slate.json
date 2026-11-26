@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/loom",
+  "description": "Retrieve Loom oEmbed metadata, generate fixed or responsive video embed snippets and replace supported Loom links in text. Existing video visibility applies; recording and workspace administration are outside this integration.",
+  "categories": ["email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "embed video players",
+    "retrieve anonymous video metadata",
+    "generate embed URLs",
+    "replace Loom links with embed snippets"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/loom.png"
+}

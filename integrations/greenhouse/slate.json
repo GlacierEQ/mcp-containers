@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/greenhouse",
+  "description": "Manage Greenhouse candidates and applications through Harvest v3 OAuth. Create and update candidate records, advance or reject applications, create jobs from templates, and read jobs, offers, interviews, users, departments and offices. Discover rejection reasons, verify the current organization and download application files. Stage changes and rejections can retain history and run configured automation.",
+  "categories": ["hr-and-recruiting"],
+  "skills": [
+    "manage candidate records",
+    "read application status and stages",
+    "advance and reject applications",
+    "create jobs from templates",
+    "read offers and interviews",
+    "read organization structure",
+    "discover rejection reasons",
+    "download application files",
+    "verify the authenticated organization"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/greenhouse.png"
+}

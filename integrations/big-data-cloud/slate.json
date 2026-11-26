@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/bigdatacloud",
+  "description": "Look up IPv4 and IPv6 locations and IP security indicators, reverse geocode coordinates, validate phone numbers and email addresses, retrieve country and time zone information, and inspect ASN peers and BGP networks.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "geolocate IP addresses",
+    "assess IP security risk",
+    "reverse geocode coordinates",
+    "validate phone numbers",
+    "verify email addresses",
+    "detect VPNs and proxies",
+    "look up ASN details",
+    "retrieve network metadata",
+    "identify IP hazards",
+    "look up country information",
+    "convert UTC time to local time",
+    "list ASN peers",
+    "inspect CIDR networks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/big-data-cloud.png"
+}

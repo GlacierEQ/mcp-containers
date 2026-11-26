@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/membervault",
+  "description": "List MemberVault products, grant or revoke product access, create user accounts, and permanently delete users and their data.",
+  "categories": ["crm-and-sales-tools", "e-commerce-and-retail", "education-and-learning"],
+  "skills": [
+    "add user to product",
+    "remove user from product",
+    "delete user account",
+    "list products",
+    "create user account"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/membervault.png"
+}

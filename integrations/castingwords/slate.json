@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/castingwords",
+  "description": "Order audio and video transcription, follow processing status and billing holds, download transcripts and captions, upgrade or cancel audiofiles, review invoices and balance, and read the account notification URL.",
+  "categories": ["document-processing", "speech-recognition-and-synthesis"],
+  "skills": [
+    "order audio transcription",
+    "retrieve completed transcripts",
+    "track transcription status",
+    "upgrade transcription orders",
+    "cancel and refund orders",
+    "view invoice details",
+    "check prepay balance",
+    "download transcript and caption files",
+    "read account notification URL"
+  ]
+}

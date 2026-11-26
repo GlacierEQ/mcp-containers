@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/humanitix",
+  "description": "Retrieve events, orders, tickets, and account tags from Humanitix. Discover event dates, filter orders and tickets, inspect attendee and payment details, and check tickets in or out.",
+  "categories": ["e-commerce-and-retail", "scheduling-and-calendars"],
+  "skills": [
+    "retrieve event details",
+    "fetch order information",
+    "retrieve ticket details",
+    "retrieve event tags",
+    "list account events",
+    "check tickets in",
+    "check tickets out"
+  ]
+}

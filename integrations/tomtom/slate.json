@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/tomtom",
+  "description": "Search and reverse-geocode addresses and places, recognize autocomplete query terms, discover POI categories, calculate routes and route matrices, optimize waypoints, and retrieve real-time traffic flow and incidents. Calculate reachable ranges with time, distance, fuel, or energy budgets and match GPS traces to roads. Existing tools also manage geofencing projects, fences, alerts, tracked objects, location history, and notification contact groups.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "search and geocode addresses",
+    "plan optimized routes",
+    "retrieve real-time traffic data",
+    "display map tiles",
+    "create and manage geofences",
+    "track object locations",
+    "snap GPS points to roads",
+    "configure geofence alerts",
+    "calculate route matrices",
+    "manage notification contacts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/tomtom.svg"
+}

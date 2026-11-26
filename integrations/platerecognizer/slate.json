@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/plate-recognizer",
+  "description": "Recognize license plates and vehicle attributes in still images. Extract VINs, trailer IDs, odometers, shipping container markings, USDOT numbers, and boat registration numbers. Blur plates and faces, download processed images, and inspect usage and account licenses.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control", "security"],
+  "skills": [
+    "recognize license plates",
+    "identify vehicle make and model",
+    "extract VIN numbers",
+    "blur plates and faces",
+    "read shipping container codes",
+    "read USDOT numbers",
+    "read boat registration numbers",
+    "monitor API usage statistics",
+    "extract trailer IDs",
+    "read odometer values",
+    "list account licenses"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/platerecognizer.png"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/needle",
+  "description": "Manage Needle document collections, add and remove indexed files, retrieve indexing statistics, and search document passages. Generate upload URLs for local files, download existing files, and inspect files synchronized by data source connectors.",
+  "categories": [
+    "apis-and-http-requests",
+    "note-taking-and-knowledge-bases",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage document collections",
+    "semantic search documents",
+    "upload and index files",
+    "inspect connector files",
+    "retrieve collection statistics",
+    "generate file upload URLs",
+    "download collection files",
+    "list data source connectors"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/needle.png"
+}

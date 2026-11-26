@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/procfu",
+  "description": "Automate Podio items and comments, discover organizations and apps, run ProcScript, manage global variables, trigger workflows, query MySQL, and send requests through configured OAuth services. Inspect account usage and recent errors.",
+  "categories": ["apis-and-http-requests", "code-execution", "task-and-project-management"],
+  "skills": [
+    "manage Podio items and comments",
+    "discover Podio organizations and apps",
+    "trigger workflow automations",
+    "execute saved ProcScript code",
+    "manage global variables",
+    "query MySQL databases",
+    "send OAuth service requests",
+    "inspect account usage and recent errors"
+  ]
+}

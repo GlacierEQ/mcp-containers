@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/pdfless",
+  "description": "Discover workspace templates, inspect the connected workspace, and generate downloadable PDF documents from HTML/CSS templates with dynamic JSON data. Templates support variables, conditionals, loops, barcodes, metadata, and bookmarks. PDF protection and permission controls depend on your subscription.",
+  "categories": ["document-processing"],
+  "skills": [
+    "generate PDF from template",
+    "list document templates",
+    "inspect connected workspace",
+    "populate dynamic template data",
+    "encrypt and protect PDFs",
+    "generate barcodes",
+    "set PDF metadata",
+    "create PDF bookmarks",
+    "control page styling"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pdfless.png"
+}

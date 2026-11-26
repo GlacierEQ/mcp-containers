@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/runpod",
+  "description": "Manage Runpod GPU/CPU Pods, queue-based Serverless endpoints, deployment templates, private registry credentials, and network volumes. Discover compute types and data centers, submit inference jobs, read status and streaming output, cancel or retry jobs, purge queues, monitor endpoint health, and inspect account identity and billing.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover compute and locations",
+    "manage GPU and CPU Pods",
+    "deploy queue-based Serverless endpoints",
+    "submit inference jobs",
+    "read job status and streaming output",
+    "manage network volumes",
+    "manage deployment templates",
+    "manage private registry credentials",
+    "monitor endpoint health",
+    "access account and billing"
+  ]
+}

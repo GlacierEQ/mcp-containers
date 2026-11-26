@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/gusto",
+  "description": "Discover the authorized Gusto company, read personnel and payroll records, and manage documented benefits, locations, departments and compensation. Payroll processing, contractor payment writes, job management and form metadata require approved Embedded Payroll capabilities.",
+  "categories": ["financial-data-and-stock-market", "hr-and-recruiting"],
+  "skills": [
+    "discover the authorized company and scopes",
+    "read employees, contractors and payrolls",
+    "manage documented benefits and compensation",
+    "manage company locations and departments",
+    "read time off activity",
+    "inspect form metadata with approved access"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/gusto.svg",
+  "version": "0.1.2"
+}

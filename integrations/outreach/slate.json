@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/outreach",
+  "description": "Manage prospects, accounts, sequences, enrollments, tasks, opportunities, email templates and snippets in Outreach. Read email engagement, log external calls, and discover users, mailboxes and configured metadata.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage prospects and accounts",
+    "manage sequences and enrollment transitions",
+    "read email delivery and engagement",
+    "log external calls",
+    "update sales tasks",
+    "track opportunities",
+    "manage templates and snippets",
+    "discover users and safe metadata"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/outreach.png"
+}

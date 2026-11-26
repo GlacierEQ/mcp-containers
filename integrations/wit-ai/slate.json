@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/witai",
+  "description": "Analyze text for intents, entities, and traits, detect languages, and synthesize downloadable speech with Wit.ai. Manage apps, model version tags, entities, intents, traits, and annotated training utterances, and export app configurations.",
+  "categories": [
+    "apis-and-http-requests",
+    "language-translation",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "extract intents from text",
+    "synthesize speech from text",
+    "detect language",
+    "extract entities and traits",
+    "manage training utterances",
+    "manage NLU apps",
+    "manage model version tags",
+    "export apps"
+  ]
+}

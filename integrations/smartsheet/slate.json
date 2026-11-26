@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/smartsheet",
+  "description": "Create and manage sheets, rows, columns, workspaces, and folders. Read dashboards and reports, search sheet data, discuss work, send sheets or rows by email, and request collaborator updates. Share sheets and workspaces with users or groups, and retrieve the current user profile.",
+  "categories": ["email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "manage sheets and rows",
+    "organize workspaces and folders",
+    "share sheets and workspaces",
+    "create discussions and comments",
+    "search across sheets",
+    "send sheets via email",
+    "manage users",
+    "retrieve individual rows",
+    "create update requests"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/smartsheet.png"
+}

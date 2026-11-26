@@ -1,0 +1,24 @@
+{
+  "name": "@metorial/polygonio",
+  "description": "Query Polygon.io (now Massive) REST market data across stocks, options, forex, crypto, and indices. Retrieve aggregate bars, daily prices, trades, quotes, snapshots, and technical indicators. Search tickers and financial news, inspect company details and legacy financial reports, discover market reference codes, check market status and holidays, and retrieve corporate actions with historical adjustment factors. Data availability and freshness depend on the API subscription.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "news-and-media"
+  ],
+  "skills": [
+    "retrieve stock market data",
+    "query options contracts",
+    "fetch forex quotes",
+    "get cryptocurrency trades",
+    "compute technical indicators",
+    "lookup ticker details",
+    "retrieve stock financials",
+    "search financial news",
+    "check market status",
+    "discover market reference codes",
+    "retrieve corporate action adjustment factors",
+    "analyze daily market-wide bars"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/polygon-io.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/recruitee",
+  "description": "Manage candidates, job offers, talent pools, and candidate placements in the company-scoped ATS API. Search and update profiles, create profile fields and notes, add or remove candidate tags, transition offer and pipeline status, and prepare existing candidate files for download. Discover the authenticated identity, departments, locations, and disqualification reasons.",
+  "categories": ["hr-and-recruiting"],
+  "skills": [
+    "manage candidates",
+    "create and update job offers",
+    "manage candidate placements",
+    "search candidates",
+    "download existing candidate files",
+    "manage talent pools",
+    "create candidate profile fields",
+    "manage candidate notes and tags",
+    "discover identity and reference data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/recruitee.png"
+}

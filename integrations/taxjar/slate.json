@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/taxjar",
+  "description": "Calculate sales tax, inspect rates and tax categories, manage order and refund reporting records and customer exemptions, read configured nexus regions, and validate supported US addresses.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "calculate sales tax",
+    "look up tax rates",
+    "manage order transactions",
+    "manage refund transactions",
+    "manage customer exemptions",
+    "list product tax categories",
+    "retrieve nexus regions",
+    "validate US addresses",
+    "retrieve summarized tax rates"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/taxjar.svg"
+}

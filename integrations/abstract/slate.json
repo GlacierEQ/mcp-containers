@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/abstract",
+  "description": "Validate email addresses, phone numbers, VAT numbers, and IBANs. Enrich companies and assess email reputation, phone intelligence, and IP security. Look up exchange rates, holidays, and timezones. Extract website content and generate downloadable screenshots, optimized images, and user avatars.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market", "security"],
+  "skills": [
+    "validate email addresses",
+    "validate phone numbers",
+    "geolocate IP addresses",
+    "enrich company data",
+    "convert currency exchange rates",
+    "look up public holidays",
+    "scrape web page content",
+    "capture website screenshots",
+    "validate VAT numbers",
+    "validate IBAN numbers",
+    "assess email reputation",
+    "look up phone intelligence",
+    "assess IP security"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/abstract.svg"
+}

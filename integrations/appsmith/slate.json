@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/appsmith",
+  "description": "Read and manage Appsmith workspaces and applications through version-sensitive dashboard session APIs. Download application JSON files with known credential fields removed, import compatible definitions, read page and datasource metadata, and monitor instance health. Native password sessions, instance permissions and compatible versions are required. Workflow webhooks require self-hosted Business support; acknowledgement does not prove completion. The historical audit-log route is retained with an explicit unsupported-operation response.",
+  "categories": ["apis-and-http-requests", "code-execution", "task-and-project-management"],
+  "skills": [
+    "read instance health and public configuration",
+    "discover workspaces and base applications",
+    "manage isolated workspaces and applications",
+    "export and import application definitions",
+    "read page and datasource metadata",
+    "acknowledge controlled native workflow webhooks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/appsmith.png"
+}

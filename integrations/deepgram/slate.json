@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/deepgram",
+  "description": "Use Deepgram REST APIs for pre-recorded speech-to-text, text-to-speech, text intelligence, model discovery, project administration, usage, request troubleshooting, and billing reporting. Supports asynchronous processing via callbacks for transcription, speech synthesis, and text analysis.",
+  "categories": ["apis-and-http-requests", "speech-recognition-and-synthesis"],
+  "skills": [
+    "transcribe pre-recorded audio",
+    "convert text to speech",
+    "detect speakers in audio",
+    "analyze text sentiment",
+    "detect topics and intents",
+    "summarize transcripts",
+    "manage projects and keys",
+    "review requests and usage",
+    "analyze billing and purchases",
+    "discover available models"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/deepgram-logo.svg"
+}

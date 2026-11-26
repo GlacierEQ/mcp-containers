@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/coupa",
+  "description": "Query procurement records, read exact documents, create supported drafts and reference records, update supported fields, and process pending approvals. Includes purchase orders, invoices, suppliers, requisitions, expense reports, contracts, users, accounts and receiving transactions.",
+  "categories": ["financial-data-and-stock-market", "task-and-project-management"],
+  "skills": [
+    "manage purchase orders",
+    "create and query invoices",
+    "create and query expense drafts",
+    "manage suppliers",
+    "process pending approvals",
+    "create and query contracts",
+    "create and query accounts",
+    "create and query purchase requisitions",
+    "query users",
+    "create and query receipts"
+  ]
+}

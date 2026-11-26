@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/printautopilot",
+  "description": "Submit PDF documents to remote print queues, retrieve queued PDFs, register printers and paper sizes, and record physical printing results.",
+  "categories": [
+    "document-processing",
+    "e-commerce-and-retail",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "submit PDF to print queue",
+    "retrieve queued PDF documents",
+    "register printers and paper sizes",
+    "record print results",
+    "automate document printing",
+    "route documents to printers"
+  ]
+}

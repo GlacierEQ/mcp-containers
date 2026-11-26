@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/sendbird",
+  "description": "Manage Sendbird Chat users, group channels, open channels, messages, channel membership, and moderation. Send text, file, and admin messages, retrieve or edit messages, and search messages in group channels. Block users, mute or ban members, and freeze channels.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "send chat messages",
+    "manage channels and members",
+    "create and manage users",
+    "moderate channel members",
+    "search and edit messages"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sendbird.svg"
+}

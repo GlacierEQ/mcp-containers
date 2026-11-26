@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/sender",
+  "description": "Manage subscribers, subscription statuses, and group memberships. Discover custom fields and automation workflows, create and inspect email campaign drafts, send transactional emails with templates and personalization, and retrieve campaign opens and clicks.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage subscribers and groups",
+    "discover subscriber custom fields",
+    "create email campaign drafts",
+    "inspect email campaigns",
+    "send transactional emails",
+    "discover automation workflows",
+    "enroll subscribers in workflows",
+    "track campaign opens and clicks"
+  ]
+}

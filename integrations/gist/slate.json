@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/gist",
+  "description": "Manage Gist workspace contacts, conversations, marketing subscriptions, knowledge base articles, teams, and commerce data. Import contacts and inspect batch status, read paginated conversation messages, manage tags and forms, and sync store-scoped customers, products, carts, and orders.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "manage contacts and leads",
+    "send and manage conversations",
+    "manage drip campaigns",
+    "manage knowledge base articles",
+    "track custom events",
+    "manage e-commerce orders",
+    "bulk tag contacts",
+    "manage forms and submissions",
+    "search and filter conversations",
+    "check contact import status",
+    "identify authorized workspace"
+  ]
+}

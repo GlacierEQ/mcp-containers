@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/byteforms",
+  "description": "Read ByteForms account forms, inspect field definitions and configuration, and retrieve submissions with cursor-based pagination, ordering, and search filtering.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "list forms",
+    "retrieve form submissions",
+    "access form metadata",
+    "paginate submission results"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/byteforms.png"
+}

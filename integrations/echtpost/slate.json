@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/echtpost",
+  "description": "Send physical postcards using saved EchtPost templates. Create, update, and organize recipient contacts and groups, find templates, schedule mailings, inspect postcard status, queue cancellation, and check the connected account, prepaid balance, and prices.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send physical postcards",
+    "schedule postcard delivery",
+    "manage recipient contacts",
+    "create contacts with addresses",
+    "list postcard templates",
+    "send postcards to groups",
+    "configure send notifications",
+    "preview postcard templates",
+    "check prepaid balance and prices",
+    "inspect and cancel postcards"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/echtpost.svg"
+}

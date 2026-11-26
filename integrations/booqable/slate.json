@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/booqable",
+  "description": "Manage rental customers, product groups and variations, stock items, orders, and booking availability in Booqable. Book products, record pickups and returns, manage coupons, create payment records, review invoices and contracts, and queue customer emails from templates.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "manage rental orders",
+    "book products and record returns",
+    "check booking availability",
+    "manage customer records",
+    "manage product groups and variations",
+    "manage stock items",
+    "create payment records and refunds",
+    "review document metadata",
+    "manage coupons",
+    "send templated customer emails"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/booqable.png"
+}

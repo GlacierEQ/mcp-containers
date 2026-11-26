@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/timecamp",
+  "description": "Track time with entries and live timers. Create and organize projects and tasks, discover users and groups, review attendance, and manage tags within tag lists. Retrieve the authenticated user profile and permissions. Existing client and invoice tools are included; their routes are not described in the current public API reference.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "track time entries",
+    "manage projects and tasks",
+    "control real-time timers",
+    "discover users and groups",
+    "retrieve current user profile",
+    "retrieve attendance records",
+    "discover tag lists",
+    "create and rename tags",
+    "list and manage client records",
+    "list and create invoices"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/timecamp.png"
+}

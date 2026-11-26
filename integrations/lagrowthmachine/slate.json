@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/la-growth-machine",
+  "description": "Manage sales outreach leads, audiences, and campaigns in La Growth Machine. Create or update leads, import prospects from LinkedIn, retrieve detailed campaign statistics, and change lead campaign statuses. Send LinkedIn messages through existing conversations, discover workspace members and connected identities, and manage inbox webhooks for sent and received LinkedIn and email messages.",
+  "categories": ["crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "search and manage leads",
+    "create and manage lead audiences",
+    "send LinkedIn messages",
+    "import leads from LinkedIn",
+    "retrieve campaign statistics",
+    "update lead campaign status",
+    "discover authenticated member and connected identities",
+    "configure inbox webhooks"
+  ]
+}

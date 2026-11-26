@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/nutshell",
+  "description": "Manage Nutshell CRM contacts, companies, leads, activities, tasks, and notes. Discover the authenticated user, pipelines, stages, users, teams, products, sources, activity types, and custom fields. Search CRM records and read interaction timelines. Update records and delete selected records with revision checking.",
+  "categories": ["crm-and-sales-tools", "task-and-project-management"],
+  "skills": [
+    "manage contacts and companies",
+    "track leads and pipeline stages",
+    "record sales activities",
+    "create follow-up tasks",
+    "add CRM notes",
+    "discover CRM fields and assignees",
+    "search CRM records",
+    "read interaction timelines",
+    "delete records with revision checking"
+  ]
+}

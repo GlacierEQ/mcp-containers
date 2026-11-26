@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/docsbot-ai",
+  "description": "Create and manage custom AI chatbots, discover accessible teams, inspect usage, and train bots on documentation, websites, and uploaded content. Inspect source ingestion, retry failed sources, update source titles, ask questions in persistent conversations with source citations, rate answers, and retrieve question and conversation history.",
+  "categories": [
+    "apis-and-http-requests",
+    "crm-and-sales-tools",
+    "note-taking-and-knowledge-bases"
+  ],
+  "skills": [
+    "create and manage chatbots",
+    "chat with AI agents",
+    "upload training sources",
+    "rate bot answers",
+    "track conversation history",
+    "manage teams and bots",
+    "escalate to human support",
+    "retrieve question logs",
+    "configure bot settings"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/docsbot-ai.svg"
+}

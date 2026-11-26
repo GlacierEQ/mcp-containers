@@ -1,0 +1,23 @@
+{
+  "name": "@metorial/uservoice",
+  "description": "Manage product feedback and suggestions across UserVoice forums. Track supporters, update statuses, read status history, discover users and the connected profile, list features and NPS ratings, read and create internal notes, and import external users with account data.",
+  "categories": [
+    "apis-and-http-requests",
+    "crm-and-sales-tools",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage feedback suggestions",
+    "track supporters",
+    "update suggestion statuses",
+    "read status history",
+    "manage forums",
+    "discover users and connected profile",
+    "retrieve labels and categories",
+    "retrieve roadmap features",
+    "retrieve NPS ratings",
+    "read and create internal notes",
+    "import external users"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/uservoice.png"
+}

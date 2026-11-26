@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/qdrant",
+  "description": "Manage vector collections, point data, JSON payloads, and cloud clusters in Qdrant. Run dense, sparse, hybrid, recommendation, and discovery queries. Configure collection indexes and optimization, manage aliases, and create downloadable snapshots or recover collections from backups.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage vector collections",
+    "upsert and retrieve points",
+    "perform similarity search",
+    "filter by payload fields",
+    "build recommendations",
+    "run discovery search",
+    "create and restore snapshots",
+    "manage cloud clusters",
+    "configure collection indexing",
+    "discover cloud cluster options"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/qdrant-logo.svg"
+}

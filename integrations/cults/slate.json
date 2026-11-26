@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/cults",
+  "description": "Search and browse 3D printing designs on Cults3D, inspect creation details, publish designs from hosted image and model URLs, and update design metadata. Read your profile, creations, liked designs, sales, purchase history, and printlists. Manage printlists and their contents, apply discounts, and notify previous downloaders. Discover category IDs and license codes before publishing.",
+  "categories": ["document-processing", "e-commerce-and-retail"],
+  "skills": [
+    "search 3D design catalog",
+    "publish designs and update metadata",
+    "track sales and revenue",
+    "access order history",
+    "retrieve download links",
+    "retrieve account profiles",
+    "browse design categories",
+    "query creator statistics",
+    "manage printlists",
+    "list liked designs",
+    "discover license codes"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/workday",
+  "description": "Read authorized Workday workers, supervisory organizations, absence details, recorded time blocks and inbox tasks. Discover the connected worker and prerequisites for time-off requests and WQL queries. Request time off or act on an eligible connected-worker approval, run enabled custom reports, and manage worker-bound multi-instance custom objects. Access and available actions depend on tenant security policies.",
+  "categories": ["hr-and-recruiting", "task-and-project-management"],
+  "skills": [
+    "read authorized workers",
+    "read supervisory organizations",
+    "read time blocks and absence details",
+    "request time off with discovered units",
+    "run enabled custom reports",
+    "query authorized data with WQL",
+    "act on connected-worker approvals",
+    "manage worker-bound custom objects"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/workday.svg"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/hotjar",
+  "description": "Export survey response data and manage user data for privacy compliance. List surveys for a site, retrieve survey responses, perform user lookups by email or user ID, and submit deletion requests for GDPR compliance.",
+  "categories": ["apis-and-http-requests", "legal-and-compliance"],
+  "skills": [
+    "export survey responses",
+    "list site surveys",
+    "lookup user data",
+    "delete user data",
+    "automate GDPR compliance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/hotjar.png"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/leiga",
+  "description": "Manage Leiga issues, subtasks, issue relations, sprints, epics, organization releases, comments, and tags. Discover accessible projects, issue types and schemas, and organization and project members.",
+  "categories": ["task-and-project-management"],
+  "skills": [
+    "create and manage issues",
+    "discover issue fields and options",
+    "manage sprints",
+    "manage epics and releases",
+    "list and manage subtasks",
+    "link related issues",
+    "add issue comments",
+    "discover members",
+    "manage tags"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/leiga.svg"
+}

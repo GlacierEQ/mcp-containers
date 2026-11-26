@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/mem0",
+  "description": "Store, retrieve, search, update, and delete persistent memories for AI applications across users, agents, apps, and sessions. Extract facts from conversations or store messages directly. Browse and search memories with entity and metadata filters, inspect change history, manage entities, and track asynchronous processing.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "store and retrieve memories",
+    "search and filter memories",
+    "update memory content and metadata",
+    "inspect memory history",
+    "manage user entities",
+    "track asynchronous memory operations"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/mem0.png"
+}

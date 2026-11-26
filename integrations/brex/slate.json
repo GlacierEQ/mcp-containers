@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/brex",
+  "description": "Read and manage Brex users, cards, vendors, budgets and spend limits. Inspect card expenses, transactions, accounts and transfer status, download exact receipt files, and initiate explicitly requested vendor payments. Availability depends on the account role, scopes and enabled Brex products.",
+  "categories": ["financial-data-and-stock-market", "hr-and-recruiting"],
+  "skills": [
+    "discover token-associated user",
+    "manage users and cards",
+    "manage budgets and spend limits",
+    "manage vendors",
+    "inspect accounts and transactions",
+    "update expense memos",
+    "download expense receipts",
+    "initiate vendor transfers"
+  ]
+}

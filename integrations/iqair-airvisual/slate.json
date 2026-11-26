@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/iqair-airvisual",
+  "description": "Read outdoor air quality and weather by city, coordinates, or monitoring station. Browse supported locations, compare city AQI rankings, and retrieve pollutant concentrations, forecasts, daily forecasts, and recent history when included in your IQAir API plan.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "get real-time air quality",
+    "get weather conditions",
+    "find nearest city AQI",
+    "retrieve AQI forecasts",
+    "query historical air quality",
+    "browse supported locations",
+    "rank cities by AQI",
+    "read station-level data",
+    "lookup pollutant concentrations",
+    "retrieve daily AQI forecasts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/iqair-airvisual.svg"
+}

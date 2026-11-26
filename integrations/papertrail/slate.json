@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/papertrail",
+  "description": "Search centralized logs, inspect log senders and destinations, manage groups and saved searches, retrieve transfer usage, download available log archives, and manage account membership.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "search log events",
+    "live tail logs",
+    "manage log systems",
+    "manage system groups",
+    "manage saved searches",
+    "download log archives",
+    "inspect log destinations",
+    "invite team members",
+    "retrieve log transfer usage"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/papertrail.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/cloudinary",
+  "description": "Upload and manage Cloudinary images, videos and raw files. Search and list assets, retrieve immutable IDs, update tags and metadata, rename or delete selected assets, manage empty folders, read environment settings and usage, and download original files.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "upload media assets",
+    "search and list assets",
+    "retrieve exact asset details",
+    "update metadata and tags",
+    "rename and delete assets",
+    "manage empty folders",
+    "read usage and environment settings",
+    "download original assets"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/cloudinary.png"
+}

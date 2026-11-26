@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/shortenrest",
+  "description": "Create, retrieve, update, delete, and list shortened URLs. Configure vanity or random aliases, geo and OS-based redirects, social preview meta tags, and tracking pixels. Use domains already connected to your account and retrieve account-wide or alias-specific click records with cursor pagination.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "create short URLs",
+    "manage vanity aliases",
+    "configure geo-based redirects",
+    "configure OS-based redirects",
+    "track click analytics",
+    "use custom branded domains",
+    "customize meta tags",
+    "add UTM parameters",
+    "embed tracking pixels",
+    "retrieve click data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/shorten-rest.png"
+}

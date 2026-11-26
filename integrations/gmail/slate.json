@@ -1,0 +1,19 @@
+{
+  "name": "@google/gmail",
+  "description": "Send, read, and search email messages with support for recipients, attachments, and HTML content. Create, update, and send drafts. Manage conversation threads and organize messages with labels. Search mailboxes using Gmail query syntax (from, to, subject, date, attachment filters). Manage filters and vacation responders, update the primary address's display name and signature, and view send-as aliases, forwarding addresses, and auto-forwarding status. Import and insert messages for migration.",
+  "categories": ["email-and-messaging"],
+  "skills": [
+    "send email messages",
+    "search and read emails",
+    "manage drafts",
+    "manage conversation threads",
+    "organize with labels",
+    "configure mail filters",
+    "set vacation responder",
+    "view forwarding settings",
+    "import and insert messages",
+    "detect new messages",
+    "manage email signatures"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/gmail.svg"
+}

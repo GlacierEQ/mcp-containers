@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/close",
+  "description": "Manage Close CRM leads, contacts, opportunities, tasks, notes and email templates. Read activities, users, Smart Views and pipeline configuration. Search leads with advanced filters, save email drafts or submit explicitly addressed email sends, and inspect the connected user and organization.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "manage leads and contacts",
+    "track sales opportunities",
+    "send and log emails",
+    "create and assign tasks",
+    "search and filter leads",
+    "read CRM activities",
+    "manage email templates",
+    "discover users and pipeline configuration"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/close.svg"
+}

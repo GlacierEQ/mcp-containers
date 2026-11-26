@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/rootly",
+  "description": "Manage incidents and follow-up action items, ingest and inspect alerts, acknowledge or resolve alerts, and maintain heartbeat monitors. Read current on-call coverage, schedules, escalation policies, services, teams, users, workflows, severities and environments.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage incident lifecycle",
+    "ingest and inspect alerts",
+    "acknowledge and resolve alerts",
+    "read on-call coverage and schedules",
+    "inspect escalation policies",
+    "inspect incident workflows",
+    "manage incident action items",
+    "read services and environments",
+    "read teams and users",
+    "monitor heartbeats"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/rootly.jpeg"
+}

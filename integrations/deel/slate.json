@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/deel",
+  "description": "Read contracts, workforce and billing records; manage contractor contracts, timesheets, invoice adjustments and time-off requests. Discover organization resources, download invoice PDFs and estimate EOR employment costs.",
+  "categories": ["financial-data-and-stock-market", "hr-and-recruiting"],
+  "skills": [
+    "manage contractor contracts",
+    "read workforce records",
+    "manage contractor timesheets",
+    "manage invoice adjustments",
+    "request and cancel time off",
+    "read billing and payment receipts",
+    "download invoice PDFs",
+    "estimate EOR costs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/deel.svg"
+}

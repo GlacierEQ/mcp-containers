@@ -1,0 +1,24 @@
+{
+  "name": "@metorial/slite",
+  "description": "Create, read, update, delete, list, search, and download Slite notes. Manage document verification, archive state, and ownership; update existing tiles; discover users/groups; audit accessible content; ask questions and read retained Ask threads. Read the native current profile. Manage existing custom indexed content where the documented deprecated endpoints remain enabled.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "note-taking-and-knowledge-bases"
+  ],
+  "skills": [
+    "create and edit notes",
+    "AI-powered question answering",
+    "index custom content",
+    "search knowledge base",
+    "verify or flag documents",
+    "archive and unarchive notes",
+    "update content tiles",
+    "find users and groups",
+    "audit workspace content",
+    "assign note ownership",
+    "download a note",
+    "read existing Ask threads",
+    "read current profile"
+  ]
+}

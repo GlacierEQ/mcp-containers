@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/victorops",
+  "description": "Manage Splunk On-Call (formerly VictorOps) incidents, teams, users, escalation policies and routing keys. Read on-call schedules, rotations, incident history and shift logs. Request immediate on-call takeovers, control maintenance mode, manage incident notes, and send or read timeline chat messages.",
+  "categories": ["apis-and-http-requests", "email-and-messaging"],
+  "skills": [
+    "manage incident lifecycle",
+    "read on-call schedules",
+    "configure escalation policies",
+    "manage teams and users",
+    "request on-call takeovers",
+    "control maintenance mode",
+    "search incident history",
+    "manage routing keys",
+    "manage incident notes",
+    "read and send timeline chat"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/victorops.png"
+}

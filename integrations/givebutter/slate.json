@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/givebutter",
+  "description": "Manage Givebutter fundraising campaigns, donor contacts and tags, manual transactions, funds, recurring plans, tickets, payouts, and campaign member/team lists. Identify the connected account and retrieve downloadable ticket PDFs.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "identify connected account",
+    "manage fundraising campaigns",
+    "manage donor contacts and tags",
+    "retrieve transactions",
+    "create manual transactions",
+    "manage funds",
+    "track recurring plans",
+    "retrieve event tickets and PDFs",
+    "retrieve payout records",
+    "list campaign members and teams"
+  ]
+}

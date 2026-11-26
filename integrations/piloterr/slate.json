@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/piloterr",
+  "description": "Extract website HTML, technology and contact information; retrieve public LinkedIn, Instagram, GitHub and Trustpilot data; search Google, Bing, Brave and Amazon; inspect Amazon, Shopify and Walmart products; enrich companies and Crunchbase funding data; verify emails and domain reputation; prepare webpage screenshots for download; and inspect account credit usage.",
+  "categories": ["apis-and-http-requests", "e-commerce-and-retail", "web-search"],
+  "skills": [
+    "scrape website HTML content",
+    "extract LinkedIn profile data",
+    "search engine result scraping",
+    "scrape e-commerce product data",
+    "enrich company information",
+    "detect website technologies",
+    "validate and find emails",
+    "capture webpage screenshots",
+    "lookup domain WHOIS data",
+    "retrieve Crunchbase company data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/piloterr.svg"
+}

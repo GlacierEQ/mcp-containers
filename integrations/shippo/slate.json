@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/shippo",
+  "description": "Compare connected carrier rates, create shipments and shipping labels, and track packages. Validate addresses, prepare customs declarations and orders, discover carrier accounts, manage parcel templates, inspect asynchronous batch/refund/manifest status, and download available shipping documents. Label purchases can charge the connected account; carrier eligibility and test-mode restrictions apply.",
+  "categories": ["e-commerce-and-retail"],
+  "skills": [
+    "compare carrier shipping rates",
+    "create shipping labels",
+    "track packages",
+    "validate addresses",
+    "manage customs declarations",
+    "schedule carrier pickups",
+    "process label refunds",
+    "discover carrier accounts",
+    "create shipments and orders",
+    "generate manifests"
+  ]
+}

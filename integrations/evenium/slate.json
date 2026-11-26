@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/evenium",
+  "description": "Create events, browse sessions and contacts, list contact events, and add, retrieve, or update participants and registration status. Supports external IDs for CRM workflows.",
+  "categories": ["crm-and-sales-tools", "scheduling-and-calendars"],
+  "skills": [
+    "create and manage events",
+    "add event participants",
+    "track registration status",
+    "manage contacts database",
+    "retrieve participant lists",
+    "map participants to CRM",
+    "track attendee status",
+    "retrieve event sessions",
+    "update participant details",
+    "retrieve contact events"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/evenium.svg"
+}

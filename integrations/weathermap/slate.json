@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/openweathermap",
+  "description": "Retrieve current weather, five-day forecasts, One Call forecasts and alerts, historical weather, air quality, geocoding results, and downloadable weather map tiles for locations worldwide. Configure temperature units and weather-description language. Some products require a separate OpenWeather subscription.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "retrieve current weather data",
+    "get weather forecasts",
+    "query historical weather data",
+    "check air quality",
+    "geocode location names and postal codes",
+    "reverse geocode coordinates",
+    "retrieve weather map tiles",
+    "retrieve government weather alerts",
+    "get weather overviews"
+  ]
+}

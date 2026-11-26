@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/ynab",
+  "description": "Read YNAB budgets, accounts, transactions, categories, payees, and monthly summaries. Create supported accounts and payees, manage transaction and category metadata, schedule recurring transactions, and import linked-bank transactions. Use integer milliunits for monetary values and server knowledge for delta sync. Existing split parts must be edited in the YNAB app; account, category, group, and payee records cannot be deleted through the API.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "manage budget categories",
+    "create and update transactions",
+    "track account balances",
+    "schedule recurring transactions",
+    "import bank transactions",
+    "view monthly budget summaries",
+    "manage financial accounts",
+    "manage payees",
+    "sync budget data changes",
+    "set category goals"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ynab.svg"
+}

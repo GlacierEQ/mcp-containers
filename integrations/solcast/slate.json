@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/solcast",
+  "description": "Retrieve solar irradiance, weather, rooftop PV and Advanced PV power data, including live estimates, forecasts, historical time series and Typical Meteorological Year datasets. Manage and discover PV sites, submit measured power records, inspect terrain horizons, and query configured grid aggregations. Tools return structured JSON data.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "retrieve solar irradiance data",
+    "forecast PV power output",
+    "query historical weather data",
+    "estimate rooftop PV production",
+    "configure advanced PV sites",
+    "retrieve TMY datasets",
+    "access grid aggregation data",
+    "get probabilistic forecasts",
+    "retrieve live weather estimates",
+    "manage PV power sites"
+  ]
+}

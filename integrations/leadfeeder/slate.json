@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/leadfeeder",
+  "description": "Access B2B website visitor leads and tracked website accounts using existing Leadfeeder legacy API credentials. Retrieve company details, visit routes, traffic sources, custom lead feed criteria, website tracking scripts, and downloadable JSON lead exports. Enrich IP addresses with an existing separate legacy IP-Enrich API key. Newly issued keys for the /v1 API are not supported.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "retrieve website visitor leads",
+    "track company visit behavior",
+    "enrich IP to company data",
+    "retrieve custom lead feeds",
+    "export lead reports",
+    "retrieve account details",
+    "filter leads by date range",
+    "access visit traffic sources",
+    "get tracking script"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/leadfeeder.jpeg"
+}

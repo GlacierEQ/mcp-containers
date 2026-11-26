@@ -1,0 +1,25 @@
+{
+  "name": "@metorial/goody",
+  "description": "Send address-free corporate gifts, browse products and curated collections, estimate costs, schedule gift batches, and track recipients and order activity. Discover workspaces and payment methods, prevent duplicate batches with client references, and update or cancel eligible orders.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "browse product catalog",
+    "send gifts without address",
+    "create order batches",
+    "track order lifecycle",
+    "generate gift links",
+    "manage payment methods",
+    "schedule future deliveries",
+    "calculate batch pricing",
+    "cancel and refund orders",
+    "list workspaces",
+    "browse gift collections",
+    "track order activities",
+    "identify connected account",
+    "prevent duplicate gift batches"
+  ]
+}

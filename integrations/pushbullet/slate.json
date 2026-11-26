@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/pushbullet",
+  "description": "Send notes, links, and files to connected devices, contacts, or channel subscribers. Discover the connected account, manage devices and chats, create channels and manage subscriptions, send SMS/MMS through Android phones, and share clipboard text. Request file-upload URLs for files sent through Pushbullet.",
+  "categories": ["email-and-messaging", "iot-and-device-control"],
+  "skills": [
+    "send push notifications",
+    "send SMS/MMS messages",
+    "sync clipboard across devices",
+    "share files across devices",
+    "manage connected devices",
+    "subscribe to channels",
+    "manage chats",
+    "upload files",
+    "discover connected account",
+    "create broadcast channels"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pushbullet.png"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/deepseek",
+  "description": "Generate non-streaming chat completions, thinking-mode reasoning responses, and code completions using DeepSeek V4 models. Supports structured JSON output, function calling with up to 128 tool definitions, beta strict tool-call mode, beta FIM completion, and beta chat prefix completion. List available models and check account balance. Compatible with the OpenAI-format DeepSeek API.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "generate chat completions",
+    "thinking-mode reasoning",
+    "call external functions",
+    "fill-in-the-middle completion",
+    "generate structured JSON output",
+    "list available models",
+    "check account balance",
+    "complete chat prefixes"
+  ]
+}

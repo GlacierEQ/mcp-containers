@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/stack-ai",
+  "description": "Run published Stack AI workflows, upload files to workflow Files Nodes or knowledge bases, retrieve run analytics, and use existing knowledge-base, connection, conversation, folder, and action management tools.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "execute published AI workflows",
+    "upload workflow documents",
+    "manage knowledge bases",
+    "upload knowledge base resources",
+    "query run analytics",
+    "inspect external connections",
+    "manage conversation histories",
+    "organize projects into folders",
+    "run configured actions"
+  ]
+}

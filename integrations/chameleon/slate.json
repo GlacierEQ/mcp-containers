@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/chameleon",
+  "description": "Manage Chameleon user profiles and companies, publish or unpublish product adoption experiences, retrieve audience segments and interaction data, schedule individual experience deliveries, and configure domains, environments, and outgoing webhooks.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "manage product tours",
+    "collect microsurvey responses",
+    "manage user profiles",
+    "configure audience segments",
+    "manage in-app tooltips",
+    "track tour interactions",
+    "configure webhooks",
+    "update company data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/chameleon.png"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/tldv",
+  "description": "Search recorded meetings, read speaker-attributed transcripts and structured notes, download recordings, and submit external media for transcription and analysis.",
+  "categories": [
+    "apis-and-http-requests",
+    "note-taking-and-knowledge-bases",
+    "scheduling-and-calendars"
+  ],
+  "skills": [
+    "retrieve meeting metadata",
+    "download meeting recordings",
+    "get meeting transcripts",
+    "retrieve structured notes and Markdown summaries",
+    "import external recordings",
+    "filter and search meetings"
+  ]
+}

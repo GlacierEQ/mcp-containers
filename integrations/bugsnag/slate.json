@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/bugsnag",
+  "description": "Read and manage Bugsnag errors and projects. Search errors and events, update severity and workflow status, inspect diagnostics, trends, pivots, releases, and stability, and manage collaborators, comments, and saved searches.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "monitor application errors",
+    "search errors and events",
+    "manage error status and assignments",
+    "inspect crash diagnostics",
+    "view error trends and pivots",
+    "manage projects and collaborators",
+    "track releases and stability",
+    "create saved error searches"
+  ]
+}

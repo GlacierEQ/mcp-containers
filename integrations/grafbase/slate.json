@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/grafbase",
+  "description": "Discover Grafbase accounts and graphs, manage federated graphs and branches, publish subgraph schemas, run schema checks, retrieve schema SDL, and execute custom GraphQL operations.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover accounts and graphs",
+    "manage federated graphs",
+    "publish subgraph schemas",
+    "run schema checks",
+    "retrieve graph schemas",
+    "manage branch environments",
+    "execute GraphQL operations"
+  ]
+}

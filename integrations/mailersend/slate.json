@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/mailersend",
+  "description": "Send and schedule transactional emails and send SMS messages. Manage sending domains, DNS records, sender identities, templates, recipients, and suppression lists. Verify individual email addresses and create, find, process, and inspect bulk verification lists. Retrieve email delivery activity with event filters and pagination.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send transactional emails",
+    "send SMS messages",
+    "verify email addresses",
+    "manage email templates",
+    "manage sending domains",
+    "track email delivery activity",
+    "manage suppression lists",
+    "process bulk email verification",
+    "schedule email delivery",
+    "manage sender identities"
+  ]
+}

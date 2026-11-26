@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/sketch",
+  "description": "Inspect unpacked Sketch document JSON using the documented open file format. Summarize pages and layers, search layers, extract colors, text, and reusable symbols, and generate downloadable draft page and document JSON. Draft generation does not certify native .sketch compatibility and requires completion and validation against the target file-format schema.",
+  "categories": ["document-processing"],
+  "skills": [
+    "inspect document structure",
+    "find design layers",
+    "extract colors and text",
+    "inventory local symbols",
+    "generate draft document JSON"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sketch.png"
+}

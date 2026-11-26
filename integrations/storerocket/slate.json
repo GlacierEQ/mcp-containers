@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/storerocket",
+  "description": "Discover StoreRocket projects, retrieve locations, and update selected location details or opening hours. Read the authenticated user profile and access retained compatibility tools for users and API connectivity. REST location access requires the Business plan and the appropriate token permissions.",
+  "categories": ["apis-and-http-requests", "e-commerce-and-retail"],
+  "skills": [
+    "list store locator projects",
+    "retrieve project locations",
+    "update selected location details and hours",
+    "read account information",
+    "list users",
+    "check API connectivity"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/storerocket.svg"
+}

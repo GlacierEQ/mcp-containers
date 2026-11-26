@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/appcues",
+  "description": "Manage Appcues in-app experiences, including web flows, Flow 2.0, pins, banners, launchpads, checklists, mobile experiences, NPS surveys, and embeds. Read experience details and publish or unpublish experiences. Read, update, and delete end-user profiles; track custom events and retrieve event history. Read and update group profiles and associate users with groups. Create, inspect, update, and delete user segments; manage segment membership and initiate event or membership exports. Discover recent asynchronous jobs and inspect their progress.",
+  "categories": [
+    "apis-and-http-requests",
+    "crm-and-sales-tools",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage in-app experiences",
+    "publish and unpublish flows",
+    "manage user profiles",
+    "track custom user events",
+    "create and manage segments",
+    "export event data",
+    "manage group profiles",
+    "inspect asynchronous jobs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/appcues.png"
+}

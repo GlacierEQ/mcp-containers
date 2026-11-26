@@ -1,0 +1,56 @@
+import { Slate } from 'slates';
+import { spec } from './spec';
+import {
+  createDid,
+  createProofRequest,
+  createProofTemplate,
+  createRegistry,
+  createSchema,
+  deleteDid,
+  getCredential,
+  getCurrentUser,
+  getDid,
+  getJob,
+  getProofRequest,
+  getSchema,
+  issueCredential,
+  listCredentials,
+  listDids,
+  listProfiles,
+  listProofRequests,
+  listProofTemplates,
+  listRegistries,
+  listSchemas,
+  manageProfile,
+  revokeCredential,
+  verifyCredential
+} from './tools';
+export let provider = Slate.create({
+  spec,
+  tools: [
+    createDid,
+    listDids,
+    getDid,
+    deleteDid,
+    issueCredential,
+    listCredentials,
+    getCredential,
+    getCurrentUser,
+    revokeCredential,
+    createSchema,
+    listSchemas,
+    getSchema,
+    createRegistry,
+    listRegistries,
+    createProofTemplate,
+    listProofTemplates,
+    createProofRequest,
+    getProofRequest,
+    listProofRequests,
+    verifyCredential,
+    manageProfile,
+    listProfiles,
+    getJob
+  ],
+  triggers: []
+});

@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/aivoov",
+  "description": "Generate spoken audio with multiple AI voices and per-segment speech controls. Discover voices by language, upload audio for speech recognition, and download completed transcripts and SRT subtitles.",
+  "categories": ["apis-and-http-requests", "speech-recognition-and-synthesis"],
+  "skills": [
+    "convert text to speech",
+    "generate audio files",
+    "browse available voices",
+    "filter voices by language",
+    "adjust speech pitch",
+    "control speaking rate",
+    "adjust audio volume",
+    "combine multiple voices",
+    "download generated audio",
+    "transcribe audio files",
+    "download transcripts and subtitles"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/aivoov.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@twilio/twilio-flex",
+  "description": "Discover TaskRouter workspaces, inspect Flex configuration, manage controlled workers, tasks, queues, workflows and activities, and read contact-center statistics. Create asynchronous Flex messaging interactions, inspect channel status, and manage Conversations, participants and messages. Read Studio flows/executions or explicitly start an execution. Documented legacy Flex Flow CRUD remains available with a Programmable Chat end-of-life warning.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "discover routing workspaces",
+    "inspect contact center configuration",
+    "manage task routing resources",
+    "inspect interaction setup status",
+    "manage conversations and participants",
+    "send conversation messages",
+    "inspect contact center statistics",
+    "read Studio execution history"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/twilio.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/folk",
+  "description": "Manage people, companies, group-scoped deals, notes, and tasks in Folk. Discover accessible groups and custom fields, filter contact lists, and complete or reopen tasks. Existing reminder workflows remain available during the provider's deprecation window.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "manage contacts and people",
+    "manage companies",
+    "track deals and pipelines",
+    "organize contacts into groups",
+    "manage custom fields",
+    "create and manage notes",
+    "manage and complete tasks",
+    "maintain existing reminders",
+    "discover authenticated identity"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/folk.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/userflow",
+  "description": "Manage users, companies, memberships, and events for in-app onboarding. Filter users and companies by attributes, retrieve onboarding content and session progress, discover attribute and event definitions, and manage webhook subscriptions.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "manage user profiles",
+    "manage groups and memberships",
+    "track custom events",
+    "retrieve onboarding content",
+    "inspect onboarding sessions",
+    "discover attribute definitions",
+    "list event definitions",
+    "manage webhook subscriptions"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/userflow.png"
+}

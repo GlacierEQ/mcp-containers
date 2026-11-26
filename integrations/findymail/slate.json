@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/findymail",
+  "description": "Find and verify professional B2B email addresses, phone numbers, and company information. Search for employees, discover leads with natural language queries, track asynchronous search progress, retrieve paginated results, browse saved contact lists and contacts, and check finder and verifier credit balances.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "find verified email addresses",
+    "verify email deliverability",
+    "reverse email lookup",
+    "find direct phone numbers",
+    "enrich company data",
+    "search company employees",
+    "AI-powered lead discovery",
+    "track lead search progress",
+    "retrieve paginated lead search results",
+    "retrieve saved contact lists and contacts",
+    "check credits balance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/findymail.png"
+}

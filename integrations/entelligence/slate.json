@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/entelligence",
+  "description": "Ask natural-language questions about an indexed Entelligence repository and retrieve source URLs. Check whether repository-owner submissions are enabled, and submit a question and conversation context to owners through their Slack integration.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "query an indexed codebase",
+    "retrieve cited code sources",
+    "check owner-submission permission",
+    "contact repository owners through Slack"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/entelligence.png"
+}

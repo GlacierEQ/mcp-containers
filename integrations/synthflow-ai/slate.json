@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/synthflow-ai",
+  "description": "Create and manage AI voice agents for inbound, outbound, and widget conversations. Initiate outbound calls and retrieve call history, transcripts, and downloadable recordings. Manage knowledge bases and text, web, or PDF sources, browse voices and provisioned phone numbers, and attach custom actions to agents. Manage contacts and agency subaccounts, retrieve usage analytics, and execute simulation suites with session results.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "create and manage voice agents",
+    "initiate outbound phone calls",
+    "retrieve call transcripts and recordings",
+    "manage knowledge bases and content sources",
+    "browse voices and provisioned phone numbers",
+    "run call simulations and inspect results",
+    "manage and attach custom actions",
+    "manage contacts",
+    "retrieve call analytics",
+    "manage agency subaccounts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/synthflow-ai.jpeg"
+}

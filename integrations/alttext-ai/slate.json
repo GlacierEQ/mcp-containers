@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/alttextai",
+  "description": "Generate image alt text from a public image URL or base64 upload. Choose languages, SEO context, writing style, product details, and a Final Pass prompt. Read account and credit usage, browse or search the image library, edit or delete records, process page images, and submit CSV batches.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "generate image alt text",
+    "bulk process images via CSV",
+    "multilingual alt text generation",
+    "customize AI writing style",
+    "add SEO keywords",
+    "refine text with ChatGPT",
+    "retrieve account and credits",
+    "manage image library",
+    "edit image alt text",
+    "delete image records",
+    "process page images"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/alttext-ai.png"
+}

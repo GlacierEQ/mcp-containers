@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/certifier",
+  "description": "Create, issue, send, and manage digital certificates and badges with Certifier. Discover credential templates and designs, search credentials, update recipient details and dates, resend issued credentials, download rendered PNG/PDF files, and track credential interactions.",
+  "categories": [
+    "document-processing",
+    "education-and-learning",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create digital credentials",
+    "issue credentials to recipients",
+    "send credentials via email",
+    "manage credential groups",
+    "track credential interactions",
+    "retrieve design templates",
+    "search and filter credentials",
+    "set custom attributes",
+    "download rendered credential files",
+    "resend issued credentials"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/certifier.jpeg"
+}

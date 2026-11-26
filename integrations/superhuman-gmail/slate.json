@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/superhuman-gmail",
+  "description": "Gmail conversation workflows for accounts used with Superhuman: verify mailbox identity, search threads, read context, download message files, archive or label conversations, manage threaded reply drafts, and send replies. Permanent deletion requires full Gmail access. Uses the documented Gmail API; native Superhuman features and drafts are separate.",
+  "categories": ["email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "search email conversations",
+    "load thread context for triage",
+    "archive and label threads",
+    "star and mark conversations read or unread",
+    "trash restore or delete threads",
+    "compose threaded reply drafts",
+    "send threaded replies",
+    "verify Gmail mailbox identity",
+    "download email files"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/superhuman.png"
+}

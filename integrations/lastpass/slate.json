@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/lastpass",
+  "description": "Manage LastPass Enterprise administrative users and group memberships, inspect user metadata and shared-folder permissions, and page audit events using the company ID and provisioning hash. Does not access vault contents or use early-access REST API keys.",
+  "categories": ["security"],
+  "skills": [
+    "retrieve enterprise user metadata",
+    "page audit events",
+    "inspect shared-folder permissions",
+    "provision enterprise users",
+    "deprovision enterprise users",
+    "manage group memberships",
+    "request administrative user actions"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/lastpass-logo.png"
+}

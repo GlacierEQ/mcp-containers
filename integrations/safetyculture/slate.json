@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/safetyculture",
+  "description": "Manage workplace inspections, safety issues, corrective actions, assets, and inspection schedules on SafetyCulture, now Mitti. Discover groups, organization connections, sites, and asset types. Start, complete, archive, or delete inspections and export downloadable PDF or Word reports. Create, assign, update, and delete corrective actions. Track issues, manage their assignments and status, and add timeline comments.",
+  "categories": [
+    "education-and-learning",
+    "legal-and-compliance",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage inspections",
+    "export inspections to PDF or Word",
+    "manage corrective actions",
+    "track issues and incidents",
+    "discover assets and sites",
+    "discover users and groups",
+    "schedule recurring inspections"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/safetyculture.png"
+}

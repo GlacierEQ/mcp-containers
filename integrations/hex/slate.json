@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/hex",
+  "description": "Manage Hex project metadata and published runs, sharing, users, groups and collections. Inspect safe data-connection metadata, generate controlled embedding links, and download project YAML exports.",
+  "categories": ["apis-and-http-requests", "code-execution"],
+  "skills": [
+    "discover authenticated workspace identity",
+    "read and manage project metadata",
+    "trigger and monitor published project runs",
+    "manage project sharing permissions",
+    "generate embedding URLs",
+    "export project YAML",
+    "manage groups and collections",
+    "list users and deactivate users",
+    "inspect data-connection and queried-table metadata"
+  ]
+}

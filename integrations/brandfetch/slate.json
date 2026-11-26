@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/brandfetch",
+  "description": "Retrieve company brand assets and data by domain, website URL, email address, Brand ID, ticker, ISIN, or cryptocurrency symbol. Look up logos, color palettes, fonts, images, company descriptions, and firmographic data. Search brands by name, resolve transaction descriptors to merchant brands, and create logo URLs for direct embedding. Retrieve brand context covering positioning, audiences, products, voice, visual style, and competitors. Verify the connected credential and inspect API credit usage.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "document-processing"],
+  "skills": [
+    "retrieve brand assets",
+    "search brands by name",
+    "fetch company logos",
+    "look up color palettes and fonts",
+    "get firmographic company data",
+    "resolve transaction descriptors",
+    "embed logos via CDN",
+    "retrieve brand context and positioning",
+    "verify connected credential identity",
+    "inspect API credit usage",
+    "look up brands by ticker or ISIN"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/brandfetch.png"
+}

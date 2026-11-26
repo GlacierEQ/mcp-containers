@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/linkedin-ads",
+  "description": "Discover authorized LinkedIn ad accounts, manage campaign groups, campaigns and creatives, query advertising performance, submit conversion events and retrieve sponsored lead forms and submissions. Product approval and account permissions apply.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "manage ad campaigns",
+    "configure audience targeting",
+    "pull campaign analytics",
+    "track conversions",
+    "collect and sync leads",
+    "manage ad creatives",
+    "manage campaign budgets"
+  ]
+}

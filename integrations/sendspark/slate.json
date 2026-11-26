@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/sendspark",
+  "description": "Create, manage, and personalize AI-generated dynamic video campaigns for sales outreach and marketing. Add prospects individually or in bulk to automatically generate personalized videos with viewer-specific details like names, companies, and website screenshots. Discover connected workspaces, retrieve campaign details, look up prospect video status and share URLs, configure outbound prospect webhooks, and read or download existing video transcripts. Adjust campaign fallback settings and retrieve supported personalization languages.",
+  "categories": ["crm-and-sales-tools", "scheduling-and-calendars"],
+  "skills": [
+    "create dynamic video campaigns",
+    "add prospects to campaigns",
+    "bulk add prospects",
+    "generate personalized videos",
+    "retrieve campaign details",
+    "look up prospect video status",
+    "track video engagement events",
+    "configure video webhooks",
+    "personalize videos with AI",
+    "discover connected workspaces",
+    "read video transcripts",
+    "download video subtitles",
+    "configure campaign fallback data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sendspark.svg"
+}

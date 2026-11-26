@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/wolfram-alpha-api",
+  "description": "Compute answers to mathematical and factual queries with Wolfram Alpha. Retrieve structured result pods, concise text answers, conversational phrases, downloadable result images, and LLM-oriented text. Refine full results using provider assumption and pod-state tokens, select result pods, and set a unit system or location context. Validate parsing and classify queries before computing full results.",
+  "categories": ["apis-and-http-requests", "education-and-learning"],
+  "skills": [
+    "compute mathematical results",
+    "answer factual queries",
+    "retrieve step-by-step solutions",
+    "get short text answers",
+    "generate spoken result phrases",
+    "render results as images",
+    "validate and recognize queries",
+    "disambiguate ambiguous inputs",
+    "retrieve LLM-optimized results"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/wolfram-alpha-api.png"
+}

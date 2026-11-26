@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/sendfox",
+  "description": "Manage SendFox contacts, list memberships, and email campaigns. Import contacts in batches, send or schedule campaigns, view campaign statistics and link clicks, and browse contacts within a list. Read account details, automations, and subscription forms.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage email contacts",
+    "send email campaigns",
+    "schedule email campaigns",
+    "track campaign performance",
+    "manage contact lists",
+    "batch import contacts",
+    "view email automations",
+    "view subscription forms"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sendfox.png"
+}

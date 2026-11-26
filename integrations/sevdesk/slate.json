@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/sevdesk",
+  "description": "Create and search invoices, credit notes, vouchers, orders, contacts, and inventory parts. Retrieve invoice, voucher, and order details; send invoices by email; record payments; and prepare downloadable invoice PDFs and DATEV CSV exports. Discover check accounts, receipt guidance, and the connected bookkeeping system version. Add contact communication details and manage accounting contact numbers.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "create and manage invoices",
+    "manage contacts and addresses",
+    "book payments on invoices",
+    "create and manage vouchers",
+    "export DATEV accounting data",
+    "send invoices via email",
+    "create and retrieve orders",
+    "track parts inventory stock",
+    "create credit notes",
+    "generate invoice PDFs",
+    "discover bookkeeping system version"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sevdesk.png"
+}

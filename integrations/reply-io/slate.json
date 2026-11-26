@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/replyio",
+  "description": "Manage Reply.io contacts, sequences and enrollment, email templates, contact lists, blacklist rules and tasks. Discover the current user, email account status and schedules, and read sequence and team performance reports.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage outreach sequences",
+    "add and update contacts",
+    "track email engagement",
+    "manage email templates",
+    "create and assign tasks",
+    "manage contact blacklists",
+    "retrieve campaign statistics",
+    "organize contact lists",
+    "monitor email account status"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/reply-io.svg"
+}

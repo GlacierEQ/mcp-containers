@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/gitea",
+  "description": "Manage repositories, branches, files, and commit history on your Gitea instance. Create, review, and merge pull requests; track issues with comments, labels, milestones, assignees, and due dates. Manage releases, wiki pages, organizations, teams, and collaborators. Download repository files.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "manage repositories and branches",
+    "create and merge pull requests",
+    "track and manage issues",
+    "manage organizations and teams",
+    "edit repository files",
+    "download repository files",
+    "manage releases",
+    "manage collaborators",
+    "manage wiki pages"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/rudderstack",
+  "description": "Collect and route customer event data through the HTTP API. Manage transformation and library revisions, tracking plans and their events. Inspect event models, audit logs and Reverse ETL syncs. Test transformation and delivery stages, create user suppression regulations, and cancel an existing regulation.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "send event tracking data",
+    "manage event transformations",
+    "enforce tracking plans",
+    "suppress and delete user data",
+    "run reverse ETL syncs",
+    "test event delivery pipelines",
+    "audit event data governance",
+    "batch import historical events"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/rudderstack.png"
+}

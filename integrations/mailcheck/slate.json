@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/mailcheck",
+  "description": "Verify and validate email addresses for deliverability and trustworthiness. Check individual addresses with a trust score, submit lists for batch verification, monitor progress, and download completed results. Retrieves validation data from social networks and public sources to score emails beyond simple MX checks.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "verify single email address",
+    "bulk email list validation",
+    "check email trust score",
+    "download batch verification results",
+    "monitor batch operation status",
+    "clean email lists",
+    "detect invalid emails"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/mailcheck.png"
+}

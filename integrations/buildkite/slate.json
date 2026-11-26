@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/buildkite",
+  "description": "Discover Buildkite organizations, clusters and teams. Create and manage CI/CD pipelines, trigger and inspect builds, cancel or rebuild builds, retry jobs and unblock manual steps. Inspect agents and stop an agent after its current job. Download job logs and build artifacts, and create, read or delete build annotations.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "discover organizations, clusters and teams",
+    "manage CI/CD pipelines",
+    "trigger and cancel builds",
+    "retry and inspect jobs",
+    "inspect and stop build agents",
+    "download logs and artifacts",
+    "manage build annotations"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/buildkite-logo.png"
+}

@@ -1,0 +1,15 @@
+# n8n
+
+Manage the documented Public API of your explicitly connected n8n instance. The 24 tools cover workflow definitions and publication, execution history and lifecycle, credential metadata and creation, users, tags, variables, projects, transfers, source-control pull and security audits. API-key capability discovery exposes native scopes and request schemas when supported. It does not identify a current user or certify server version, license or project permissions.
+
+Connect with a raw Public API key and your API root ending in `/api/v1`, including any deployment path and port. Existing stored instance settings remain supported. HTTP and HTTPS self-hosted instances are supported; HTTP sends the key without transport encryption. Credentials never follow redirects. API availability, expiration, scopes, user/project permissions and licensed features vary by deployment. Unsupported routes fail with guidance; there is no guessed editor-session endpoint or token refresh.
+
+Workflow reads preserve native current-versus-historical semantics. Historical snapshots have their own workflow/version IDs and do not imply current publication state. The current version-read route can fall back to the documented deprecated route only after an exact read returns 404. Existing activation/deactivation routes remain supported; current n8n documentation also calls these publishing/unpublishing. Optional JSON delivery provides the retrieved definition as a downloadable file, which may contain sensitive node parameters.
+
+Workflow updates hydrate omitted writable definition fields from a fresh native read and reject unknown replacement state. Provided nodes, connections or settings replace that field in full. `expectedVersionId` is a local stale-state check, not an atomic lock. Updating a published workflow can re-publish it unless the supported `publishIfActive=false` option is supplied. A publication failure can still leave a saved draft; read state before retrying. Creating an inactive workflow does not execute it.
+
+Some native mutations return no object. Variable writes and project updates expose request acceptance separately from observed state; list the resources to inspect them. Workflow tag replacement sends native `{id}` records. Exact credential metadata, tag and user reads are available within the existing list/manage tools. No credential secret data is returned by credential metadata tools.
+
+Retrying executes workflow nodes again. Stopping reports the returned native status and does not reverse earlier external effects. Deleting resources/history, transfers, project membership changes and source-control pulls can have irreversible or partial effects. A pull returns per-resource results; inspect conflicts and publication errors. Variable overrides are not part of the verified pull contract; use explicit variable operations or your deployment-specific native contract. Deletion does not promise removal of backups, logs or external effects.
+
+No triggers, administrative expansion, new execution-creation endpoint or fabricated identity is included.

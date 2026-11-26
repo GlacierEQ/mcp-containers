@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/capsule-crm",
+  "description": "Manage Capsule CRM contacts, sales opportunities, projects, tasks, and notes. Search contacts and opportunities, set custom field values, move deals through pipeline milestones, link projects to opportunities, assign records to users or teams, and manage tag definitions. Inspect the connected user and discover users, teams, pipelines, and milestones.",
+  "categories": ["crm-and-sales-tools", "task-and-project-management"],
+  "skills": [
+    "manage contacts and organisations",
+    "track sales opportunities",
+    "discover sales pipelines and milestones",
+    "create and assign tasks",
+    "manage projects",
+    "log activity history",
+    "manage tags and custom field values",
+    "discover users and teams"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/capsule-crm.png"
+}

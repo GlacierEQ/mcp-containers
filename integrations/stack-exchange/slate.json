@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/stack-exchange",
+  "description": "Search and read Stack Exchange questions, answers, tags, user profiles, reputation changes, and post revisions. Create and edit questions and answers, accept answers, manage comments, and access your inbox and notifications with OAuth. Discover community sites and configure the site to query.",
+  "categories": ["education-and-learning", "email-and-messaging"],
+  "skills": [
+    "search questions by keywords",
+    "retrieve answers and comments",
+    "post and edit questions",
+    "browse user profiles",
+    "access inbox and notifications",
+    "browse and filter tags",
+    "view post revision history",
+    "review user reputation changes",
+    "search across Stack Exchange sites"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/stack-exchange.png"
+}

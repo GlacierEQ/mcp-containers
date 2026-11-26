@@ -1,0 +1,18 @@
+{
+  "name": "@adobe/adobe-creative-cloud",
+  "description": "Manage Creative Cloud Libraries and elements, edit PSD files, remove backgrounds, generate and expand images with Firefly, browse Lightroom catalogs, apply Lightroom edits, search and license Adobe Stock assets, manage enterprise users, and submit InDesign data merge jobs.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "manage creative cloud libraries",
+    "edit PSD files programmatically",
+    "generate images from text prompts",
+    "remove image backgrounds",
+    "apply Lightroom presets",
+    "search and license stock assets",
+    "merge data into InDesign templates",
+    "manage user accounts and entitlements",
+    "generate and expand with Firefly AI"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/adobe.svg",
+  "version": "0.1.3"
+}

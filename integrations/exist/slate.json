@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/exist",
+  "description": "Read personal analytics data, discover supported attribute templates, create or acquire attributes, and update daily values. Retrieve correlations, insights, rolling averages, and the connected user profile.",
+  "categories": ["apis-and-http-requests", "healthcare-and-medical"],
+  "skills": [
+    "read attribute values",
+    "update attribute values",
+    "increment attribute values",
+    "create custom attributes",
+    "retrieve correlations between attributes",
+    "retrieve automated insights",
+    "retrieve attribute averages",
+    "acquire attribute ownership",
+    "read user profile",
+    "discover attribute templates"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/exist.svg"
+}

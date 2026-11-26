@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/expofp",
+  "description": "Manage exhibitors, booth assignments, categories, extras, conference sessions, speakers, and tracks. Discover events and prepare versioned offline floor-plan ZIP archives.",
+  "categories": ["apis-and-http-requests", "document-processing", "scheduling-and-calendars"],
+  "skills": [
+    "manage event floor plans",
+    "retrieve booth information",
+    "list exhibitors",
+    "manage booth assignments",
+    "query event details",
+    "track booth availability",
+    "access floor plan layouts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/expofp.png"
+}

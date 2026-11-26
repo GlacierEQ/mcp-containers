@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/newsdata-io",
+  "description": "Search news articles, retrieve top headlines, and discover publishers with NewsAPI.org. Filter articles by keywords, source, domain, date range, and language, and sort by relevancy, popularity, or publication date. Filter headlines by keywords, country, category, or sources. Historical coverage and accessible results depend on the account plan.",
+  "categories": ["news-and-media", "web-search"],
+  "skills": [
+    "search news articles",
+    "get top headlines",
+    "filter by country and language",
+    "discover news sources",
+    "filter by date range",
+    "filter by category",
+    "sort search results",
+    "filter by domain"
+  ]
+}

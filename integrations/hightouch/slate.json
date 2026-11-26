@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/hightouch",
+  "description": "Manage Hightouch sources, destinations, models and syncs in the workspace authorized by an API key. Configure pipelines, delete models and syncs, submit on-demand sync or sequence runs, and inspect run history. Connection credentials and opaque configuration are omitted from returned resources.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage data sources",
+    "manage sync destinations",
+    "create and update models",
+    "trigger syncs on demand",
+    "monitor sync run history",
+    "configure field mappings",
+    "trigger sync sequences",
+    "delete models and syncs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/hightouch.png"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/canva",
+  "description": "Create, read and export Canva designs; manage assets and folders, import public files, read and create comments, and autofill eligible brand templates. Poll native upload, import, export and autofill jobs and retrieve the authenticated user/team profile. URL asset upload uses a preview API.",
+  "categories": ["document-processing"],
+  "skills": [
+    "create and read designs",
+    "upload and manage assets",
+    "export designs as downloadable files",
+    "autofill brand templates",
+    "import files from public URLs",
+    "organize folders",
+    "read and create comments",
+    "poll native async jobs",
+    "retrieve user and team profile"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/canva.jpeg"
+}

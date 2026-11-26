@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/miro",
+  "description": "Create, copy, update, and delete collaborative whiteboard boards. Add and manage sticky notes, cards, text, shapes, images from URLs, embeds, and frames. Connect items, manage tags, discover frame contents, share boards, and manage board members. Retrieve the connected user and authorized team.",
+  "categories": ["document-processing", "email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "create and manage boards",
+    "add sticky notes and shapes",
+    "create cards with assignments",
+    "connect items with connectors",
+    "tag and categorize items",
+    "share boards and manage members",
+    "add images from URLs",
+    "organize items in frames",
+    "discover connected user and team"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/miro.svg"
+}

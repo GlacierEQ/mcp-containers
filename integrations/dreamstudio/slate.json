@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/dreamstudio",
+  "description": "Generate images from text prompts using Stable Image Ultra, Core, and Stable Diffusion 3.5. Edit, relight, upscale, and guide images with sketch, structure, or style references. Download generated image files and GLB 3D models, recover asynchronous results, and check account identity and credit balance.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "generate images from text",
+    "edit and inpaint images",
+    "upscale image resolution",
+    "remove image background",
+    "create 3D assets",
+    "search and replace objects",
+    "transfer image style",
+    "extend images via outpaint",
+    "check account credits",
+    "download generated images and models",
+    "retrieve asynchronous image results"
+  ]
+}

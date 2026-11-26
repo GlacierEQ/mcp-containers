@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/genderize",
+  "description": "Predict gender associations from names using population statistics. Returns male, female, or unknown predictions with probabilities and supporting data counts. Supports country-specific localization, batches of up to 100 names, and available quota metadata.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "predict gender from name",
+    "batch name gender prediction",
+    "country-specific gender lookup",
+    "retrieve prediction probability score",
+    "parse full names",
+    "inspect remaining name quota"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/genderize.svg"
+}

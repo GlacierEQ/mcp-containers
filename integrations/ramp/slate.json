@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/ramp",
+  "description": "Read transactions, reimbursements, vendors, entities and business balances. Manage users, departments, spend programs, approved bills, physical cards and funds, with exact resource readbacks and deferred user-task status. Bill creation may initiate payment; termination is permanent.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "manage corporate cards",
+    "track transactions",
+    "manage approved bills",
+    "read reimbursements",
+    "enforce spending limits",
+    "manage spend programs",
+    "manage users and departments",
+    "read vendors",
+    "verify deferred user tasks"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ramp.svg"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/celigo",
+  "description": "Manage integrator.io connection and integration configurations, inspect flows and jobs, handle native flow errors, manage account access and keyed state, and download current job artifacts.",
+  "categories": ["apis-and-http-requests", "task-and-project-management"],
+  "skills": [
+    "discover integration resources",
+    "manage connection configurations",
+    "manage flow configurations",
+    "inspect job history",
+    "handle native flow errors",
+    "request asynchronous flow runs",
+    "manage account access",
+    "store keyed JSON state",
+    "download current job files"
+  ]
+}

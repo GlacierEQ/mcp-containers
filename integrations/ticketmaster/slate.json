@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/ticketmaster",
+  "description": "Search live events, artists, teams, venues, and classification hierarchies. Retrieve event details, purchase links, offers, and primary or resale inventory status where authorized.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "search events and attractions",
+    "browse venues and classifications",
+    "look up classification hierarchies",
+    "retrieve event details and purchase links",
+    "retrieve event offers with authorized Commerce access",
+    "check primary and resale inventory status with authorized access"
+  ]
+}

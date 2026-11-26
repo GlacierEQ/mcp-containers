@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/brilliant-directories",
+  "description": "Manage directory members, leads, reviews, posts, photo albums, widgets, post types, member transactions, credits, and email unsubscribe records. Verify member credentials and the connected API key. Discover writable fields and list core directory records with filters and cursor pagination.",
+  "categories": ["crm-and-sales-tools", "document-processing"],
+  "skills": [
+    "manage directory members",
+    "manage leads",
+    "manage reviews",
+    "create and manage posts",
+    "track member transactions",
+    "manage website widgets",
+    "unsubscribe from emails",
+    "verify user credentials",
+    "discover directory records",
+    "inspect writable fields"
+  ]
+}

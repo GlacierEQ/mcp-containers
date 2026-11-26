@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/lemlist",
+  "description": "Manage outreach campaigns and their leads, inspect campaign sequences and statistics, read activity history and team credits, discover database filters and search for people, and manage current variable or contact opt-outs.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage outreach campaigns",
+    "add and track campaign leads",
+    "inspect campaign sequences",
+    "search people database",
+    "discover prospecting filters",
+    "track campaign statistics and activity",
+    "identify authenticated team",
+    "manage multichannel opt-outs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/lemlist.png"
+}

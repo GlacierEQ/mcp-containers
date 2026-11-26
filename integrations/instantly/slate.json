@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/instantly",
+  "description": "Manage draft campaigns, leads and lists, sending-account settings, inbox messages, verification, tags, block lists and campaign analytics through the scoped V2 API. Identify the connected workspace and track asynchronous lead moves. Campaign activation/resumption and replies can send real emails; verification can spend credits.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage campaign drafts and settings",
+    "add and organize leads",
+    "read sending accounts",
+    "read inbox emails and submit replies",
+    "verify email addresses",
+    "retrieve campaign analytics",
+    "manage block lists and tags",
+    "identify the connected workspace",
+    "track lead-move jobs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/instantly.png"
+}

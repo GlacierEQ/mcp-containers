@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/ably",
+  "description": "Publish realtime channel messages, inspect current presence and message or presence history, enumerate active channels, and retrieve usage statistics. Issue and revoke client tokens with scoped capabilities. Manage Ably apps, API keys, integration rules, queues, and namespaces through the Control API, and discover the current account and token metadata.",
+  "categories": ["apis-and-http-requests", "email-and-messaging"],
+  "skills": [
+    "publish channel messages",
+    "track client presence",
+    "retrieve message history",
+    "issue authentication tokens",
+    "query channel status",
+    "manage integration rules",
+    "stream data to external services",
+    "manage apps and API keys",
+    "retrieve usage statistics"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ably.svg"
+}

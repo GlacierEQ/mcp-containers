@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/docupost",
+  "description": "Send letters from PDF URLs or HTML and postcards from images through U.S. mail. Request account balance information through the existing legacy endpoint. Review processing status and available cancellation options in the DocuPost dashboard.",
+  "categories": ["document-processing", "email-and-messaging"],
+  "skills": [
+    "send postal letters",
+    "send postcards",
+    "check account balance",
+    "provide HTML letter content",
+    "provide PDF letter content"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/docupost.png"
+}

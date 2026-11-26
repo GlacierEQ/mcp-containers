@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/desktime",
+  "description": "Retrieve employee time tracking, productivity, and project activity from DeskTime. Identify the connected employee, access company settings, retrieve employee work hours, and discover active projects and tasks. Create projects with an optional task and start or stop project time tracking.",
+  "categories": ["apis-and-http-requests", "hr-and-recruiting", "task-and-project-management"],
+  "skills": [
+    "retrieve company information",
+    "identify connected employee",
+    "discover active projects and tasks",
+    "retrieve employee project activity",
+    "track employee productivity",
+    "get employee work hours",
+    "monitor app and website usage",
+    "create projects and tasks",
+    "start project time tracking",
+    "stop project time tracking",
+    "look up employees by email",
+    "retrieve attendance data"
+  ]
+}

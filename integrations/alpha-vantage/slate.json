@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/alpha-vantage",
+  "description": "Retrieve stock prices, quotes, symbol search, company fundamentals, financial statements, earnings, dividends and splits, ETF profiles and holdings, insider transactions, earnings forecasts and transcripts, forex and cryptocurrency prices, commodities, economic series, technical indicators, market news, options chains, and global market status. Historical and realtime availability depends on the API plan. Quotes and top movers update at the end of the trading day by default; premium entitlements enable realtime or delayed US market data.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "news-and-media"
+  ],
+  "skills": [
+    "retrieve stock price data",
+    "search ticker symbols",
+    "fetch company fundamentals",
+    "compute technical indicators",
+    "retrieve forex exchange rates",
+    "get cryptocurrency prices",
+    "access commodity prices",
+    "query economic indicators",
+    "fetch options chain data",
+    "get market news sentiment"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/alpha-vantage.png"
+}

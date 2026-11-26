@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/datarobot",
+  "description": "Manage DataRobot projects, start Autopilot, inspect trained models, and manage AI Catalog datasets. Register and deploy model packages, make serverless and batch predictions, and monitor service health, accuracy, and drift. Discover deployment infrastructure and download datasets, scored CSV files, and custom-task artifacts.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage ML projects",
+    "start Autopilot",
+    "inspect model performance",
+    "manage datasets",
+    "register model packages",
+    "deploy models",
+    "make serverless predictions",
+    "run batch predictions",
+    "monitor deployment health",
+    "download model artifacts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/datarobot.png"
+}

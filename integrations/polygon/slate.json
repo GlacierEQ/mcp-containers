@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/polygon",
+  "description": "Read financial market data from Massive (formerly Polygon.io) across stocks, options, forex, crypto, and indices. Retrieve historical bars, snapshots, stock trades and quotes, options chains, technical indicators, financial statements and ratios, corporate actions, ticker and exchange reference data, market news, and market status. Availability and data delay depend on your subscription.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "retrieve stock market data",
+    "query options chain data",
+    "access forex and crypto data",
+    "compute technical indicators",
+    "look up ticker details",
+    "retrieve market news",
+    "get market indices snapshots",
+    "query dividends and splits",
+    "check market status",
+    "query financial statements and ratios",
+    "discover exchanges and condition codes"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/polygon.svg"
+}

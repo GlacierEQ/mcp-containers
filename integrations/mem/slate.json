@@ -1,0 +1,14 @@
+{
+  "name": "@metorial/mem",
+  "description": "Create, read, update, search and organize Mem.ai notes and collections. Update notes using exact current versions, manage collection membership, and submit content for asynchronous Mem It processing.",
+  "categories": ["apis-and-http-requests", "note-taking-and-knowledge-bases"],
+  "skills": [
+    "create and manage notes",
+    "update notes with exact versions",
+    "search notes with filters and snapshots",
+    "organize notes into collections",
+    "manage collection membership",
+    "create and update collections",
+    "asynchronous content processing"
+  ]
+}

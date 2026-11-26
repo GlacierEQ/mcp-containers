@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/1password",
+  "description": "Manage passwords, secrets, and sensitive credentials stored in encrypted vaults through 1Password Connect. Create, read, update, delete, list, and search vault items; inspect vault metadata; retrieve file attachments through Slate attachments; generate passwords; check Connect server health; and monitor audit, item usage, and sign-in events.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "manage vault items",
+    "inspect vault metadata",
+    "generate passwords",
+    "download file attachments",
+    "monitor connect server health",
+    "monitor audit events",
+    "track sign-in attempts",
+    "track item usage events"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/1password.png"
+}

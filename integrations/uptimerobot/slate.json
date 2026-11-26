@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/uptimerobot",
+  "description": "Monitor website, server, and service availability. Create and manage HTTP, keyword, ping, port, heartbeat and DNS monitors, investigate downtime incidents, and retrieve account identity and monitor limits. Use legacy API connections to manage alert contacts, create public status pages and schedule maintenance windows.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "create uptime monitors",
+    "manage alert contacts",
+    "configure webhook notifications",
+    "create public status pages",
+    "define maintenance windows",
+    "investigate downtime incidents",
+    "pause and start monitors",
+    "retrieve account information"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/uptimerobot.svg"
+}

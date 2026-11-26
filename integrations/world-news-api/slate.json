@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/world-news-api",
+  "description": "Search and retrieve news articles, browse top stories, extract article content from URLs, discover sources, look up geographic coordinates, and prepare newspaper front page images and RSS feeds for download.",
+  "categories": ["news-and-media", "web-search"],
+  "skills": [
+    "search news articles",
+    "retrieve top headlines",
+    "extract article from URL",
+    "filter news by sentiment",
+    "geo-located news search",
+    "discover news sources",
+    "retrieve newspaper front pages",
+    "convert website to RSS",
+    "lookup geo coordinates",
+    "extract news links"
+  ]
+}

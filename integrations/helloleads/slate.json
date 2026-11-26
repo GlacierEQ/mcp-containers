@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/helloleads",
+  "description": "Create and retrieve HelloLeads CRM leads with contact details, addresses, qualifiers, and notes. Discover available lead lists and use their keys when creating leads.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "create new leads",
+    "retrieve lead information",
+    "retrieve lead lists",
+    "capture lead qualifiers",
+    "assign new leads to lists"
+  ]
+}

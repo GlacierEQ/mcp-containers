@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/all-images-ai",
+  "description": "Generate AI images from text prompts using Midjourney AI. Search stock images, purchase downloadable full-size and upscale versions, review download history and credits, and check the connected account. Track image generations, update their prompts, retry failures, and delete generations.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "generate images from text",
+    "search stock images",
+    "download purchased images",
+    "configure image parameters",
+    "track generation status",
+    "retry failed generations",
+    "filter download history",
+    "check connected account",
+    "review account credits"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/all-images-ai.png"
+}

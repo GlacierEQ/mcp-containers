@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/gagelist",
+  "description": "Manage measurement equipment, calibration records, manufacturers, account settings, and custom field values in GageList. Download and delete files linked to gages or calibrations, generate downloadable calibration certificates, and inspect account permissions, site context, and calibration usage.",
+  "categories": [
+    "apis-and-http-requests",
+    "legal-and-compliance",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage gage records",
+    "manage calibration records",
+    "generate calibration certificates",
+    "manage manufacturer entries",
+    "read custom field values",
+    "update custom field values",
+    "manage account settings",
+    "download record files",
+    "delete record files"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/gagelist.jpeg"
+}

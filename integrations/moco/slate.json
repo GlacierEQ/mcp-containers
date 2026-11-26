@@ -1,0 +1,24 @@
+{
+  "name": "@metorial/moco",
+  "description": "Manage MOCO projects, project tasks, time entries, companies, contacts, deals, invoices, offers, purchases, project expenses, resource planning, comments, and presences. Retrieve project reports and staff information, identify the authenticated user, and list or record invoice payments.",
+  "categories": [
+    "crm-and-sales-tools",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage projects and tasks",
+    "track time entries",
+    "create and manage invoices",
+    "record invoice payments",
+    "manage companies and contacts",
+    "track deals and sales pipeline",
+    "create offers and proposals",
+    "schedule resource planning",
+    "manage clock-in and clock-out presences",
+    "track expenses and purchases",
+    "retrieve project reports",
+    "identify the authenticated user"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/moco.jpeg"
+}

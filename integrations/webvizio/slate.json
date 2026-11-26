@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/webvizio",
+  "description": "Create, find, update, and delete website feedback projects and tasks. Create, find, and delete task comments. Manage task status, priority, assignees, due dates, tags, file links, and time logs. Synchronize projects, tasks, and comments with external systems using external IDs.",
+  "categories": ["document-processing", "email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "create and manage projects",
+    "create and manage tasks",
+    "manage task comments",
+    "manage task status and priority",
+    "manage assignees and tags",
+    "update task time logs",
+    "sync external IDs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/webvizio.jpeg"
+}

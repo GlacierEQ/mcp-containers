@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/ascora",
+  "description": "Search and retrieve customers and jobs, submit enquiries with contact details and custom fields, and retrieve invoices and payments for accounting synchronisation. Mark invoices and payments as sent after successfully processing them in an external accounting system.",
+  "categories": [
+    "crm-and-sales-tools",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "submit service enquiries",
+    "retrieve customer details",
+    "search jobs",
+    "retrieve job details",
+    "retrieve invoices",
+    "mark invoices as processed",
+    "retrieve payments",
+    "mark payments as processed",
+    "submit enquiry custom fields"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/ascora.png"
+}

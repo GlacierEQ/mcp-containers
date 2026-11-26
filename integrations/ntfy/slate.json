@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/ntfy",
+  "description": "Send and poll push notifications using ntfy topics on ntfy.sh or a self-hosted server. Publish messages with titles, priorities, tags, Markdown, file URLs, and action buttons. Schedule notifications with an explicit timezone, update or dismiss notification sequences, forward messages to email or supported phone calls, and inspect the connected account and usage limits.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "send push notifications",
+    "publish messages to topics",
+    "attach files to notifications",
+    "schedule delayed delivery",
+    "update or delete notifications",
+    "forward notifications to email",
+    "trigger phone calls",
+    "add action buttons",
+    "poll cached messages",
+    "inspect account usage and limits"
+  ]
+}

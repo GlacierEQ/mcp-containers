@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/blocknative",
+  "description": "Legacy Blocknative tools for gas fee estimates, base and blob fee predictions, mempool gas distributions, supported chain and gas oracle discovery, L2 batch decoding, and archived blob retrieval. Blocknative announced that its API services would stop after June 19, 2026; Blob Archive support ended March 1, 2025.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "estimate gas fees",
+    "predict base and blob fees",
+    "retrieve gas distribution data",
+    "discover supported chains",
+    "decode L2 batch transactions",
+    "retrieve archived blob data",
+    "lookup gas oracle metadata"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/blocknative.png"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/storeganise",
+  "description": "Manage storage operations with site and unit discovery, tenant accounts, invoices, unit rentals, move-in and move-out jobs, valet orders, leads, and account settings.",
+  "categories": [
+    "crm-and-sales-tools",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "discover storage sites and units",
+    "manage tenant accounts",
+    "create and track invoices",
+    "record invoice payments",
+    "retrieve unit rentals",
+    "process move-in and move-out jobs",
+    "manage valet orders",
+    "manage leads"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/storeganise.png"
+}

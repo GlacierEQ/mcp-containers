@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/documenso",
+  "description": "Create and manage document or template envelopes, PDF files, recipients and form fields. Send or resend signing requests, organize folders, inspect audit history, and download original, pending or signed PDFs and signing certificates.",
+  "categories": ["document-processing", "legal-and-compliance"],
+  "skills": [
+    "create multi-document envelopes",
+    "manage document recipients",
+    "configure signature fields",
+    "send documents for signing",
+    "create reusable templates",
+    "generate draft documents from templates",
+    "organize documents in folders",
+    "inspect document audit history",
+    "download envelope PDFs and certificates"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/engage",
+  "description": "Manage customer and account profiles, track custom events, and send transactional emails and SMS. Create, update, archive, delete, and merge users. Manage account membership, roles, subscription lists, and opt-in subscriptions. Remove custom profile attributes and registered device tokens.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "manage customer profiles",
+    "track custom events",
+    "send transactional email",
+    "send transactional SMS",
+    "manage subscription lists",
+    "segment customers",
+    "manage accounts and roles",
+    "merge user profiles",
+    "manage device tokens"
+  ]
+}

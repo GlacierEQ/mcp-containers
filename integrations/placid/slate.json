@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/placid",
+  "description": "Generate images, PDFs, and videos from reusable templates with dynamic data. Manage templates and collections, merge PDFs, check rendering status, download completed files, and delete generated files. Generation requests support completion callbacks and S3-compatible output transfers.",
+  "categories": ["crm-and-sales-tools", "document-processing"],
+  "skills": [
+    "generate images from templates",
+    "generate PDFs from templates",
+    "generate videos from templates",
+    "manage design templates",
+    "manage template collections",
+    "configure dynamic layers",
+    "transfer outputs to S3",
+    "generate QR codes and barcodes",
+    "capture webpage screenshots"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/placid.png"
+}

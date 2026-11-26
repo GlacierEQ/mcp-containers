@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/foursquare",
+  "description": "Search and match Foursquare places, retrieve details, photos and tips, find geotagging candidates, confirm selections, and suggest place data changes. Current Places tools use a Service API Key. Legacy V3 tools and V2 OAuth user identity are also available.",
+  "categories": ["apis-and-http-requests", "web-search"],
+  "skills": [
+    "search places by location",
+    "retrieve place details",
+    "match place records",
+    "retrieve photos and tips",
+    "find geotagging candidates",
+    "confirm geotagging selection",
+    "suggest place edits and new places",
+    "monitor place suggestions",
+    "retrieve signed-in user profile"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/foursquare.png"
+}

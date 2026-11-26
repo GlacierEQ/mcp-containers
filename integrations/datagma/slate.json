@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/datagma",
+  "description": "Enrich B2B contact and company profiles with real-time data. Find verified work emails with the current email API, search mobile phone numbers, detect job changes, look up contacts by phone or email, find employees at companies, enrich Twitter/X profiles, and check account credit balance.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "enrich person profiles",
+    "enrich company profiles",
+    "find verified work emails",
+    "find work emails from LinkedIn company URLs",
+    "find mobile phone numbers",
+    "detect job changes",
+    "reverse lookup by phone",
+    "reverse lookup by email",
+    "find people at companies",
+    "enrich Twitter profiles",
+    "check credit balance"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/datagma.jpeg"
+}

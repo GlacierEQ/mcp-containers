@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/npm",
+  "description": "Search npm packages, retrieve full or abbreviated metadata, inspect download statistics and security advisories, manage distribution tags and deprecation messages, manage access tokens and trusted publishers, and retrieve the authenticated user profile.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "retrieve package metadata",
+    "search packages",
+    "get download statistics",
+    "check security advisories",
+    "deprecate package versions",
+    "manage distribution tags",
+    "manage access tokens",
+    "configure trusted publishers",
+    "get current user profile"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/npm.svg"
+}

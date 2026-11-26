@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/activetrail",
+  "description": "Create and manage email and SMS campaigns, send WhatsApp and transactional messages, organize contacts in groups and mailing lists, inspect campaign reports, activate existing automations, maintain reusable email templates, configure webhooks, and discover sending profiles and account balances.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send email campaigns",
+    "send SMS campaigns",
+    "send WhatsApp messages",
+    "manage contacts and groups",
+    "manage mailing list membership",
+    "activate existing automations",
+    "retrieve campaign reports",
+    "send operational messages",
+    "manage email templates",
+    "configure webhooks"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/simple-analytics",
+  "description": "Retrieve privacy-focused website statistics and event counts with date ranges, page filters, and exact metadata filters. Export raw page views and events as records or downloadable CSV and JSON files, including custom metadata. List tracked websites and add sites with a timezone, visibility, and label.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "retrieve aggregated website statistics",
+    "query visitor and pageview metrics",
+    "filter analytics by dimensions",
+    "retrieve time-series histogram data",
+    "query custom event counts",
+    "export raw analytics data",
+    "manage tracked websites",
+    "analyze traffic sources and referrers",
+    "retrieve UTM campaign data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/simple-analytics.svg"
+}

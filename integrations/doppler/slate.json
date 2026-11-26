@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/doppler",
+  "description": "Manage Doppler projects, environments, configs, and secrets. Read or update secrets, list names without values, maintain secret notes, export downloadable files, inspect config history and activity logs, roll back changes, manage project webhooks and trusted IPs, and share values through expiring Doppler Share links.",
+  "categories": ["apis-and-http-requests", "security"],
+  "skills": [
+    "manage secrets and variables",
+    "export secrets to files",
+    "rollback config changes",
+    "share secrets securely",
+    "manage projects and environments",
+    "configure webhooks",
+    "restrict access by IP",
+    "view activity logs",
+    "inspect token identity"
+  ]
+}

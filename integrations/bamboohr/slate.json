@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/bamboohr",
+  "description": "Read and update visible BambooHR employee records and tables, time off, timesheets, goals and training records. Discover employee IDs, current reports and active applicant statuses. Read company benefit summaries and employee dependents, retrieve applicant tracking data, generate reports and download employee or company files. Permissions and company configuration determine availability.",
+  "categories": ["hr-and-recruiting"],
+  "skills": [
+    "manage employee records",
+    "track time off requests",
+    "clock in and out",
+    "generate HR reports",
+    "track employee goals",
+    "manage applicant tracking",
+    "upload employee files",
+    "manage training records",
+    "read benefit summaries",
+    "discover employee and report IDs",
+    "download employee files"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/bamboohr.svg"
+}

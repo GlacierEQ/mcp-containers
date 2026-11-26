@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/hackerrank-work",
+  "description": "Manage technical assessments, invite candidates, review candidate results and downloadable PDF reports, schedule live coding interviews, and manage users and teams in HackerRank for Work.",
+  "categories": ["code-execution", "education-and-learning", "hr-and-recruiting"],
+  "skills": [
+    "create coding assessments",
+    "invite candidates to tests",
+    "retrieve candidate results",
+    "schedule live coding interviews",
+    "manage question library",
+    "create and manage teams",
+    "manage user accounts",
+    "fetch interview reports",
+    "track candidate status",
+    "manage team memberships",
+    "discover interview and invitation templates"
+  ]
+}

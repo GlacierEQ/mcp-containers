@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/eventee",
+  "description": "Read event agendas, participants, registrations, groups, partners and session reviews. Manage halls, sessions, breaks, speakers and labels; invite attendees, create registrations, update check-in, and remove attendee or registration records.",
+  "categories": ["email-and-messaging", "scheduling-and-calendars"],
+  "skills": [
+    "manage event agenda",
+    "manage speakers and session labels",
+    "invite attendees with groups and tickets",
+    "create registrations",
+    "track attendee check-in",
+    "discover attendee groups",
+    "retrieve partners and session reviews"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/eventee.png"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/plain",
+  "description": "Manage customer support customers, threads, conversations, internal notes, labels, companies, tenants, and customer groups. Discover workspace and resource IDs, read thread history across supported channels, send email, reply to threads, and manage assignment, priority, and status.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging", "task-and-project-management"],
+  "skills": [
+    "manage customer records",
+    "create support threads",
+    "read thread conversations",
+    "send email and thread replies",
+    "assign and prioritize threads",
+    "apply thread labels",
+    "manage companies and tenants",
+    "create timeline events and internal notes",
+    "manage customer groups"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/plain.png"
+}

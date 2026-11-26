@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/abyssale",
+  "description": "Generate images, videos, GIFs, HTML5 banners, and print PDFs from Abyssale designs. Discover designs, templates, projects, categories and fonts; customize generation, retrieve downloadable files, create dynamic image URLs, check credits, and start asynchronous ZIP exports.",
+  "categories": ["crm-and-sales-tools", "document-processing"],
+  "skills": [
+    "generate images from templates",
+    "generate videos and GIFs",
+    "generate PDFs for printing",
+    "create dynamic image URLs",
+    "manage design templates",
+    "export visuals as ZIP",
+    "customize template elements",
+    "generate HTML5 banners",
+    "multi-format batch generation",
+    "inspect multipage designs",
+    "discover workspace templates",
+    "check generation and AI credits"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/abyssale.png"
+}

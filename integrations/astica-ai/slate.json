@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/astica-ai",
+  "description": "Analyze images for objects, faces, text, tags, colors, moderation, and detailed descriptions. Generate images and text, transcribe audio, browse available voices and private clones, and synthesize downloadable speech. Retrieve completed low-priority speech tasks with their word timestamps.",
+  "categories": [
+    "apis-and-http-requests",
+    "document-processing",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "analyze image content",
+    "detect objects in images",
+    "generate AI images",
+    "convert text to speech",
+    "transcribe speech to text",
+    "generate natural language text",
+    "detect faces in images",
+    "extract text via OCR",
+    "retrieve queued speech audio",
+    "list available voices and private clones"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/astica-ai.png"
+}

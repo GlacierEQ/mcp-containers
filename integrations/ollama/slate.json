@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/ollama",
+  "description": "Run and manage large language models locally or via Ollama Cloud. Generate text completions, conduct chat conversations, create vector embeddings, and manage local or cloud model operations.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "generate text completions",
+    "chat with language models",
+    "generate vector embeddings",
+    "call tools and functions",
+    "generate structured outputs",
+    "pull and push models",
+    "create and delete models",
+    "list available models",
+    "list running models",
+    "check Ollama server version"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@metorial/humanloop",
+  "description": "Retired: Humanloop shut down on September 8, 2025. The platform and API are no longer available. Existing tools are retained for compatibility and return a clear service-unavailable error. Work with data exported before the shutdown using your chosen replacement platform.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/humanloop.jpeg"
+}

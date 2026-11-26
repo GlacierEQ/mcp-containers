@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/spotify",
+  "description": "Search Spotify tracks, artists, albums and playlists; manage supported playlists, library and following; read account context and listening history; control supported playback devices. Endpoint access depends on application mode and granted permissions. Audio features and some legacy catalog/profile operations require confirmed retained or Extended Quota access.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "search music catalog",
+    "manage playlists",
+    "control playback",
+    "manage user library",
+    "retrieve user profile",
+    "get top artists and tracks",
+    "follow artists and users",
+    "browse new releases",
+    "get recently played tracks",
+    "retrieve audio features"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/spotify.svg"
+}

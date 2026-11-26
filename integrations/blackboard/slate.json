@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/blackboard",
+  "description": "Manage Blackboard Learn courses, users, enrollments, course content, grade columns, student grades and assignment attempts. Create course announcements, manage course groups and membership, track attendance, and list or create calendar events. Discover academic terms, calendars, and data sources, and inspect the current connection user.",
+  "categories": ["document-processing", "education-and-learning", "email-and-messaging"],
+  "skills": [
+    "manage courses and enrollments",
+    "create and organize course content",
+    "record and retrieve grades",
+    "manage user accounts",
+    "track student attendance",
+    "post course announcements",
+    "manage course groups",
+    "manage calendars and terms",
+    "inspect assignment attempts",
+    "discover calendars and data sources"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/blackboard.jpg"
+}

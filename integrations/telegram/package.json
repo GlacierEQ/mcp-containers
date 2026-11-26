@@ -1,0 +1,20 @@
+{
+  "name": "@slates-integrations/telegram",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bunx @vercel/ncc build src/index.ts -o dist -m -s",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@lowerdeck/error": "^1.1.0",
+    "@slates/adapter-chat": "1.0.0-rc.13",
+    "@types/node": "^20",
+    "slates": "1.0.0-rc.27",
+    "zod": "^4.2"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  },
+  "version": "0.4.0"
+}

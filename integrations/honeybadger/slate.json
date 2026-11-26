@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/honeybadger",
+  "description": "Search and manage errors, projects, teams, environments, uptime checks and check-ins. View outage and deployment history, query Insights, and report errors, events, deployments and check-in pings. Supports US and EU accounts.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "track and manage errors",
+    "monitor application uptime",
+    "monitor cron jobs",
+    "record deployments",
+    "query logs and events",
+    "manage projects and teams",
+    "report custom events",
+    "assign and resolve errors",
+    "manage environments"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/honeybadger.png"
+}

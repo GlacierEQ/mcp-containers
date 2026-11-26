@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/getprospect",
+  "description": "Find and verify B2B email addresses, identify the connected user and workspace, and check available lookup credits. Manage leads, companies, outreach sequences, tags, notes, and domains through the existing account tools.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "find prospect email addresses",
+    "verify email deliverability",
+    "identify connected user and workspace",
+    "check lookup credit balances",
+    "manage leads and contacts",
+    "manage companies",
+    "create outreach sequences",
+    "organize leads with tags",
+    "attach notes to leads",
+    "manage domains"
+  ]
+}

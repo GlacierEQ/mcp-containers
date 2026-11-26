@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/boxhero",
+  "description": "Manage BoxHero inventory items, track stock across locations, and create, inspect, update, or delete stock transactions. Discover your team, custom attributes, and supplier/customer partners.",
+  "categories": ["e-commerce-and-retail"],
+  "skills": [
+    "manage inventory items",
+    "record stock transactions",
+    "track stock levels",
+    "look up warehouse locations",
+    "look up suppliers and customers",
+    "manage custom item values",
+    "filter items by location",
+    "process stock adjustments",
+    "transfer stock between locations",
+    "update transaction history"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/boxhero.png"
+}

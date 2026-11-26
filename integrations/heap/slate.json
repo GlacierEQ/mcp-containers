@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/heap",
+  "description": "Track custom events, link anonymous users to known identities, and enrich user and account profiles. Supports single and bulk ingestion, asynchronous privacy deletion requests, and deletion status checks.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "track custom events",
+    "bulk event ingestion",
+    "identify user profiles",
+    "add user properties",
+    "add account properties",
+    "delete users for compliance",
+    "check deletion status"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/heap.png"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@metorial/leverly",
+  "description": "Submit inbound lead details to Leverly for an automated call sequence. Include optional contact details, lead source, external lead ID, group routing, and call delay. Request that automated call reattempts stop for a previously submitted lead by phone number.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "create call from lead",
+    "stop call reattempts",
+    "include lead contact details",
+    "route leads to a group",
+    "delay a call submission"
+  ]
+}

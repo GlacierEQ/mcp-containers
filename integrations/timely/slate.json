@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/timely",
+  "description": "Discover workspaces and your current user profile. Track and manage time entries, timers, projects, budgets, clients, labels, teams, forecasts, day locks, and filtered time reports. Workspace permissions and plan features determine available operations.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "log and manage time entries",
+    "start and stop timers",
+    "manage projects and budgets",
+    "manage clients",
+    "plan tasks and forecasts",
+    "generate time reports",
+    "manage teams and list users",
+    "organize with labels and tags",
+    "lock and unlock days"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/timely.png"
+}

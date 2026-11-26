@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/storyblok",
+  "description": "Discover accessible spaces and authenticated identity. Read and manage stories, components, existing asset metadata, datasources and entries, collaborators, and releases. Inspect workflows, roles, tags, and activities using regional Management API credentials.",
+  "categories": [
+    "apis-and-http-requests",
+    "document-processing",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "discover accessible spaces",
+    "read authenticated identity",
+    "manage stories and publication",
+    "manage content components",
+    "manage existing asset metadata",
+    "manage datasources and entries",
+    "manage collaborators",
+    "manage releases",
+    "inspect editorial context and activities"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/storyblok.svg",
+  "version": "0.1.2"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/exa",
+  "description": "Web search, content retrieval, answers, asynchronous research and structured Websets with native team context, exact resource reads, enrichments and search monitors. Historical export routes remain unverified compatibility metadata; file delivery is not promised.",
+  "categories": ["apis-and-http-requests", "web-search"],
+  "skills": [
+    "search the web",
+    "extract web page content",
+    "find similar pages",
+    "answer questions with citations",
+    "automate web research",
+    "build structured websets",
+    "enrich webset items",
+    "monitor for new results",
+    "read team context"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/exa.svg"
+}

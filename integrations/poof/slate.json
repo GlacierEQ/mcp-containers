@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/poof",
+  "description": "Create hosted checkouts, cryptocurrency invoices, payment links, and deposit addresses. Create wallets, check balances, send payouts, query transactions, fetch products, and retrieve exchange rates, token prices, gas prices, and ERC-20 contract information.",
+  "categories": ["e-commerce-and-retail", "financial-data-and-stock-market"],
+  "skills": [
+    "create checkout sessions",
+    "process cryptocurrency payments",
+    "create blockchain wallets",
+    "send cryptocurrency payouts",
+    "create fiat invoices",
+    "manage transactions",
+    "fetch token prices",
+    "generate deposit addresses"
+  ]
+}

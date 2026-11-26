@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/reddit-ads",
+  "description": "Discover Reddit advertising accounts and Pixels, manage Standard campaigns, ad groups and ads using existing creatives, read performance reports, create supported custom audiences, update customer-list membership and submit conversion events with explicit API-version and delivery effects.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "news-and-media"],
+  "skills": [
+    "create ad campaigns",
+    "manage audience targeting",
+    "send conversion events",
+    "retrieve performance reports",
+    "manage custom audiences",
+    "configure ad group targeting",
+    "manage campaign budgets",
+    "track ad conversions",
+    "manage advertiser accounts"
+  ]
+}

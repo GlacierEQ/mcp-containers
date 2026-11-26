@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/codereadr",
+  "description": "Manage CodeREADr scanning services, app users, service permissions, validation databases, scan records, data collection questions, and device names. Discover scan upload batches, check API limits, and generate downloadable QR or PDF417 barcode images.",
+  "categories": [
+    "apis-and-http-requests",
+    "iot-and-device-control",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage scanning services",
+    "create and manage app users",
+    "manage service permissions",
+    "populate validation databases",
+    "retrieve scan records",
+    "discover scan uploads",
+    "generate barcode images",
+    "configure scan postback URLs",
+    "manage data collection questions",
+    "rename registered devices",
+    "check API limits"
+  ]
+}

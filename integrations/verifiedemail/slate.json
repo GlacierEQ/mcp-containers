@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/verifiedemail",
+  "description": "Verify email addresses, check available credits, manage email lists, poll bulk verification progress, and retrieve downloadable results.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "verify single email address",
+    "bulk email list cleaning",
+    "check deliverability score",
+    "identify role-based emails",
+    "check credit balance",
+    "poll list verification",
+    "download verification results"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/verifiedemail.svg"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/zylvie",
+  "description": "Manage digital products, discount coupons, per-email coupon eligibility, software license keys, and subscription verification. Retrieve the authenticated account’s email and brand information.",
+  "categories": ["e-commerce-and-retail"],
+  "skills": [
+    "manage digital products",
+    "create discount coupons",
+    "grant coupon eligibility",
+    "look up coupon eligibility",
+    "verify license keys",
+    "redeem license keys",
+    "invalidate license keys",
+    "verify subscription status",
+    "retrieve account information"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/zylvie.svg"
+}

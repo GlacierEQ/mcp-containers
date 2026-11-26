@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/coinmarketcap",
+  "description": "Retrieve cryptocurrency listings, latest quotes, metadata, trading pairs, exchange data, global market metrics, and supported fiat currencies. Discover stable currency and exchange IDs, convert amounts using current or plan-supported historical rates, and monitor API key usage.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "retrieve cryptocurrency prices",
+    "convert cryptocurrency to fiat",
+    "fetch global market metrics",
+    "look up cryptocurrency metadata",
+    "map cryptocurrency IDs and symbols",
+    "retrieve exchange data",
+    "list fiat currencies",
+    "discover exchange IDs",
+    "monitor API key usage"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/mode",
+  "description": "Read and manage Mode reports, SQL queries, collections, datasets and reusable SQL definitions. Inspect asynchronous runs, download existing CSV/JSON/PDF results, manage recurring schedules, and discover data sources and workspace members.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage analytics reports",
+    "manage SQL queries",
+    "execute report runs",
+    "inspect report runs",
+    "schedule report execution",
+    "download report results",
+    "manage datasets",
+    "organize report collections",
+    "discover data sources",
+    "manage SQL definitions",
+    "list workspace members"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/mode.png"
+}

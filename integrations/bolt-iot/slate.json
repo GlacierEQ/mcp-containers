@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/bolt-iot",
+  "description": "Control Bolt WiFi modules through Bolt Cloud: discover devices, inspect status and versions, read GPIO and analog values, control digital/PWM outputs and servos, restart modules, and communicate over UART.",
+  "categories": ["apis-and-http-requests", "iot-and-device-control"],
+  "skills": [
+    "control digital GPIO pins",
+    "read analog sensor values",
+    "write analog PWM output",
+    "manage UART serial communication",
+    "check device online status",
+    "list connected devices",
+    "restart device remotely",
+    "query device firmware version",
+    "send serial data to microcontrollers",
+    "read cloud-reported status-change time"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/bolt-iot.png"
+}

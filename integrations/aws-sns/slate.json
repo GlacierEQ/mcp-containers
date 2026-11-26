@@ -1,0 +1,27 @@
+{
+  "name": "@amazon/aws-sns",
+  "description": "Create and manage SNS topics (standard and FIFO) for pub/sub messaging. Publish messages or message batches to topics, directly to SMS phone numbers, or to existing mobile platform endpoints. Subscribe and unsubscribe endpoints using various protocols. Configure message filtering policies so subscribers receive only relevant notifications. Send SMS text messages, inspect SMS account status, manage SMS defaults, check opt-out status, and list origination numbers. Configure topic attributes including delivery policies, server-side encryption with KMS, FIFO throughput scope, access policies, archive policies, replay policies, and tags.",
+  "categories": [
+    "apis-and-http-requests",
+    "email-and-messaging",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "create and manage topics",
+    "publish messages to topics",
+    "publish message batches",
+    "manage topic subscriptions",
+    "send SMS text messages",
+    "inspect SMS account status",
+    "manage SMS account settings",
+    "check SMS opt-out status",
+    "list SMS origination numbers",
+    "send mobile push notifications",
+    "configure message filtering",
+    "send email notifications",
+    "deliver to HTTP/HTTPS endpoints",
+    "configure server-side encryption",
+    "archive and replay messages"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/amazon.svg"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@metorial/happy-scribe",
+  "description": "Transcribe, subtitle and translate audio and video. Discover organizations, create and confirm orders, track processing and failures, manage transcription names, folders and public sharing, read meeting summaries, and export documents, subtitles, spreadsheets, editing-project files and source media. Download supported files from the documented media host.",
+  "categories": [
+    "document-processing",
+    "language-translation",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "transcribe audio and video",
+    "generate subtitles",
+    "translate transcriptions",
+    "upload media files",
+    "export transcription formats",
+    "manage glossaries",
+    "apply style guides",
+    "organize with tags and folders",
+    "configure order webhooks",
+    "discover organizations",
+    "update transcription sharing",
+    "read meeting summaries",
+    "download transcription media"
+  ]
+}

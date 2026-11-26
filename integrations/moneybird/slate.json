@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/moneybird",
+  "description": "Discover authorized administrations, manage contacts, draft and send sales invoices and estimates, download invoices as PDF or UBL, manage recurring invoices, products, ledger accounts, projects and time entries, read tax rates and bank transactions, and reconcile bookings. Deleting a used ledger account or recurring invoice can deactivate it; deleting a used project can archive it.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "discover authorized administrations",
+    "manage contacts and customers",
+    "create and send sales invoices",
+    "download PDF and UBL invoices",
+    "manage recurring invoices",
+    "create and manage estimates",
+    "register invoice payments and create credits",
+    "reconcile bank transactions",
+    "manage products and ledger accounts",
+    "track time on projects"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/moneybird.png"
+}

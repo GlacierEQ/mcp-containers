@@ -1,0 +1,23 @@
+{
+  "name": "@metorial/cloudconvert",
+  "description": "Convert, optimize, watermark, and process URL-based files with CloudConvert API v2. Capture websites, create thumbnails and archives, merge PDFs, extract metadata, and perform OCR, encryption, decryption, page splitting, extraction, rotation, and PDF/A conversion. Inspect account, jobs, and tasks; explicitly retry or cancel tasks, delete job data, and download existing results.",
+  "categories": [
+    "apis-and-http-requests",
+    "document-processing",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "convert file formats",
+    "optimize and compress files",
+    "add watermarks to files",
+    "capture website screenshots",
+    "generate file thumbnails",
+    "merge files into PDF",
+    "extract file metadata",
+    "perform PDF OCR",
+    "create archive files",
+    "import and export files",
+    "inspect jobs and tasks",
+    "download existing results"
+  ]
+}

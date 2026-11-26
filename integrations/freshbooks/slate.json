@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/freshbooks",
+  "description": "Discover authorized accounts and businesses, manage clients and draft invoices, record payments and expenses, and manage estimates, credit notes, taxes, billable items, projects and time entries.",
+  "categories": ["financial-data-and-stock-market", "task-and-project-management"],
+  "skills": [
+    "discover accounts and businesses",
+    "manage clients and contacts",
+    "create and manage draft invoices",
+    "record expenses and payments",
+    "manage estimates and credit notes",
+    "configure taxes and billable items",
+    "manage projects and log time entries"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/freshbooks.svg"
+}

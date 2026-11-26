@@ -1,0 +1,25 @@
+{
+  "name": "@metorial/amplitude",
+  "description": "Ingest events, query analytics, download exports, and manage cohorts, taxonomy, user properties, annotations, and privacy requests through Amplitude REST APIs. Discover projects, events, properties, flags, and experiments; compare exposure-to-conversion funnels; create downloadable dashboard and notebook reports; and check saved-chart thresholds on demand. OAuth enables saved-chart discovery and reports. Experiment management reads require a separate management API key. Search users, inspect event history, download session replay chunks and cohort members, and query acquisition-cohort revenue lifetime value and five-minute active users using project credentials.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "ingest event data",
+    "query analytics dashboards",
+    "analyze user retention",
+    "manage behavioral cohorts",
+    "read experiment configuration",
+    "export raw event data",
+    "lookup user profiles",
+    "manage taxonomy tracking plan",
+    "handle user privacy requests",
+    "compare experiment conversion funnels",
+    "create downloadable analytics reports",
+    "check chart thresholds",
+    "search users and inspect activity",
+    "download session replay recordings",
+    "export cohort membership",
+    "analyze revenue lifetime value",
+    "query real-time active users"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/amplitude.svg"
+}

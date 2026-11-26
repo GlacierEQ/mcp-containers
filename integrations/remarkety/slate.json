@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/remarkety",
+  "description": "Manage eCommerce email and SMS marketing data. Send customer, order, product, cart, and custom events, manage newsletter subscriptions, unsubscribe email and SMS contacts, and upload contact batches with per-contact outcomes.",
+  "categories": ["crm-and-sales-tools", "e-commerce-and-retail", "email-and-messaging"],
+  "skills": [
+    "create and update contacts",
+    "track orders and fulfillments",
+    "sync product catalog",
+    "track abandoned carts",
+    "manage newsletter subscriptions",
+    "send custom events",
+    "batch upload contacts",
+    "unsubscribe email and SMS contacts"
+  ]
+}

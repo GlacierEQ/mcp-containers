@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/stoat",
+  "description": "Read, send, edit, delete, and search Stoat messages. Manage servers, channels, roles, permissions, members, bans, webhooks, emoji, and invite links. Discover direct message channels with user sessions.",
+  "categories": ["email-and-messaging"],
+  "skills": [
+    "send and manage messages",
+    "manage servers and channels",
+    "manage roles and permissions",
+    "execute and manage webhooks",
+    "manage custom emoji",
+    "manage server members",
+    "create invite links",
+    "discover direct message channels"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/revolt.svg"
+}

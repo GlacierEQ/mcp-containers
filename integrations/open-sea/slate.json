@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/opensea",
+  "description": "Retrieve OpenSea NFT metadata, collection details and statistics, wallet holdings, account profiles, marketplace events, listings, and offers. Browse paginated results and request NFT metadata refreshes.",
+  "categories": [
+    "apis-and-http-requests",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "retrieve NFT metadata",
+    "query collection statistics",
+    "track marketplace events",
+    "browse collections and NFTs",
+    "lookup wallet holdings",
+    "lookup public account profiles",
+    "retrieve active listings and offers",
+    "refresh NFT metadata"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/open-sea.png"
+}

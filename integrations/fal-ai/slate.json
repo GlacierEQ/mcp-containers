@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/falai",
+  "description": "Discover fal.ai models and their input schemas, inspect current pricing, generate downloadable images, videos, and speech, transcribe audio, upload public input files, and run arbitrary model inference. Submit asynchronous requests, poll results, or request cancellation. ADMIN-scoped keys can also identify the account and read its credit balance.",
+  "categories": [
+    "apis-and-http-requests",
+    "document-processing",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "discover models and input schemas",
+    "inspect model pricing",
+    "generate images from text",
+    "generate videos from prompts",
+    "transcribe audio to text",
+    "synthesize speech from text",
+    "run arbitrary model inference",
+    "upload files to CDN storage",
+    "submit and track queue requests",
+    "read account credit balance"
+  ]
+}

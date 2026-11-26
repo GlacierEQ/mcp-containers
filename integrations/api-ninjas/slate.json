@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/api-ninjas",
+  "description": "Look up market prices and currency conversions, current weather and forecasts, air quality, places, local time, holidays, text analysis, nutrition, exercises, quotes, trivia, animal data, domain records, IP locations, and email or phone validation.",
+  "categories": ["apis-and-http-requests", "financial-data-and-stock-market"],
+  "skills": [
+    "retrieve financial prices and convert currencies",
+    "retrieve weather forecasts and air quality",
+    "search cities and countries",
+    "look up local time and holidays",
+    "analyze sentiment and text similarity",
+    "look up words and reference data",
+    "search nutrition and exercises",
+    "validate email addresses and phone numbers",
+    "look up domain and IP data"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/api-ninjas.png"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/serpapi",
+  "description": "Search supported web, image, news, video and shopping engines. Query Google Maps, Flights, Scholar, Trends, Jobs and autocomplete; discover supported locations and native account usage. Retrieve an exact queued/processing/completed search archive by ID and download completed JSON or HTML. Searches may consume credits and retain history; no automatic polling or query retries.",
+  "categories": ["apis-and-http-requests", "e-commerce-and-retail", "web-search"],
+  "skills": [
+    "search web engines",
+    "search product listings",
+    "retrieve image results",
+    "search news articles",
+    "query local business data",
+    "search flights",
+    "retrieve Google Trends data",
+    "search academic papers",
+    "extract shopping prices",
+    "reverse image search"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/serpapi.png"
+}

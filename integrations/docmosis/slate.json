@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/docmosis",
+  "description": "Generate downloadable documents from templates in PDF, DOCX, ODT, RTF, TXT, or HTML. Upload, download, list, delete, and analyze templates. Deliver documents directly, by email, or to configured AWS S3 storage. Track tagged usage and check environment health and page quotas.",
+  "categories": ["document-processing"],
+  "skills": [
+    "generate documents from templates",
+    "merge data into templates",
+    "upload and manage templates",
+    "convert document formats",
+    "deliver documents via email",
+    "store documents to S3",
+    "analyze template fields",
+    "track document usage",
+    "check service status"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/docmosis.jpeg"
+}

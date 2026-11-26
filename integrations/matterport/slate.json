@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/matterport",
+  "description": "Search and update Matterport 3D models, manage annotation tags, retrieve model assets and panoramic imagery, inspect dimensions, and read notes and comments. Discover floor IDs for placing tags. Downloadable assets depend on the account license and purchased bundles.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "search 3D models",
+    "update model details and visibility",
+    "manage annotation tags",
+    "discover model floors",
+    "download model assets",
+    "retrieve panoramic imagery",
+    "inspect model dimensions",
+    "read notes and comments"
+  ]
+}

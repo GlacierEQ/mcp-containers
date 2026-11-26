@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/amcards",
+  "description": "Send personalized physical greeting cards, schedule drip campaigns, and manage mailing contacts in AMcards. Discover configured Quicksend Templates and campaigns before sending, retrieve individual cards and contacts, and page through card history. Send requests support custom merge fields and return-address overrides.",
+  "categories": ["crm-and-sales-tools"],
+  "skills": [
+    "send physical greeting cards",
+    "schedule drip campaigns",
+    "cancel pending cards",
+    "search contacts",
+    "retrieve card history",
+    "schedule future card sends",
+    "link cards to CRM contacts",
+    "get user account information",
+    "discover Quicksend Templates",
+    "discover drip campaigns",
+    "create mailing contacts",
+    "delete mailing contacts",
+    "retrieve individual cards and contacts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/amcards.svg"
+}

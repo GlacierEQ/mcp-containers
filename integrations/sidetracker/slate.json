@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/sidetracker",
+  "description": "Track and analyze marketing performance with cookie-free website analytics. Inspect the connected account, create and delete conversion lists, and retrieve or manage list rows. Search converted sessions by date, sales status, tags, and update time. Enrich visitor sessions with metadata and notes, attribute revenue, update sales status, and execute call-to-action triggers.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "inspect connected account",
+    "create and delete conversion lists",
+    "retrieve conversion lists",
+    "manage list rows",
+    "search converted sessions",
+    "incremental conversion sync",
+    "update session metadata",
+    "attribute revenue to sessions",
+    "update sales status",
+    "track CTA events",
+    "cross-domain session tracking"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sidetracker.png"
+}

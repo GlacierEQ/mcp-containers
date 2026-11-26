@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/wati",
+  "description": "Send WhatsApp session and approved template messages, manage contacts, retrieve contact counts and conversation history, assign conversations, inspect campaigns and their delivery statistics, discover additional channels, and start chatbot flows.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send WhatsApp messages",
+    "manage contacts",
+    "send template messages",
+    "retrieve contact counts",
+    "retrieve conversation history",
+    "assign conversations",
+    "inspect campaign delivery statistics",
+    "trigger chatbot flows",
+    "send file attachments"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/wati.jpeg"
+}

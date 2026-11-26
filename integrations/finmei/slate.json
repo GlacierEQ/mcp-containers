@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/finmei",
+  "description": "Create, retrieve, update, list, and delete invoices; download invoice PDFs. Upload expense receipts, update expense details or receipt files, and retrieve original receipts. Read the connected business profile. Includes customer, product, payment, and currency tools.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "create and manage invoices",
+    "download invoice PDFs",
+    "manage customer records",
+    "track payments",
+    "record expenses with receipt files",
+    "update expense details and receipt files",
+    "download original expense receipts",
+    "manage product catalog",
+    "list supported currencies",
+    "retrieve connected business profile",
+    "delete payments"
+  ]
+}

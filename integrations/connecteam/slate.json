@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/connecteam",
+  "description": "Manage Connecteam employee profiles, custom fields, Smart Groups, time clocks, time-off requests, shift schedules, jobs, forms, Quick Tasks, chat messages, and onboarding assignments. Retrieve account identity and paginated leave requests. API access depends on the eligible subscription plan and purchased hubs.",
+  "categories": [
+    "hr-and-recruiting",
+    "scheduling-and-calendars",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "manage employee profiles",
+    "track time clock activities",
+    "manage shift scheduling",
+    "handle time-off requests",
+    "create and assign tasks",
+    "retrieve form submissions",
+    "send chat messages",
+    "manage onboarding packs",
+    "organize jobs and sub-jobs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/connecteam.jpeg"
+}

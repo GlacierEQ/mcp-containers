@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/fluxguard",
+  "description": "Monitor web pages with Fluxguard. Add monitored pages, retrieve captured page data, start on-demand crawls, organize sites with categories, manage webhook endpoints, and delete monitored pages or sites. Read organization account details and sample change notifications. Category and nickname options apply when adding a page to a new site.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "monitor web page changes",
+    "trigger on-demand crawls",
+    "retrieve captured page data",
+    "manage webhook endpoints",
+    "organize sites into categories",
+    "read organization account details",
+    "delete sites and pages"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/fluxguard.svg"
+}

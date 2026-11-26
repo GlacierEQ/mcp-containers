@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/onesignal-rest-api",
+  "description": "Send push notifications, emails, and SMS/MMS messages. Manage users, aliases, subscriptions, audience segments, message templates, and apps. Retrieve message delivery analytics and downloadable subscription CSV exports. App management and app discovery require an Organization API Key; messaging and audience tools require an App API Key.",
+  "categories": ["crm-and-sales-tools", "email-and-messaging"],
+  "skills": [
+    "send push notifications",
+    "send email messages",
+    "send SMS and MMS",
+    "manage message templates",
+    "manage user subscriptions",
+    "create audience segments",
+    "export user data",
+    "view message analytics",
+    "manage user aliases",
+    "manage apps"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/onesignal-rest-api.svg"
+}

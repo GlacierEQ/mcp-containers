@@ -1,0 +1,24 @@
+{
+  "name": "@slates-integrations/microsoft-fabric",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "build": "bunx @vercel/ncc build src/index.ts -o dist -m -s",
+    "test": "vitest run --passWithNoTests",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@lowerdeck/error": "^1.1.0",
+    "@slates/oauth-microsoft": "1.0.0-rc.14",
+    "@types/node": "^20",
+    "zod": "^4.2",
+    "slates": "1.0.0-rc.31"
+  },
+  "devDependencies": {
+    "@vercel/ncc": "^0.38.4",
+    "typescript": "^5",
+    "vitest": "^3.2.4",
+    "@slates/test": "1.0.0-rc.14"
+  },
+  "version": "0.2.1"
+}

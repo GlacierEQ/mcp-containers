@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/modelry",
+  "description": "Manage Modelry products, discover workspaces, and track modeling requests. Create, retrieve, update, delete, and search products; inspect modeling production and review status.",
+  "categories": ["document-processing", "e-commerce-and-retail"],
+  "skills": [
+    "create and manage products",
+    "track modeling requests",
+    "search products",
+    "update product details",
+    "list workspaces",
+    "assign product SKUs and tags",
+    "delete products"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/modelry.png"
+}

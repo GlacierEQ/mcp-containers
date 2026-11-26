@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/neutrino",
+  "description": "Validate emails and phone numbers, analyze IP and domain reputation, geocode addresses, verify SMS and voice security codes, look up card BINs and user agents, convert currencies and units, and generate downloadable QR codes, rendered documents, and resized images.",
+  "categories": ["apis-and-http-requests", "e-commerce-and-retail", "security"],
+  "skills": [
+    "validate email addresses",
+    "validate phone numbers",
+    "IP geolocation lookup",
+    "send SMS verification codes",
+    "check IP blocklist reputation",
+    "perform BIN card lookups",
+    "geocode addresses",
+    "render HTML to PDF",
+    "generate QR codes",
+    "convert currencies and units",
+    "look up user agents",
+    "resize images"
+  ]
+}

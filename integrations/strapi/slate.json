@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/strapi",
+  "description": "Read and manage authorized content entries and media in a configured Strapi 4 or 5 instance through its Content REST API.",
+  "categories": ["document-processing"],
+  "skills": [
+    "read content entries",
+    "manage content entries",
+    "manage media assets",
+    "query permitted relations",
+    "filter and sort content",
+    "download existing media",
+    "authenticate via JWT"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/strapi.png"
+}

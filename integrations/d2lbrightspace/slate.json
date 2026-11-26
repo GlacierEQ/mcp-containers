@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/d2l-brightspace",
+  "description": "Manage Brightspace users, courses, enrollments, grades, assignment folders, content modules, announcements, discussions, calendar events, groups, sections, and awards. Discover organizational units and roles, inspect quizzes and submissions, and read detailed course resources.",
+  "categories": ["apis-and-http-requests", "document-processing", "education-and-learning"],
+  "skills": [
+    "manage user accounts",
+    "create and manage courses",
+    "enroll users in courses",
+    "read and update numeric grades",
+    "manage assignment folders",
+    "inspect quizzes and attempts",
+    "create discussion forums topics and posts",
+    "organize course content modules",
+    "manage announcements and calendar events",
+    "issue awards and badges"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/d2lbrightspace.png"
+}

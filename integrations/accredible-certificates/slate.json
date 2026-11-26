@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/accredible-certificates",
+  "description": "Issue and manage digital certificates and badges, organize credential groups, discover design templates, inspect your issuer account, and generate downloadable credential PDFs.",
+  "categories": ["document-processing", "education-and-learning"],
+  "skills": [
+    "issue digital certificates",
+    "create credential groups",
+    "manage recipient data",
+    "generate digital badges",
+    "retrieve credential details",
+    "update credential information",
+    "inspect issuer account",
+    "download credential PDFs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/accredible-certificates.png"
+}

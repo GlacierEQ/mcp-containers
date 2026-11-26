@@ -1,0 +1,11 @@
+{
+  "name": "@metorial/botbaba",
+  "description": "List Botbaba chatbots and submit approved WhatsApp template messages through 360Dialog or Gupshup, including complete JSON requests copied from your dashboard.",
+  "categories": ["crm-and-sales-tools", "e-commerce-and-retail"],
+  "skills": [
+    "list chatbots",
+    "send WhatsApp template messages",
+    "submit dashboard-generated template requests"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/botbaba.png"
+}

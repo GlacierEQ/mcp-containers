@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/sanity",
+  "description": "Query and mutate Content Lake documents, discover projects and datasets, read document revisions, manage datasets and document webhooks, upload assets, download original dataset files, and read personal user identity.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "query content with GROQ",
+    "mutate documents in transactions",
+    "read document history",
+    "discover projects and datasets",
+    "manage dataset and webhook lifecycles",
+    "upload and download dataset assets",
+    "read personal user identity"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/sanity.png"
+}

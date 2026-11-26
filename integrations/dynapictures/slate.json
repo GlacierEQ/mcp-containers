@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/dynapictures",
+  "description": "Generate customized images and PDFs from reusable templates by programmatically replacing text, images, and styling. Discover templates and manage workspaces and media library assets. Generate multipage documents and consolidated PDFs from single or multiple templates. Apply image effects, smart cropping with AI face detection, and customize chart layers. Start and monitor standalone AI image generation or editing jobs using the provider-supported model IDs. Upload and organize image assets in per-workspace media libraries.",
+  "categories": ["apis-and-http-requests", "document-processing"],
+  "skills": [
+    "generate images from templates",
+    "generate PDF documents",
+    "discover image templates",
+    "manage workspaces",
+    "upload media library assets",
+    "AI text-to-image generation",
+    "apply image effects",
+    "customize chart layers",
+    "delete generated images"
+  ]
+}

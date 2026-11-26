@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/linkly",
+  "description": "Create and update branded short links individually or in batches, configure smart redirects and retargeting pixels, retrieve click analytics, download CSV or TSV reports, discover workspaces and domains, delete links, and manage click and link lifecycle webhooks.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools"],
+  "skills": [
+    "shorten and brand URLs",
+    "configure smart redirects",
+    "export click analytics",
+    "manage webhooks",
+    "set UTM parameters",
+    "bulk create links",
+    "configure retargeting pixels",
+    "set link expiry rules",
+    "list custom domains"
+  ]
+}

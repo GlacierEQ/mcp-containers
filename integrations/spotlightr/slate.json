@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/spotlightr",
+  "description": "Manage Spotlightr videos for marketing and e-learning. Create videos from external URLs, list and delete videos, replace video sources, and update player settings. Organize project groups and manage embedding domains. Retrieve video metrics, view sessions, top videos, and global account search results. Expire course access records and gallery access codes.",
+  "categories": ["apis-and-http-requests", "crm-and-sales-tools", "scheduling-and-calendars"],
+  "skills": [
+    "create videos from external URLs",
+    "list and manage videos",
+    "update video sources",
+    "retrieve video analytics",
+    "get top-performing videos",
+    "copy player settings",
+    "manage project groups",
+    "manage embedding domains",
+    "search account resources",
+    "expire course access records",
+    "expire gallery access codes"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/spotlightr.svg"
+}

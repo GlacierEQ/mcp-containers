@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/whop",
+  "description": "Manage Whop products, pricing plans, memberships, members, payments, refunds, promo codes, checkout configurations, invoices, and user profiles. Discover business accounts, retrieve existing checkout links, and inspect the signed-in OAuth identity.",
+  "categories": [
+    "document-processing",
+    "e-commerce-and-retail",
+    "financial-data-and-stock-market"
+  ],
+  "skills": [
+    "discover business accounts",
+    "manage products and plans",
+    "manage memberships and members",
+    "list and retrieve payments",
+    "issue payment refunds",
+    "manage promo codes",
+    "create and retrieve checkout configurations",
+    "list invoices",
+    "retrieve user profiles"
+  ]
+}

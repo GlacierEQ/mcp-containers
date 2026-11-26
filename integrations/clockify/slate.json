@@ -1,0 +1,21 @@
+{
+  "name": "@metorial/clockify",
+  "description": "Track work hours and timers, manage projects, tasks, clients, tags, and user groups, and generate detailed or summary reports. Discover workspaces and inspect user profiles, projects, and time entries. Manage invoices, create expenses with receipts, and submit or review time off requests.",
+  "categories": [
+    "apis-and-http-requests",
+    "financial-data-and-stock-market",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "track time entries",
+    "manage projects and tasks",
+    "create and manage invoices",
+    "generate work reports",
+    "manage time off requests",
+    "track expenses",
+    "discover workspaces",
+    "inspect user profiles",
+    "manage user groups",
+    "manage clients and tags"
+  ]
+}

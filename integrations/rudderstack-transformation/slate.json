@@ -1,0 +1,13 @@
+{
+  "name": "@metorial/rudderstack-transformation",
+  "description": "Manage RudderStack transformation and library revisions through the Bearer-auth management API. Inspect and test requested revisions, publish or roll back, and manage destination associations with explicit replacement effects.",
+  "categories": ["apis-and-http-requests", "code-execution"],
+  "skills": [
+    "manage transformation code",
+    "manage reusable libraries",
+    "inspect revision history",
+    "test transformation revisions",
+    "publish and roll back code",
+    "manage destination associations"
+  ]
+}

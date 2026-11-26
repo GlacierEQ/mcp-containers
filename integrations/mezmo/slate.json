@@ -1,0 +1,16 @@
+{
+  "name": "@metorial/mezmo",
+  "description": "Use Mezmo Log Analysis to ingest and search logs, download filtered JSONL exports, manage views, preset alerts, boards and exclusion rules, inspect usage, and configure account-wide ingestion and archiving. Alert channels may notify recipients, active exclusions may discard logs, and ingestion and archiving controls affect the whole account.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "ingest log data",
+    "search and export logs",
+    "manage views and alerts",
+    "create exclusion rules",
+    "monitor usage metrics",
+    "configure log archiving",
+    "control ingestion status",
+    "configure webhook alerts"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/mezmo.png"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/filescom",
+  "description": "Read and manage authorized Files.com files, folders, share links, users, groups, permissions, notifications and automations. Follow asynchronous copy/move operations and query audit history. Transfer files up to 10 MiB. API key and workspace restrictions apply.",
+  "categories": ["apis-and-http-requests", "security", "task-and-project-management"],
+  "skills": [
+    "list files and folders",
+    "upload and download small files",
+    "follow file operation status",
+    "manage folder permissions",
+    "manage share links",
+    "manage users and groups",
+    "manage existing automation workflows",
+    "configure file notifications",
+    "read audit history"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/files-com.png"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "@metorial/freeagent",
+  "description": "Manage FreeAgent contacts, invoices, estimates, supplier bills, expenses, projects, tasks, and timeslips. Browse bank accounts and transactions, identify the connected user, download invoice PDFs, and retrieve financial reports.",
+  "categories": ["financial-data-and-stock-market"],
+  "skills": [
+    "create and manage invoices",
+    "download invoice PDFs",
+    "track expenses",
+    "browse bank transactions",
+    "manage contacts",
+    "track project time",
+    "generate financial reports",
+    "create estimates and supplier bills"
+  ]
+}

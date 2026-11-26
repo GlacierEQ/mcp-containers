@@ -1,0 +1,22 @@
+{
+  "name": "@metorial/pinecone",
+  "description": "Manage Pinecone vector database indexes and records for AI applications. Create and configure serverless, BYOC, integrated-embedding, and legacy pod indexes. Upsert, search, fetch, update, list, and delete vectors with metadata filtering and namespace partitioning. Work with integrated-embedding text records, hosted embedding/reranking models, and Pinecone Assistants with files, context retrieval, and grounded chat.",
+  "categories": ["apis-and-http-requests"],
+  "skills": [
+    "manage vector indexes",
+    "create integrated embedding indexes",
+    "manage namespaces",
+    "upsert vector embeddings",
+    "upsert text records",
+    "query similar vectors",
+    "search records",
+    "fetch records by metadata",
+    "filter by metadata",
+    "generate embeddings via inference",
+    "rerank search results",
+    "manage assistant files",
+    "retrieve assistant context",
+    "chat with assistant documents"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/pinecone-logo.svg"
+}

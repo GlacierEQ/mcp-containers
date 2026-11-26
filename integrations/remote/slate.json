@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/remote",
+  "description": "Read Remote employment records, country forms, leave policies, expenses, incentives, offboarding requests, timesheets, contract amendments, and payslips. Create or update supported employment and review records, download payslip PDFs, and obtain indicative employment cost estimates.",
+  "categories": ["hr-and-recruiting"],
+  "skills": [
+    "discover authenticated company and employment records",
+    "read country-specific employment forms",
+    "create and update employment records",
+    "read contract amendments",
+    "review time off and expenses",
+    "manage incentives and offboarding requests",
+    "review timesheets",
+    "download payslip PDFs",
+    "estimate employment costs"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/remote.png",
+  "version": "0.3.0"
+}

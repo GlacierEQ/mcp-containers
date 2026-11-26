@@ -1,0 +1,17 @@
+{
+  "name": "@metorial/baselinker",
+  "description": "Manage BaseLinker orders, products, inventory stock and prices, courier shipments, shipping label downloads, and order returns. Discover catalogs, warehouses, price groups, statuses and courier accounts, read external storage products, and retrieve recent order journal events.",
+  "categories": ["apis-and-http-requests", "e-commerce-and-retail"],
+  "skills": [
+    "manage orders",
+    "manage product catalog",
+    "track inventory stock levels",
+    "create courier shipments",
+    "download shipping labels",
+    "process order returns",
+    "read order event journals",
+    "manage external storages",
+    "update order statuses"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/baselinker.png"
+}

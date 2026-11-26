@@ -1,0 +1,18 @@
+{
+  "name": "@metorial/shipengine",
+  "description": "Validate addresses, compare carrier rates, purchase and void shipping labels, track packages, manage shipments and warehouses, discover carrier services, find service points, schedule pickups, create manifests, and download existing shipping documents.",
+  "categories": ["e-commerce-and-retail", "task-and-project-management"],
+  "skills": [
+    "validate addresses",
+    "compare carrier rates",
+    "purchase shipping labels",
+    "track packages",
+    "parse unstructured addresses",
+    "manage shipments",
+    "schedule carrier pickups",
+    "manage warehouse locations",
+    "create manifests",
+    "download shipping documents"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/shipengine.svg"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "@metorial/rev-ai",
+  "description": "Transcribe recorded audio and video from a media URL. Retrieve plain text and timestamped transcripts, download SRT or VTT subtitles, translate transcripts, generate summaries, analyze sentiment, extract topics, identify spoken languages, and manage custom vocabularies. List and delete completed processing jobs, and inspect account credit balances.",
+  "categories": [
+    "apis-and-http-requests",
+    "language-translation",
+    "speech-recognition-and-synthesis"
+  ],
+  "skills": [
+    "transcribe audio to text",
+    "translate transcripts",
+    "extract topics from text",
+    "analyze transcript sentiment",
+    "identify spoken language",
+    "generate transcript summaries",
+    "create custom vocabularies",
+    "generate captions SRT/VTT"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/rev_ai-logo.png"
+}

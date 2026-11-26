@@ -1,0 +1,19 @@
+{
+  "name": "@metorial/triggercmd",
+  "description": "Run configured commands on registered TRIGGERcmd computers, discover computers and commands, pass optional parameters, inspect command run history, and list or trigger panel buttons.",
+  "categories": [
+    "apis-and-http-requests",
+    "iot-and-device-control",
+    "task-and-project-management"
+  ],
+  "skills": [
+    "trigger remote commands",
+    "list registered computers",
+    "list available commands",
+    "pass command parameters",
+    "query command run history",
+    "list panel buttons",
+    "trigger panel buttons"
+  ],
+  "logoUrl": "https://provider-logos.metorial-cdn.com/triggercmd.svg"
+}
